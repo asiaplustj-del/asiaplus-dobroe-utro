@@ -17,7 +17,7 @@ jobs:
       - run: python3 khabar/fetch.py
       - name: commit
         run: |
-          git config user.name "asiaplustj-del"
+          git config user.name "ustokhona"
           git config user.email "jadidasiaplus@gmail.com"
           git add khabar/fetched
           git diff --cached --quiet && exit 0
