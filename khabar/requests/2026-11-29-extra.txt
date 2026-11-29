@@ -1,0 +1,15 @@
+page a1 https://sputnik.tj/20261129/tojikiston-rosatom-nerugoh-atomi-bunyod-1082670785.html
+og n1 https://sputnik.tj/20261129/tojikiston-rosatom-nerugoh-atomi-bunyod-1082670785.html
+page a2 https://yuz.uz/ru/news/uzbekistan-i-tadjikistan-dogovorilis-s-1-dekabrya-otmenit-dorojne-i-terminalne-sbor-dlya-perevozchikov-ryada-gruzov
+og n2 https://yuz.uz/ru/news/uzbekistan-i-tadjikistan-dogovorilis-s-1-dekabrya-otmenit-dorojne-i-terminalne-sbor-dlya-perevozchikov-ryada-gruzov
+page a3 https://t.me/asiaplustj/56096
+page a4 https://tj.sputniknews.ru/20261128/tajikistan-pokazatel-raschet-1082636201.html
+og n4 https://tj.sputniknews.ru/20261128/tajikistan-pokazatel-raschet-1082636201.html
+page a5 https://asiaplus.news/2026/11/28/sud-v-vologde-arestoval-mnogodetnyh-roditelej-umershej-ot-istoshheniya-5-letnej-devochki/
+og n5 https://asiaplus.news/2026/11/28/sud-v-vologde-arestoval-mnogodetnyh-roditelej-umershej-ot-istoshheniya-5-letnej-devochki/
+page a6 https://www.trend.az/casia/tajikistan/4251511.html
+page a7 https://sputnik.tj/20261128/kushner-rusiya-avrupo-ukraina-devona-1082666784.html
+og n7 https://sputnik.tj/20261128/kushner-rusiya-avrupo-ukraina-devona-1082666784.html
+page a8 https://khovar.tj/2026/11/masli-ati-mutahassis-lim-i-to-ikiston-az-vitamini-c-boj-buda-onro-boyad-dar-oji-toriku-sal-in-nigo-dosht/
+og n8 https://khovar.tj/2026/11/masli-ati-mutahassis-lim-i-to-ikiston-az-vitamini-c-boj-buda-onro-boyad-dar-oji-toriku-sal-in-nigo-dosht/
+page a9 https://khovar.tj/2026/11/imr-z-dar-vodi-oi-to-ikiston-avo-to-13-dara-a-garm-meshavad/
