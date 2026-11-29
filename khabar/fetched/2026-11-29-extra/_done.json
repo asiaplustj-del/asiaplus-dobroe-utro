@@ -1,0 +1,98 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 93180
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0b/1a/1082606015_0:77:3076:1807_2072x0_60_0_0_1acfc1ac6c33ada0253a9705466808ce.jpg",
+  "bytes": 79734
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 103172
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://yuz.uz/file/news/67ecb5bbfd739babe03d6a8aa9053de2.jpg",
+  "bytes": 178966
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 40669
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 90717
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e9/08/16/1070287179_0:321:3070:2048_2072x0_60_0_0_cac75a4083116259b3ed8a32402215a8.jpg",
+  "bytes": 91479
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 246114
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/11/mat-i-otecz.jpg",
+  "bytes": 118931
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 158191
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 99026
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0b/0d/1082119196_0:72:3071:1799_2072x0_60_0_0_d84436c7ae0b2ca3b159050d03c72c22.jpg",
+  "bytes": 82197
+ },
+ {
+  "name": "a8",
+  "ok": true,
+  "file": "a8.html",
+  "bytes": 101436
+ },
+ {
+  "name": "n8",
+  "ok": true,
+  "file": "n8.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2024/03/Limu.jpg",
+  "bytes": 92728
+ },
+ {
+  "name": "a9",
+  "ok": true,
+  "file": "a9.html",
+  "bytes": 94096
+ }
+]
