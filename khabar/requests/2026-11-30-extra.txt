@@ -1,0 +1,13 @@
+page a1 https://tj.sputniknews.ru/20261129/tajikistan-shtrafy-razzhiganie-vrazhdy-1082677378.html
+og n1 https://tj.sputniknews.ru/20261129/tajikistan-shtrafy-razzhiganie-vrazhdy-1082677378.html
+page a2 https://sputnik.tj/20261129/istiqlol-chempion-shud-rahimov-bozi-shash-gol-zad-1082682000.html
+og n2 https://sputnik.tj/20261129/istiqlol-chempion-shud-rahimov-bozi-shash-gol-zad-1082682000.html
+page a3 https://sputnik.tj/20261129/tojikiston-hamchun-rais-saad-avlaviyat-faoliyatash-muayyan-1082679310.html
+og n3 https://sputnik.tj/20261129/tojikiston-hamchun-rais-saad-avlaviyat-faoliyatash-muayyan-1082679310.html
+page a4 https://www.ritmeurasia.ru/news--2026-11-29--s-1-dekabrja-pravila-migracionnogo-kontrolja-v-rf-uzhestochajutsja-91953
+og n4 https://www.ritmeurasia.ru/news--2026-11-29--s-1-dekabrja-pravila-migracionnogo-kontrolja-v-rf-uzhestochajutsja-91953
+page a5 https://t.me/asiaplus/109065
+og n5 https://t.me/asiaplus/109065
+page sp-lenta https://sputnik.tj/lenta/
+page asp-home https://asiaplus.news/
+page tj-sp-home https://tj.sputniknews.ru/
