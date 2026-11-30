@@ -1,0 +1,84 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 92632
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0b/11/1082255546_0:74:1422:874_2072x0_60_0_0_b50ce912f6e1c7c8c204be4487338d99.jpg",
+  "bytes": 418995
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 90730
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e7/0c/05/1060731481_33:0:868:470_2072x0_60_0_0_92544cd6b7c7474d8cd34f409ad918f5.jpg",
+  "bytes": 173980
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 97084
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/08/1b/1079965023_167:140:3089:1784_2072x0_60_0_0_3c0853f9cee53f7e641279085cd23690.jpg",
+  "bytes": 137578
+ },
+ {
+  "name": "a4",
+  "ok": false,
+  "url": "https://www.ritmeurasia.ru/news--2026-11-29--s-1-dekabrja-pravila-migracionnogo-kontrolja-v-rf-uzhestochajutsja-91953",
+  "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+ },
+ {
+  "name": "n4",
+  "ok": false,
+  "url": "https://www.ritmeurasia.ru/news--2026-11-29--s-1-dekabrja-pravila-migracionnogo-kontrolja-v-rf-uzhestochajutsja-91953",
+  "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 38888
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdn4.telesco.pe/file/IQwZHw9oDoC1OiR2--CKwzvycNlCOM0mHJo8iH5Z_Wdv_4cEr3KEmVhrHZsM66OWsloYaAvUXdjatiSLUruKU8cHtp_Hgzudqeb8vNylf1ahG0C4F_uoDjyWJxBKU42PTWgzY5cvqww7cExhuDmSFXN8DTz-5qlkHSFYTJ8gsepnjlJQ1zn1CrtOcSH0LVNaPI4SY4zODdqlJ5VeGMwQveqKzvXomPNSx8x8_vRonuteTkSHxBiv5-wwldg5OmJwnDBrCU8GPWzYRnGk2H65iPQRpdZmocS-UHnJ1vh-IM4fVTBsbX7fZTYX31ybAxxfQlcM9W4i7sWBJQu9MCRxyw",
+  "bytes": 11520
+ },
+ {
+  "name": "sp-lenta",
+  "ok": true,
+  "file": "sp-lenta.html",
+  "bytes": 141187
+ },
+ {
+  "name": "asp-home",
+  "ok": true,
+  "file": "asp-home.html",
+  "bytes": 240307
+ },
+ {
+  "name": "tj-sp-home",
+  "ok": true,
+  "file": "tj-sp-home.html",
+  "bytes": 150324
+ }
+]
