@@ -1,0 +1,37 @@
+[
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.webp",
+  "src": "https://tafs.uz/media/news/b6/b6c8812492988e6d082740d0bdd3a1d6acb9792f968d167e7379f998f9e30ea1.webp",
+  "bytes": 47280
+ },
+ {
+  "name": "n6b",
+  "ok": true,
+  "file": "n6b.webp",
+  "src": "https://tafs.uz/media/news/b6/b6c8812492988e6d082740d0bdd3a1d6acb9792f968d167e7379f998f9e30ea1.webp",
+  "bytes": 47280
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://img1.eadaily.com/og/539592",
+  "bytes": 106829
+ },
+ {
+  "name": "n8",
+  "ok": true,
+  "file": "n8.jpg",
+  "src": "https://www.ritmeurasia.ru/upl/news_image/orig/7h/9n/ep/dh/7h9nepdh8qtv.jpg",
+  "bytes": 67713
+ },
+ {
+  "name": "n9",
+  "ok": true,
+  "file": "n9.jpg",
+  "src": "https://cdnn21.imgria.ru/images/sharing/article/2134776267.jpg?18896070671795989997",
+  "bytes": 181931
+ }
+]
