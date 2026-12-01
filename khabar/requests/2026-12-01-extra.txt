@@ -1,0 +1,15 @@
+page a1 https://sputnik.tj/20261130/patent-soli-2027-muhojiron-taghyir-1082713873.html
+page a2 https://www.ozodi.org/a/imtiyozi-digari-hukumat-ba-mehmonkhonai-ismoili-somoni/33908587.html
+page a3 https://www.ozodi.org/a/partobi-besh-az-3-5-hazor-dronu-mushaku-bombi-rusiya-ba-ukraina/33908615.html
+page a4 https://sports.yahoo.com/soccer/articles/italy-u17s-progress-world-cup-162900606.html
+page a5 https://zamin.uz/ru/sport/228490-chm-u-17-italiya-obygrala-tadzhikistan-khorvatiya-pobedila-urugvay-v-serii-penalti.html
+page a6 https://asiaplus.news/tg/2026/11/30/didorhoi-emomaly-rahmon-nishoni-rustami-emomaly-safari-vladimir-putin-va-shikasti-donald-tramp/
+og n2 https://asiaplus.news/2026/11/30/tadzhikistan-i-uzbekistan-osvobodyat-gruzoviki-s-czementom-ot-dorozhnyh-sborov-kak-budet-dejstvovat-lgota/
+og n2b https://www.spot.uz/ru/2026/11/30/tj-cargo
+og n3 https://sputnik.tj/20261130/patent-soli-2027-muhojiron-taghyir-1082713873.html
+og n4 https://sports.yahoo.com/soccer/articles/italy-u17s-progress-world-cup-162900606.html
+og n4b https://zamin.uz/ru/sport/228490-chm-u-17-italiya-obygrala-tadzhikistan-khorvatiya-pobedila-urugvay-v-serii-penalti.html
+og n5 https://www.ozodi.org/a/partobi-besh-az-3-5-hazor-dronu-mushaku-bombi-rusiya-ba-ukraina/33908615.html
+og n6 https://www.ozodi.org/a/imtiyozi-digari-hukumat-ba-mehmonkhonai-ismoili-somoni/33908587.html
+img n1 https://cdn4.telesco.pe/file/O5FNK9wHqbOyb95lQz9vRm3KtqHwWoIEEq2jqBAOtS0FQYk0VMTIGBpYlCVqVY-uu9jFppo702SRZ8U0eiiauGyqJd8suzzRr987NPfbx9cz5Pm2E_dhj9T3sPl7wi-D_XjKOCp7_Ytg-FM6-vpBtRFfrkvasFC_myNe7P9iwbrwtY11avtBKhAFrIoCWs2Xwh2O0qTnpYg8rEuk2BvEybvlpMS8vvm3NPB6_s2udphwilREy9XvR88-eNNM01B4RXdgZ6x4-WVr5_aegryMDLfNqhFAjgCllgO74g-Oy6XfS1mjlILuotA5PgZMLUNOkXHxGbJ_vq0-tk6eN51Pog.jpg
+img n4c https://cdn4.telesco.pe/file/CULz1gOF9PLYSvKO4mcGbD1VgJg924pT7Sk-Knwi0jFM9Fh2-NioIZoMYq9RBRfMeHG82V1tKLoyiCGWAtij1ms1EIYJ-ibRzcx-NRzetuoBKcXhaggfzMHnCzYG3H4NxM5zrQWTrbVzyeX73icTynFEebsHQdHn2Z_ncwrWRuAjtHYY0wLIKa44OgAFfUWZcFFk8JIuFNYUSmqJgNBTEqXL8vQTm7HIS-K8UM7xMxcoGP4cdT4eaSsCk5_Ve6H2-HIFL5EODPV9saXZie_Tqe6XD0dKWAc7roDEsdvxJHWbHWYcaFEioZvYdcJNQkH36topmA3tRd-4XvWs4eGPAQ.jpg
