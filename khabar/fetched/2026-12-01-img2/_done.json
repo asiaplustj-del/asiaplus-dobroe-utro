@@ -1,0 +1,23 @@
+[
+ {
+  "name": "n5a",
+  "ok": true,
+  "file": "n5a.jpg",
+  "src": "https://assets.kyivindependent.com/content/images/2026/09/GettyImages-2295804123_20260921-041600.jpg",
+  "bytes": 276181
+ },
+ {
+  "name": "n5b",
+  "ok": true,
+  "file": "n5b.jpg",
+  "src": "https://s.yimg.com/lo/mysterio/api/c29086c2790c20e31b73fdde79e7803c2ad24f724a8ae66fca365cc9db12fade/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fukrayinska_pravda_articles_451%2F9268559dc0813e6fdc86780a65869c2e",
+  "bytes": 143921
+ },
+ {
+  "name": "n5c",
+  "ok": true,
+  "file": "n5c.jpg",
+  "src": "https://assets.kyivindependent.com/content/images/2026/08/GettyImages-2292288100_20260827-115603.jpg",
+  "bytes": 164935
+ }
+]
