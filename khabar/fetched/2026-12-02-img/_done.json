@@ -1,0 +1,77 @@
+[
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/utubus.jpg",
+  "bytes": 160309
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/photo_2026-12-01_09-13-35.jpg",
+  "bytes": 174034
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 246182
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://gdb.rferl.org/01000000-c0a8-0242-5541-08dcc2ae8cdf_w800_h450.jpeg",
+  "bytes": 116038
+ },
+ {
+  "name": "n2b",
+  "ok": true,
+  "file": "n2b.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/01/1082733384_0:225:3072:1953_2072x0_60_0_0_a55d6a667388c613c848cbf8734a4cf2.jpg",
+  "bytes": 246313
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 87520
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0a/0c/1081142533_373:378:2874:1785_2072x0_60_0_0_522ad271cd146c50bc5d4c3bf3f7b8f6.jpg",
+  "bytes": 548873
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://cdn4.telesco.pe/file/GYeIxj5wpPIlsF_dx0LgGJtUGWpCznmq2Auw6nNtsM2Mh2V157Z_aIi-XsbVZhQ7gCGOOJzjR2v0o50Sa40Ce8OV5ihXdXwvg_0Oq7uj08kGmnjNfLXZo2WFbc9Ep-AdNUzMIU5nT4Aa3m_Ok0Nj_8lhO1zuMAYxtWwVAPt7k6sDO-0maq-3Zq7D9UL63oNNnMpYR0Mu12gT6gMLG4FjLTSEBV4zXygsRjqQ7hc7SklH36HOy2AaWQg3OaSr2Wa3QO1HK2IRIN3BL1_RogmIE47CgzdTaNXl0OqXBxKDXSvINzWhXwDQfJYZPXkwa_QwCr8LtnZGmtxuQnHjssWbLg.jpg",
+  "bytes": 74123
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdn4.telesco.pe/file/Xo9CBfViMa1q-h3v_51wPAuxSk0NuJeD7kaaU7zLqiXgpIyD55CEZx7T309KBSCKZm3bKSPkO__wDcVeHdFS1m69LJ7-_rleZ_0pZrt5sIaiP_TXVJBnYWei3WgG7nW7lNzKS4xySYh4YwLm6aFVD9OiqWj37CS47V8hORSzpVuBxXTkL3jTe2FBSQtbmt5bIun2VLppyCnfj7ONIlfh-S2iLF4D-K15_7cD-6pScRhk7SIJFelqYls659777SrXscywq7Us71oX090_QbwqKVfZvnQCVasvFgX_8pGc2wX6iVFY9nuNU0gkmRGDO5avVHceELj8-GlPXoJRJRd7gQ",
+  "bytes": 22974
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://cdn4.telesco.pe/file/jGtFmFkvnsfN1fKZfT1GH5rqid5GmYgSISEt9h2GA4Trl4DUOHuotMnv3GZ22mhJ-5FncNmbze-KcXwx19h5tzNEL0w8nLAGQQvnyr9xkutVR-KS_xMUTPSfaNTQlPudsjemJZFmk9DMXTdp1xt0M1rSclyvG_SGpOIx4zbBEba53TAkQIOC3Jkl-nEyd-tymwMZ_1qb86OKl9ZYaDJY-m9anKkymOxlPnYhTznO-e9rTzqqQDmv2L5Lp37Z7qfHEFkTgVO7pBppdbPzbr7bsV_MSOEGrDTQdMz-UOH3op2qhz7XwsdfbD4k80cIBDezGBfDACEg62yZ0WmbEEmlnw.jpg",
+  "bytes": 99391
+ },
+ {
+  "name": "n6b",
+  "ok": true,
+  "file": "n6b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/tarona.jpg",
+  "bytes": 237986
+ }
+]
