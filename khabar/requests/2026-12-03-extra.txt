@@ -1,0 +1,17 @@
+page a1 https://asiaplus.news/tg/2026/12/02/hidmati-pulaky-besh-az-60-hazor-somony-soli-oyanda-narhi-siyoh-kardani-shishai-moshin-chand-meshavad/
+og n1 https://asiaplus.news/tg/2026/12/02/hidmati-pulaky-besh-az-60-hazor-somony-soli-oyanda-narhi-siyoh-kardani-shishai-moshin-chand-meshavad/
+page a2 https://www.ozodi.org/a/guruhe-az-ronandagoni-tojik-dar-marzi-uzbekiston-band-mondaand/33912001.html
+img n2 https://gdb.rferl.org/d2af4858-8236-45e5-310f-08df3eea91f6_w800_h450.jpg
+page a3 https://sputnik.tj/20261202/muhojironi-mehnat-chi-navgoniho-intizor-ast-1082799797.html
+og n3 https://sputnik.tj/20261202/muhojironi-mehnat-chi-navgoniho-intizor-ast-1082799797.html
+page a4 https://asiaplus.news/tg/2026/12/02/sanati-kashidaduzy-va-sunnati-gahvorasozivu-allahony-ba-fehristi-merosi-farhangi-ghajrimoddii-yunesko-vorid-shudand/
+og n4 https://asiaplus.news/tg/2026/12/02/sanati-kashidaduzy-va-sunnati-gahvorasozivu-allahony-ba-fehristi-merosi-farhangi-ghajrimoddii-yunesko-vorid-shudand/
+page a5 https://asiaplus.news/tg/2026/12/02/sarmoyaguzorii-asosy-dar-tojikiston-42-afzud-mablaghho-ba-kujo-ravona-meshavand/
+og n5 https://asiaplus.news/tg/2026/12/02/sarmoyaguzorii-asosy-dar-tojikiston-42-afzud-mablaghho-ba-kujo-ravona-meshavand/
+page a6 https://khovar.tj/2026/12/18-kilometr-ro-i-moshingardi-de-a-oi-alai-d-st-rosrovut-metki-no-iyai-devashtich-mumfarsh-gardid/
+og n6 https://khovar.tj/2026/12/18-kilometr-ro-i-moshingardi-de-a-oi-alai-d-st-rosrovut-metki-no-iyai-devashtich-mumfarsh-gardid/
+img n7 https://cdn4.telesco.pe/file/jOL6xgByVDUNUhDs-ruK56HT4qp1Em7KSMhCAMdVN3onfAGUXNkVMwpjuM_j5HoI-QDIJVfmg24xtP24t5z0US9ydyIqiLMXgAZT8i8vFpotYGJ2XCHQ6pj_DKVjuVTThGiRPE9i1hPb0IaNg66q-F1lNKGH6XzmD1yRn5zbe3TrXIZT053Bu9FLpkg56AvwNz8CcqyCixO8X0ztAgNvvJPti2t_j5rQ3bfou5J3nJKnWPujNfi_EiiLJye-23Hdfzslxj38QW4C14pAk6hOSCIZZ-cZKV0wMQgPD6gKpCw2Y9pC6TX6xYmkZLYqa9dY7KEOYcU7ljRk53JJv-fecw.jpg
+page a8 https://t.me/s/asiaplus/109240
+page a9 https://t.me/s/asiaplus/109235
+page a10 https://khovar.tj/2026/12/oid-ba-om-zishi-ajvonoti-nodiri-to-ikiston-ekspeditsiyai-ilm-ta-i-ot-guzaronida-shud/
+og n10 https://khovar.tj/2026/12/oid-ba-om-zishi-ajvonoti-nodiri-to-ikiston-ekspeditsiyai-ilm-ta-i-ot-guzaronida-shud/
