@@ -1,0 +1,112 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 241947
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.png",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/mycollages-2026-12-02_11-05-45.png",
+  "bytes": 2057712
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 266585
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://gdb.rferl.org/d2af4858-8236-45e5-310f-08df3eea91f6_w800_h450.jpg",
+  "bytes": 65491
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 72184
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/02/1082797889_0:0:1280:720_2072x0_60_0_0_a46ff320f92f51d2c3e87e4b8ead3345.jpg",
+  "bytes": 56182
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 243708
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/mycollages-2026-12-02_11-13-42.jpg",
+  "bytes": 418244
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 247465
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/inveticzii-glav.jpg",
+  "bytes": 313170
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 94905
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/roh.jpg",
+  "bytes": 137565
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://cdn4.telesco.pe/file/jOL6xgByVDUNUhDs-ruK56HT4qp1Em7KSMhCAMdVN3onfAGUXNkVMwpjuM_j5HoI-QDIJVfmg24xtP24t5z0US9ydyIqiLMXgAZT8i8vFpotYGJ2XCHQ6pj_DKVjuVTThGiRPE9i1hPb0IaNg66q-F1lNKGH6XzmD1yRn5zbe3TrXIZT053Bu9FLpkg56AvwNz8CcqyCixO8X0ztAgNvvJPti2t_j5rQ3bfou5J3nJKnWPujNfi_EiiLJye-23Hdfzslxj38QW4C14pAk6hOSCIZZ-cZKV0wMQgPD6gKpCw2Y9pC6TX6xYmkZLYqa9dY7KEOYcU7ljRk53JJv-fecw.jpg",
+  "bytes": 57873
+ },
+ {
+  "name": "a8",
+  "ok": true,
+  "file": "a8.html",
+  "bytes": 103764
+ },
+ {
+  "name": "a9",
+  "ok": true,
+  "file": "a9.html",
+  "bytes": 136833
+ },
+ {
+  "name": "a10",
+  "ok": true,
+  "file": "a10.html",
+  "bytes": 97359
+ },
+ {
+  "name": "n10",
+  "ok": true,
+  "file": "n10.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/omuzishi-hajvonoti-nodir-1.jpg",
+  "bytes": 126954
+ }
+]
