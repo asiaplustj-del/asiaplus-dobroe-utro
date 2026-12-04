@@ -1,0 +1,82 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 89047
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e9/05/1d/1067539888_0:0:2885:1623_2072x0_60_0_0_9dd6e4b2fa519c3f0145e1e1170046ef.jpg",
+  "bytes": 109870
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://gdb.rferl.org/7A6E4E5A-3BD4-4160-B34F-9F4E428AB415.jpg",
+  "bytes": 119970
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 93254
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/01/Havo-barf-3.jpg",
+  "bytes": 54669
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 97330
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/04/Havo-sajyohi-Dushanbe.jpg",
+  "bytes": 72041
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdn4.telesco.pe/file/Lat0trynt2e_kueG8o4Cmjm3an4Lpqr2_p4G8dKdQ7vNaCAwjdwEoFB2HXf0_9imXxmnaYXduYsNg81-05aMOaxjhzDyiEkddlOHdb_3SlrwhaYMz2CWEVXSEWx5vZx8dQKYgyfsBpo_ulgjEysFatnnfRvauo3sNNTRbpthJsns4rJAx6MNceOEARKlO8mQxgGmSRTSbizzFqV-ahUQCW-bnRsldZcrv6mu6LJxL7uFOmvjos32TpNq5gVF8oNkfijb7u4H5yJL634bA7snmVhh_XPkV7k56yYEns8Qt-U4S9umm8NuZegYU5lD4nzVyScwbxMZLm1yyNaNGQ0Tmg",
+  "bytes": 12314
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://cdn4.telesco.pe/file/WYtTEDLEQzz0MfFU8FjHMJ-M0vzB7EkrjKhF5jrZydIlEv1iZ8_91nLrO342T3ODl_bZoMPfPlmcVe0U5e3njFTXVUSA-v5qib_w8WYSveqCVHY4rhGpwbKkGyZ6lqHlGBOzuq4LvRM7ubKsUeA8l9tGj_fwowsCLjSr81OilalBZxQTsUzf3b2ArwUeD6Fqa1MfOffQTCuhbQ8T53mHthWWhFg9_psn1B_9b5uRJnupZ83RsmvhApmXyRl_RTmksIqwN5V1xPKknp3fRqmLGu84C1MAVgPvvwPDgeA7dx5n3PHmo4FNsmWVXF2DDwipXUSDp4iviOcfUd1PaEHOXA.jpg",
+  "bytes": 1985
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdn4.telesco.pe/file/b179U8e2WwDW9Xq_aej9NB5jB2RMJEZqeogfi6O4bj68dTxKQ8zZoqKj3o75rvnXCtwNYVfVI16SW-oT2jj7C-ygXKezIsI7MshHhf_DM_-_2h-Pye37lhe10VgivEq8MeiSLPLN4cd4Fut-Wqk5O-AKiH7PFtRgIjIsCL7sYOuzrvapRhSOw-h87mx6Ik0NO9Eceq2YDRfw4A8PYC29DKpfACKqYYaTbcKg6mvcpkOPCv5LeFIsMn9nxO4hSxpyzumbOGckZQqtcfel6Ne3FTzNzT-1XNF13-J7WmwYCwSqaARi5rVCOCsI42jJDMr_fBJd3-SeZjNVKCCnnGx0Bg.jpg",
+  "bytes": 136212
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://cdn4.telesco.pe/file/Yuv7aEp6-7n7hH4mzsbHl10_3IuDdqnbJd8OgaLTPhfK0lJaAyd4sLjPV8fd4aJbQXJ8vahGDUnuShv7QcYMCGwEIl69CQbelnRa5aNgBrR82fCDQDFXUoF_LN8_AqCu22CWZIvSki8esL2yGE5W1FCL-5Bg2q8lR2q1vtjgFFEay8FWSQGWYDXBLeoRxTHpieZXdRcmDg1V_1O_3C2DNhKtQcL14oF6-6B_2HBvlWe6UQs-FmTEM1F8U4a75zp7BwLKcxoSHp6q6-wk3OLD6Hd5NWX79HEybTJC3Hvh-1lnlnsU0knKzQiFCoARsPojuYFgmEFsx-PPe23dFHfcqQ",
+  "bytes": 10457
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 70993
+ }
+]
