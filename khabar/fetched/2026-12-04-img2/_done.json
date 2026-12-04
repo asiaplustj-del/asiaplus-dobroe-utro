@@ -1,0 +1,28 @@
+[
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/asosy-3.jpg",
+  "bytes": 224283
+ },
+ {
+  "name": "a4b",
+  "ok": true,
+  "file": "a4b.html",
+  "bytes": 264943
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 96338
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/SHabakai-garmidi-andai-sha-ri-Dushanbe.jpg",
+  "bytes": 34783
+ }
+]
