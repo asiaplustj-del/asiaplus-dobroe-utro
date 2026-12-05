@@ -10,8 +10,8 @@
 
 ## 1. Подготовка
 - Текущее время (Asia/Dushanbe): D — сегодня, P — вчера. Окно новостей: `P 18:00` → сейчас.
-- `add_repo` ustokhona / asiaplus-dobroe-utro, access push → `git clone --depth 1` в /home/claude/repo
-  (таймаут 10 мин). `git config user.name ustokhona; git config user.email jadidasiaplus@gmail.com`.
+- `add_repo` umarzvision / asiaplus-dobroe-utro, access push → `git clone --depth 1` в /home/claude/repo
+  (таймаут 10 мин). `git config user.name umarzvision; git config user.email jadidasiaplus@gmail.com`.
 - Окружение: `python3 -c "import playwright, numpy"` и `ffmpeg`. Нет — `pip install --break-system-packages playwright numpy`,
   `python3 -m playwright install chromium`.
 
@@ -87,7 +87,7 @@
 
 ## 6. Хостинг
 `khabar/videos/<D>.mp4` → commit «Хабарҳои шаб <D>» → push. Проверь
-`curl -sIL https://raw.githubusercontent.com/ustokhona/asiaplus-dobroe-utro/main/khabar/videos/<D>.mp4` —
+`curl -sIL https://raw.githubusercontent.com/umarzvision/asiaplus-dobroe-utro/main/khabar/videos/<D>.mp4` —
 content-length равен размеру файла.
 
 ## 7. Контроль перед публикацией (вместо согласия пользователя)

@@ -40,7 +40,7 @@
 
 ## 5. Хостинг
 `subh/videos/<D>.mp4` (только MP4; `subh_<D>.jpg`, который кладёт render.py, в репозиторий не класть — своя обложка
-отключена, см. §7) → commit «Утренний выпуск <D>» → push → `curl -sIL https://raw.githubusercontent.com/ustokhona/asiaplus-dobroe-utro/main/subh/videos/<D>.mp4`
+отключена, см. §7) → commit «Утренний выпуск <D>» → push → `curl -sIL https://raw.githubusercontent.com/umarzvision/asiaplus-dobroe-utro/main/subh/videos/<D>.mp4`
 (content-length = размер файла).
 
 ## 6. Контроль перед публикацией
