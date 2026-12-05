@@ -1,0 +1,14 @@
+og n1a https://asiaplus.news/?p=381793
+og n1b https://eng.khovar.tj/?p=71393
+og n1c https://asiaplustj.info/en/news/tajikistan/society/20250107/childcare-fees-increase-in-tajikistan
+img n2 https://cdn4.telesco.pe/file/LZWLlxZ65z8xW7qom-hnKLFFdQzg_cfDW2-M-2CVxhXb3xvlyXlV1sqnMubx7yFiBCiHlHyuwqs_tPZvd7PX3_mPKVvTdWKdUzbXwTmXVyY70OHA41zPoZvlFW5VDj0oSHQSmP1lQfSz39G83-TfrzRvsjVazgtewB7mZ1bep0nOyw869T-9IEdQExzso2lyL1VLNL0i9BkSbh5PC2p8WgBRGj3ne7hu0dLqRpIa5xCP_ELH7XkMmAJ1MyllRTzcpRHvWQItItxFN8QviJOzb4p5EkF4IaFqZjL3PyX_QeK-NraSwb9ltW_1AWqGBqwHg6N6L3Q6peUZ0Hbfy2iUZA.jpg
+og n2b https://asiaplus.news/2026/12/04/emomali-rahmon-vyletel-v-tegeran-na-sammit-oes/
+img n3 https://cdn4.telesco.pe/file/ryN83rd-l69OQx92qAlTNa7oO4pNfgGx5Joufz3MPUetjcJNGT138OxFdTryDFZOnW2VsbveomjtjegXaWTzxBp4GzJCrhBagiLCvQ7Dicr2ZjNbCphskSkW4xsb_DyAsfqS7ond_BZdvxAVakTgtxxOEs0zd6o4tAc3iV5VWWnohjRA1jEX9z70-C8yOpyv-sV6NR9RWxhNzcL2nUbYCIR3P-N1h2HonzpFuV90ZknUx8c-cYjTH94fKQaHm7EcKy-LXK7eO2QT9svprQ-ovUCBgrcCjDCTW1cVg4tohnXhJRSldei_zy4MCtlYEPM_EhxId0ZhIOW_SEZQmYvI3Q.jpg
+og n4 https://asiaplus.news/2026/12/04/tadzhikistan-hochet-ne-prodavat-ugol-a-pererabatyvat-a-smozhet/
+img n5 https://gdb.rferl.org/978e8e4b-53e7-4db7-636c-08decd277110_cx20_cy6_cw67_w800_h450.jpg
+og n6 https://avesta.tj/2026/12/04/4-i-5-dekabrya-v-tadzhikistane-ozhidayutsya-silnye-osadki-i-veter/
+og n7 https://tj.sputniknews.ru/20261204/gosduma-201-rvb-borbe-narkotrafikom-afghanistan-1082874634.html
+page a4 https://asiaplus.news/2026/12/04/tadzhikistan-hochet-ne-prodavat-ugol-a-pererabatyvat-a-smozhet/
+page a5 https://www.ozodi.org/a/saida-mirziyoeva-rahbari-hizbi-uzbekistoni-nav-shudaast/33913536.html
+page a6 https://avesta.tj/2026/12/04/4-i-5-dekabrya-v-tadzhikistane-ozhidayutsya-silnye-osadki-i-veter/
+page a7 https://tj.sputniknews.ru/20261204/gosduma-201-rvb-borbe-narkotrafikom-afghanistan-1082874634.html
