@@ -1,0 +1,96 @@
+[
+ {
+  "name": "n1a",
+  "ok": true,
+  "file": "n1a.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2025/01/Detsady-glav.jpg",
+  "bytes": 318462
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://eng.khovar.tj/wp-content/uploads/2025/07/President-Emomali-Rahmon-Inaugurates-Fotima-and-Zuhro-Preschool-in-Basmanda-Village-Devashtich-District.jpg",
+  "bytes": 49282
+ },
+ {
+  "name": "n1c",
+  "ok": true,
+  "file": "n1c.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2025/01/Detsady-glav.jpg",
+  "bytes": 318462
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdn4.telesco.pe/file/LZWLlxZ65z8xW7qom-hnKLFFdQzg_cfDW2-M-2CVxhXb3xvlyXlV1sqnMubx7yFiBCiHlHyuwqs_tPZvd7PX3_mPKVvTdWKdUzbXwTmXVyY70OHA41zPoZvlFW5VDj0oSHQSmP1lQfSz39G83-TfrzRvsjVazgtewB7mZ1bep0nOyw869T-9IEdQExzso2lyL1VLNL0i9BkSbh5PC2p8WgBRGj3ne7hu0dLqRpIa5xCP_ELH7XkMmAJ1MyllRTzcpRHvWQItItxFN8QviJOzb4p5EkF4IaFqZjL3PyX_QeK-NraSwb9ltW_1AWqGBqwHg6N6L3Q6peUZ0Hbfy2iUZA.jpg",
+  "bytes": 45000
+ },
+ {
+  "name": "n2b",
+  "ok": true,
+  "file": "n2b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/iran-1536x1024.jpg",
+  "bytes": 165361
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdn4.telesco.pe/file/ryN83rd-l69OQx92qAlTNa7oO4pNfgGx5Joufz3MPUetjcJNGT138OxFdTryDFZOnW2VsbveomjtjegXaWTzxBp4GzJCrhBagiLCvQ7Dicr2ZjNbCphskSkW4xsb_DyAsfqS7ond_BZdvxAVakTgtxxOEs0zd6o4tAc3iV5VWWnohjRA1jEX9z70-C8yOpyv-sV6NR9RWxhNzcL2nUbYCIR3P-N1h2HonzpFuV90ZknUx8c-cYjTH94fKQaHm7EcKy-LXK7eO2QT9svprQ-ovUCBgrcCjDCTW1cVg4tohnXhJRSldei_zy4MCtlYEPM_EhxId0ZhIOW_SEZQmYvI3Q.jpg",
+  "bytes": 88362
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/photo_2026-12-04_14-20-24.jpg",
+  "bytes": 276705
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://gdb.rferl.org/978e8e4b-53e7-4db7-636c-08decd277110_cx20_cy6_cw67_w800_h450.jpg",
+  "bytes": 54053
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/photo_2026-12-04_09-26-27.jpg",
+  "bytes": 196864
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/06/13/1078403176_0:67:1280:787_2072x0_60_0_0_74ff77e2850d97217285ba1be6250a1d.jpg",
+  "bytes": 276577
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 244924
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 319881
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 288650
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 109227
+ }
+]
