@@ -1,0 +1,119 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 97607
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 91314
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 241145
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 20041
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 256583
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 241822
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 93167
+ },
+ {
+  "name": "a8",
+  "ok": true,
+  "file": "a8.html",
+  "bytes": 91607
+ },
+ {
+  "name": "a9",
+  "ok": true,
+  "file": "a9.html",
+  "bytes": 17198
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/IMG_8822.jpeg",
+  "bytes": 48292
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://cdn4.telesco.pe/file/knSz38GjDlsE0P8s4MSUVFW82hOo5RXLIOiIfvTxf7p8KAcJsrKERiZFijDfzhBf66j-BNj9ohgukzrueFZdpzbtVn-9n_863NY_-ylT7kjDOcthM4nq13gQlo-BEdL-aPuVMTq93dvdDOqYQR5IdoE_5ejmRB1ViW0rU-1ndDM9hynFa8hqMP00UX0-w5uDP0EzMb8jfkHiEYVCrtCn-gJ_JKAUSw1KzwGeaCHjzF-5QymvqOlNgcdYif0qIYCh6_NqLSHY73w86hXD7nVy9002gVvCrydyhPC0_MX8zjB9nO26vq93ho36sQO-KlTmi0WMa3EmecE9_M2eACQbhQ.jpg",
+  "bytes": 51180
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e9/08/1a/1070436189_0:108:2048:1260_2072x0_60_0_0_2d8bfc5f29b04aeabe386c40faaa6bef.jpg",
+  "bytes": 276291
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/honai-matbuot-3.jpg",
+  "bytes": 230043
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://cdn4.telesco.pe/file/hz2dkrqALvrbeo6cKmjp_NLNtGYzmojhkvNdgWCPfoGSrv4evj8qJudtxO9j-vtUfZOIJWLAiKIBx2cPRdR8KrBElggV3phXXxiQBbwaDR3fXonI6vjuul28CbtsNEhOKVGqUDvgVrMSPd_vNg3Wme_x4kQbLSHZadXcyYPYQYxpKOD2EnXdUuiMj9X6_rfoaU0QRH91z6TWy3IXBTwIQeTSealolZVHkKoR7a0wSNbw4ibuKb3G9sKl7iSml1R7R-SGhVn73CNajT5We8TqGMqXv7FLbI1yn_s-noGVLGiUBsSahVhgP0wWcsslfAvvDIrtKOV26Xpgwc5BBDB2BQ.jpg",
+  "bytes": 32616
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/11/photo_2026-10-15_11-34-53-1.jpg",
+  "bytes": 305344
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/img_8668.jpg",
+  "bytes": 399996
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/Durrochi-siyoh-.jpg",
+  "bytes": 81295
+ },
+ {
+  "name": "n8",
+  "ok": true,
+  "file": "n8.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e6/04/06/1047419657_0:160:3072:1888_2072x0_60_0_0_822747c53a81dff18dd262a46deecad8.jpg",
+  "bytes": 196895
+ }
+]
