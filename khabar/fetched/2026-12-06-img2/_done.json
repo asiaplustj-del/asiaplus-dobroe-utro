@@ -1,0 +1,14 @@
+[
+ {
+  "name": "n7b",
+  "ok": false,
+  "url": "https://en.wikipedia.org/wiki/Black_francolin",
+  "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+ },
+ {
+  "name": "n7c",
+  "ok": false,
+  "url": "https://ru.wikipedia.org/wiki/Турач",
+  "error": "'ascii' codec can't encode characters in position 10-14: ordinal not in range(128)"
+ }
+]
