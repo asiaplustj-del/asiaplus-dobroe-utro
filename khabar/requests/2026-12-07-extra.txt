@@ -1,0 +1,11 @@
+page a1 https://avesta.tj/2026/12/07/prezidenta-tadzhikistana-vstretili-v-aeroportu-ventyana-s-pochestyami/
+og n1 https://avesta.tj/2026/12/07/prezidenta-tadzhikistana-vstretili-v-aeroportu-ventyana-s-pochestyami/
+page a2 https://t.me/asiaplustj/56363
+page a3 https://t.me/asiaplus/109398
+page a4 https://khovar.tj/2026/12/imr-z-dar-to-ikiston-tuman-mefaroyad-5/
+og n4 https://khovar.tj/2026/12/imr-z-dar-to-ikiston-tuman-mefaroyad-5/
+page a5 https://sputnik.tj/20261206/putin-tajovuzgaron-rusiya-daston-digaron-1082920427.html
+page a6 https://sputnik.tj/20261206/le-pen-ittihodi-avrupo-rusiya-ukraina-guftugu-1082922302.html
+og n6 https://sputnik.tj/20261206/le-pen-ittihodi-avrupo-rusiya-ukraina-guftugu-1082922302.html
+page a7 https://t.me/asiaplus/109396
+page a8 https://tj.sputniknews.ru/20261206/denmark-konflikt-russia-1082915226.html
