@@ -1,0 +1,28 @@
+[
+ {
+  "name": "r4",
+  "ok": false,
+  "url": "https://www.asianews.it/news-en/Dushanbe,-the-village-that-became-the-capital-of-Tajikistan-65438.html",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "name": "r5",
+  "ok": true,
+  "file": "r5.jpg",
+  "src": "https://weproject.media/upload/iblock/cfb/8tpcl3lmjo4604qjdjozxca6d4u2lakp.jpg",
+  "bytes": 214217
+ },
+ {
+  "name": "r6",
+  "ok": true,
+  "file": "r6.png",
+  "src": "https://img-renderer.rambler.ru/api/generate/media/?clusterId=52637624&projectId=6&format=png",
+  "bytes": 449850
+ },
+ {
+  "name": "r7",
+  "ok": false,
+  "url": "https://experience.tripster.ru/journal/articles/dushanbe/",
+  "error": "og:image not found"
+ }
+]
