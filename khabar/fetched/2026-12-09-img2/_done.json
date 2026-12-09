@@ -1,0 +1,77 @@
+[
+ {
+  "name": "c1",
+  "ok": true,
+  "file": "c1.jpg",
+  "src": "https://cdn.anhor.uz/migrated/wp/176922/social.jpg",
+  "bytes": 196494
+ },
+ {
+  "name": "c2",
+  "ok": true,
+  "file": "c2.jpg",
+  "src": "https://storage.kun.uz/source/11/Ou65RsGY_sNVL_tL0Ki7bTdIpZU7_teB.jpg",
+  "bytes": 152750
+ },
+ {
+  "name": "c3",
+  "ok": true,
+  "file": "c3.png",
+  "src": "https://en.trend.az/imagen/3903762",
+  "bytes": 48901
+ },
+ {
+  "name": "c4",
+  "ok": true,
+  "file": "c4.jpg",
+  "src": "https://cdn.anhor.uz/migrated/wp/94397/social.jpg",
+  "bytes": 41686
+ },
+ {
+  "name": "r1",
+  "ok": true,
+  "file": "r1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2025/12/photo_2025-12-01_14-22-50.jpg",
+  "bytes": 136481
+ },
+ {
+  "name": "r2",
+  "ok": false,
+  "url": "https://www.weproject.media/articles/detail/rayony-dushanbe-kotorye-vybirayut-dlya-zhizni-v-2026-godu/?amp=y",
+  "error": "og:image not found"
+ },
+ {
+  "name": "r3",
+  "ok": true,
+  "file": "r3.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2024/02/photo_2024-02-24_10-01-46.jpg",
+  "bytes": 121351
+ },
+ {
+  "name": "d1",
+  "ok": false,
+  "url": "https://www.rferl.org/amp/dushanbe-tajikistan-demolition-architecture-development-soviet/33732917.html",
+  "error": "og:image not found"
+ },
+ {
+  "name": "l1",
+  "ok": true,
+  "file": "l1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/01/16/1074726253_0:0:3148:1771_2072x0_60_0_0_7027a4f93c24ee018554e0b1bccd9c04.jpg",
+  "bytes": 163122
+ },
+ {
+  "name": "l2",
+  "ok": true,
+  "file": "l2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/08/1083015289_0:0:1920:1080_2072x0_60_0_0_5e4de112e8e33edd0fdbf9672562e241.jpg",
+  "bytes": 123301
+ },
+ {
+  "name": "l3",
+  "ok": true,
+  "file": "l3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/08/1083015377_0:100:1920:1180_2072x0_60_0_0_75b1e87d110c103fbfe8b393b4a40600.jpg",
+  "bytes": 112611
+ }
+]
