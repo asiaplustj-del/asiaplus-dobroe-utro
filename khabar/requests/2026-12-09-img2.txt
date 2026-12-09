@@ -1,0 +1,11 @@
+og c1 https://anhor.uz/ru/news/karasu
+og c2 https://kun.uz/ru/news/2026/01/06/tadjikistan-i-uzbekistan-zapuskayut-multimodalnyy-koridor-v-kitay-i-yevropu
+og c3 https://en.trend.az/casia/tajikistan/3903762.html
+og c4 https://anhor.uz/ru/news/uz-tj
+og r1 https://asiaplus.news/?p=397771
+og r2 https://www.weproject.media/articles/detail/rayony-dushanbe-kotorye-vybirayut-dlya-zhizni-v-2026-godu/?amp=y
+og r3 https://asiaplus.news/?p=367274
+og d1 https://www.rferl.org/amp/dushanbe-tajikistan-demolition-architecture-development-soviet/33732917.html
+og l1 https://tj.sputniknews.ru/20261208/cis-prityageniye-strany-moment-1083020231.html
+og l2 https://tj.sputniknews.ru/20261208/cis-sotrudnichestvo-ukrain-1083017898.html
+og l3 https://tj.sputniknews.ru/20261208/lebedev-iranv-cis-novye-gosudarstva-1083014698.html
