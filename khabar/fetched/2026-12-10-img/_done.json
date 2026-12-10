@@ -1,0 +1,63 @@
+[
+ {
+  "name": "n1a",
+  "ok": true,
+  "file": "n1a.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/01/01/1074309615_0:92:1281:812_2072x0_60_0_0_81aa0e227aff4c5da84069968db59116.jpg",
+  "bytes": 244054
+ },
+ {
+  "name": "n2a",
+  "ok": true,
+  "file": "n2a.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e9/0c/10/1073841734_50:66:1280:758_2072x0_60_0_0_0ac6325bfea854294447f7c7421fb46b.jpg",
+  "bytes": 192250
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 90495
+ },
+ {
+  "name": "n3a",
+  "ok": true,
+  "file": "n3a.jpg",
+  "src": "https://cdn4.telesco.pe/file/twzRqO9sonmTJwPbMbvuPdzF2dKFF7jnIgwksw1zPzRPrzrIKH7dlf9Z24ZmDd85M5daanfYytal99Z2V9XEbzKy7OzqEi5feCGFptk86wgSfNsSgdwImAz3xKidNYvuuVB-4P3gWNCrRIIG4pcPp4QhE5ys1nlwGRmkGNfClh6o74a4GtmA2oFKBsJWWalOAUdVByxcPyR95W0fKVsJ3daXbWtCrzeNwB3hsdi2u3XwJ36lOkQYomIfJTQtuE-qow-NS4ckIuvytsTu02PC9ybydRnyEset5-OTSHAPXM_fSpVOWYXq6Q-ur_9ecEXQMyi5FiB14v1DNoK08dIopw.jpg",
+  "bytes": 119543
+ },
+ {
+  "name": "n3b",
+  "ok": true,
+  "file": "n3b.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/55698900693_001932e26f_b.jpg",
+  "bytes": 93216
+ },
+ {
+  "name": "n4a",
+  "ok": true,
+  "file": "n4a.jpg",
+  "src": "https://cdn4.telesco.pe/file/EsWG5SNKvLhugBmiUo9bWT1_Q1CORTrvfgP7fOmnxsEvu4M9dbjb7tPV62N7aHr92aIFUroPocWPw1z7_BPst7DQz7wkyD_DPAA4e-lDB0ZphET8w48lCzfPhP3s8QFQb9JOoHSzxkNspuxrBn04aKXPo-QqPMJxZrjg-38E0Ewb3NtN1SVjhuKnPaUOB5tkMnbUkK-o1VB2wvXhKStyFUkClOxDK93U845HoMr8Jx83EV1LzydfDsu2HIq4f4839YTC7wTd_Zo5ZMKjLPu2TxWvJ3fYbJBC3P8tmunYV9uvIPgN8YWwrGpi9s7aEhuPSv-XMrzMUVwfQWX8HnVLRg.jpg",
+  "bytes": 57608
+ },
+ {
+  "name": "n5a",
+  "ok": true,
+  "file": "n5a.jpg",
+  "src": "https://notesfrompoland.com/wp-content/uploads/2026/12/928264944_1643551201119874_1682728506982911458_na.jpg",
+  "bytes": 589861
+ },
+ {
+  "name": "n6a",
+  "ok": true,
+  "file": "n6a.jpg",
+  "src": "https://gdb.rferl.org/7F15F22B-FD67-4B53-8DD1-006B1694EB64.jpg",
+  "bytes": 182771
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 99757
+ }
+]
