@@ -1,0 +1,101 @@
+[
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://gdb.rferl.org/11317702-906B-493A-82BF-9C94725178CC.jpg",
+  "bytes": 100854
+ },
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 267317
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://cdn4.telesco.pe/file/pH3m3REEPBSwicT9qBEuAfFq1X76mezE0Q9Fn-rMfacmspXZ8FekrHy07qwsmyJKniLJtxFL5sD0OTNS-IW45N2WhoOvNYuDzbPGeejd75Fl5e329-h-lla-SAH_m1OoVAxzpt773wj2gtV6NZDZ1JlRr2hzoFCn9N6ojI-CzSiYUM4EQBPRZjAKiFAzqL-pjsigfeNEw1GrBu_STrkW4aE_Ve6Uldm3N11rLzJOOfHGweDAIijh1csmByXNR0CnAkATdkr-DH3wu0pEe3ME1Phm-sbXCoWZDYoT7ssLekm66jtS1sFPgY-8GGM5_zDFV-eg9IJCq2Sf6zbxjxKERg.jpg",
+  "bytes": 93501
+ },
+ {
+  "name": "n1c",
+  "ok": true,
+  "file": "n1c.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/photo_2026-12-10_08-13-08-2.jpg",
+  "bytes": 211624
+ },
+ {
+  "name": "a1b",
+  "ok": true,
+  "file": "a1b.html",
+  "bytes": 89361
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/IMG_20261210_203038_773.jpg",
+  "bytes": 203303
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 337545
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://gdb.rferl.org/06CC1856-08E0-4C49-8147-A67514A5E146.jpg",
+  "bytes": 131381
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 267549
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0a/13/1081335677_0:94:3072:1822_2072x0_60_0_0_22836724b85fe6e1044106b8c917a80a.jpg",
+  "bytes": 103090
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 96982
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/muboriz-usmonov.jpg",
+  "bytes": 42510
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 252757
+ },
+ {
+  "name": "n3b",
+  "ok": true,
+  "file": "n3b.jpg",
+  "src": "https://cdn4.telesco.pe/file/SmtqDjNuhFFUl08LAXXWJ-hTq4R67CbptTtf7XSR7CUySnDYSgpfCf9qwIRVONoWElsfYjzXl-fEFk6s9V8_5YACR_1ExYuOMvfQnMtJV67bIZznlPG_wnkKKGgSRtLPABd_sC6yeBWjk6Qoji67VaPiapWbzOFNnJJf4CHUIas-2Md0Up9BnLzV-1GdBRZxZFN8FTS2QTSAOEg7FOdbP0jGsTNvLu899oY0HxlSlOOgCk94ukBguRsKkDGHQkKH0sT5QZbloB6u976lTUoAbYN04CzIcTikjpRGDfK5RHEPvm5KsjK_tFTa2MGO260Zn_f6XWjd_POjwU6danx4aA.jpg",
+  "bytes": 73887
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/0a/1083110146_207:0:3031:1588_2072x0_60_0_0_d8fab7f0184810a9b1be5e86b7c963ee.jpg",
+  "bytes": 232792
+ }
+]
