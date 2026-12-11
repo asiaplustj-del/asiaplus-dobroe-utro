@@ -1,0 +1,15 @@
+og n1 https://www.ozodi.org/a/sukhtor-va-tarkish-dar-bokhtar/33916844.html
+page a1 https://www.ozodi.org/a/sukhtor-va-tarkish-dar-bokhtar/33916844.html
+img n1b https://cdn4.telesco.pe/file/pH3m3REEPBSwicT9qBEuAfFq1X76mezE0Q9Fn-rMfacmspXZ8FekrHy07qwsmyJKniLJtxFL5sD0OTNS-IW45N2WhoOvNYuDzbPGeejd75Fl5e329-h-lla-SAH_m1OoVAxzpt773wj2gtV6NZDZ1JlRr2hzoFCn9N6ojI-CzSiYUM4EQBPRZjAKiFAzqL-pjsigfeNEw1GrBu_STrkW4aE_Ve6Uldm3N11rLzJOOfHGweDAIijh1csmByXNR0CnAkATdkr-DH3wu0pEe3ME1Phm-sbXCoWZDYoT7ssLekm66jtS1sFPgY-8GGM5_zDFV-eg9IJCq2Sf6zbxjxKERg.jpg
+og n1c https://asiaplus.news/tg/2026/12/10/14-kas-zahmy-shud-maqomot-barhe-juziyoti-tarkish-va-suhtor-dar-bohtarro-sharh-dodand/
+page a1b https://t.me/s/asiaplustj/56501
+og n2 https://avesta.tj/2026/12/10/kompanii-tadzhikistana-i-malajzii-podpisali-11-dokumentov-o-sotrudnichestve-na-obshhuyu-summu-220-millionov-dollarov-ssha/
+page a2 https://avesta.tj/2026/12/10/kompanii-tadzhikistana-i-malajzii-podpisali-11-dokumentov-o-sotrudnichestve-na-obshhuyu-summu-220-millionov-dollarov-ssha/
+og n3 https://www.ozodi.org/a/javohir-sindarov-shohmotboz-az-uzbekiston-qahramoni-jahon-shud/33917325.html
+page a3 https://www.ozodi.org/a/javohir-sindarov-shohmotboz-az-uzbekiston-qahramoni-jahon-shud/33917325.html
+og n4 https://sputnik.tj/20261210/rubio-ukraina-ima-mushak-bozdoranda-1083082614.html
+page a4 https://sputnik.tj/20261210/rubio-ukraina-ima-mushak-bozdoranda-1083082614.html
+og n5 https://asiaplus.news/2026/12/10/muboriz-usmonov-o-vyzhit-v-dushanbe-rozhdenii-chetvyortogo-rebyonka-i-duete-s-afzalshohom-shodievym/
+page a5 https://asiaplus.news/2026/12/10/muboriz-usmonov-o-vyzhit-v-dushanbe-rozhdenii-chetvyortogo-rebyonka-i-duete-s-afzalshohom-shodievym/
+img n3b https://cdn4.telesco.pe/file/SmtqDjNuhFFUl08LAXXWJ-hTq4R67CbptTtf7XSR7CUySnDYSgpfCf9qwIRVONoWElsfYjzXl-fEFk6s9V8_5YACR_1ExYuOMvfQnMtJV67bIZznlPG_wnkKKGgSRtLPABd_sC6yeBWjk6Qoji67VaPiapWbzOFNnJJf4CHUIas-2Md0Up9BnLzV-1GdBRZxZFN8FTS2QTSAOEg7FOdbP0jGsTNvLu899oY0HxlSlOOgCk94ukBguRsKkDGHQkKH0sT5QZbloB6u976lTUoAbYN04CzIcTikjpRGDfK5RHEPvm5KsjK_tFTa2MGO260Zn_f6XWjd_POjwU6danx4aA.jpg
+og n6 https://tj.sputniknews.ru/20261210/itogi-2026-god-rechi-vladimir-putin-1083128785.html
