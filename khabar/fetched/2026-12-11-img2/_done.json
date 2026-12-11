@@ -1,0 +1,36 @@
+[
+ {
+  "name": "n3c",
+  "ok": true,
+  "file": "n3c.webp",
+  "src": "https://gocdn.daryo.uz/large/2026/12/06/6e3c4b0f778445cf1523eb0422e615bd9e0e31b0936e3e2932f4a68bd50d63ed.webp",
+  "bytes": 69810
+ },
+ {
+  "name": "n3d",
+  "ok": true,
+  "file": "n3d.jpg",
+  "src": "https://resizer.mail.ru/p/4122e286-d164-5f25-9a93-c1b3596fe831/AQAID4Wz3eEamRDCZeJ6ziCFrSpuU-qKeIM8xBU-IztLPoCb3lHEuNVO__xNApwh-yW-I8At74MD5QwD6EGgTPNHsNY.jpg",
+  "bytes": 70818
+ },
+ {
+  "name": "n3e",
+  "ok": true,
+  "file": "n3e.jpg",
+  "src": "https://cdn.anhor.uz/gallery/405db8b7-1ff6-4ba4-8829-327f7b2b047c/v0/social.jpg",
+  "bytes": 71796
+ },
+ {
+  "name": "n3f",
+  "ok": false,
+  "url": "https://uz.kursiv.media/?p=2070352",
+  "error": "og:image not found"
+ },
+ {
+  "name": "n3g",
+  "ok": true,
+  "file": "n3g.webp",
+  "src": "https://gocdn.daryo.uz/large/2026/11/24/16466a390640bb5fbd19c5211e7baeeed0a70cc01bde72ada1716e00fa305216.webp",
+  "bytes": 38796
+ }
+]
