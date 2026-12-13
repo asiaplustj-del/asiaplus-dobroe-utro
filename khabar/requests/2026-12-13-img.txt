@@ -1,0 +1,5 @@
+og n1 https://khovar.tj/2026/12/aksi-nodir-va-musavvarai-tarihii-a-madi-donish-ba-osorhonai-millii-to-ikiston-suporida-shud/
+og n2 https://asiaplus.news/tg/2026/12/12/az-muhojiron-pul-namegiram-pizishki-tojik-chy-guna-behtarin-dilshinosi-rusiyashud/
+img n3 https://ru.themoscowtimes.com/image/article_1360/a6/sh45848.png
+page a2 https://asiaplus.news/tg/2026/12/12/az-muhojiron-pul-namegiram-pizishki-tojik-chy-guna-behtarin-dilshinosi-rusiyashud/
+page a1 https://khovar.tj/2026/12/aksi-nodir-va-musavvarai-tarihii-a-madi-donish-ba-osorhonai-millii-to-ikiston-suporida-shud/
