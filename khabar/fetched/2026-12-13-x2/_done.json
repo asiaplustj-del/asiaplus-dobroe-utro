@@ -1,0 +1,87 @@
+[
+ {
+  "name": "b1",
+  "ok": true,
+  "file": "b1.html",
+  "bytes": 206985
+ },
+ {
+  "name": "m1",
+  "ok": true,
+  "file": "m1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/moshennik.jpg",
+  "bytes": 178824
+ },
+ {
+  "name": "b2",
+  "ok": true,
+  "file": "b2.html",
+  "bytes": 243421
+ },
+ {
+  "name": "m2",
+  "ok": true,
+  "file": "m2.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/foto-s-sajta-tgcnt.ru_.jpg",
+  "bytes": 289295
+ },
+ {
+  "name": "b3",
+  "ok": true,
+  "file": "b3.html",
+  "bytes": 295437
+ },
+ {
+  "name": "m3",
+  "ok": true,
+  "file": "m3.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/images-2.jpg",
+  "bytes": 120855
+ },
+ {
+  "name": "b4",
+  "ok": true,
+  "file": "b4.html",
+  "bytes": 231687
+ },
+ {
+  "name": "m4",
+  "ok": true,
+  "file": "m4.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/hidmat-111.jpg",
+  "bytes": 230788
+ },
+ {
+  "name": "b5",
+  "ok": true,
+  "file": "b5.html",
+  "bytes": 92594
+ },
+ {
+  "name": "m5",
+  "ok": true,
+  "file": "m5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/0b/1083159653_0:0:2816:1583_2072x0_60_0_0_fed9939e207e7d6bc11a18819f2ef42b.jpg",
+  "bytes": 178228
+ },
+ {
+  "name": "m5b",
+  "ok": true,
+  "file": "m5b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/glonas-1.jpg",
+  "bytes": 155666
+ },
+ {
+  "name": "b7",
+  "ok": true,
+  "file": "b7.html",
+  "bytes": 232426
+ },
+ {
+  "name": "m7",
+  "ok": true,
+  "file": "m7.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/uvkb2.jpg",
+  "bytes": 158357
+ }
+]
