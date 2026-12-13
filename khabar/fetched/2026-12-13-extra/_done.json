@@ -1,0 +1,74 @@
+[
+ {
+  "name": "x-asiaplus-home",
+  "ok": true,
+  "file": "x-asiaplus-home.html",
+  "bytes": 241650
+ },
+ {
+  "name": "x-asiaplus-tg-home",
+  "ok": true,
+  "file": "x-asiaplus-tg-home.html",
+  "bytes": 233312
+ },
+ {
+  "name": "x-sputnik-lenta",
+  "ok": true,
+  "file": "x-sputnik-lenta.html",
+  "bytes": 144849
+ },
+ {
+  "name": "x-sputnikru-lenta",
+  "ok": true,
+  "file": "x-sputnikru-lenta.html",
+  "bytes": 151587
+ },
+ {
+  "name": "x-avesta-home",
+  "ok": true,
+  "file": "x-avesta-home.html",
+  "bytes": 355017
+ },
+ {
+  "name": "x-khovar-home",
+  "ok": true,
+  "file": "x-khovar-home.html",
+  "bytes": 189474
+ },
+ {
+  "name": "x-tg-ozodi",
+  "ok": true,
+  "file": "x-tg-ozodi.html",
+  "bytes": 9603
+ },
+ {
+  "name": "x-tg-khovar",
+  "ok": true,
+  "file": "x-tg-khovar.html",
+  "bytes": 26873
+ },
+ {
+  "name": "x-tg-avesta",
+  "ok": true,
+  "file": "x-tg-avesta.html",
+  "bytes": 9604
+ },
+ {
+  "name": "x-tg-sputnik",
+  "ok": true,
+  "file": "x-tg-sputnik.html",
+  "bytes": 26522
+ },
+ {
+  "name": "x-tg-mvd",
+  "ok": true,
+  "file": "x-tg-mvd.html",
+  "bytes": 10890
+ },
+ {
+  "name": "x-tg-kchs",
+  "ok": true,
+  "file": "x-tg-kchs.html",
+  "bytes": 9590
+ }
+]
