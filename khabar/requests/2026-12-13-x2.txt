@@ -1,0 +1,13 @@
+page b1 https://asiaplus.news/2026/12/12/v-dushanbe-zaderzhali-muzhchinu-obeshhavshego-otpravit-grazhdan-na-rabotu-v-latviyu/
+og m1 https://asiaplus.news/2026/12/12/v-dushanbe-zaderzhali-muzhchinu-obeshhavshego-otpravit-grazhdan-na-rabotu-v-latviyu/
+page b2 https://asiaplus.news/tg/2026/12/12/amnistiya-ba-poyon-rasid-oyo-holo-dar-tojikiston-metavon-honai-hudsarona-sohtashudaro-qonuny-kard/
+og m2 https://asiaplus.news/tg/2026/12/12/amnistiya-ba-poyon-rasid-oyo-holo-dar-tojikiston-metavon-honai-hudsarona-sohtashudaro-qonuny-kard/
+page b3 https://avesta.tj/2026/12/12/v-tadzhikistane-za-nezakonnyj-oborot-pirotehniki-grozit-do-dvuh-let-lisheniya-svobody/
+og m3 https://avesta.tj/2026/12/12/v-tadzhikistane-za-nezakonnyj-oborot-pirotehniki-grozit-do-dvuh-let-lisheniya-svobody/
+page b4 https://asiaplus.news/tg/2026/12/12/84-sarbozon-huquqhoyashonro-namedonand-peshnihod-shudaast-ki-hidmati-harby-15-sol-shavad/
+og m4 https://asiaplus.news/tg/2026/12/12/84-sarbozon-huquqhoyashonro-namedonand-peshnihod-shudaast-ki-hidmati-harby-15-sol-shavad/
+page b5 https://sputnik.tj/20261212/rusiya-tojikiston-istgoh-mohvorai-joygir-1083174356.html
+og m5 https://sputnik.tj/20261212/rusiya-tojikiston-istgoh-mohvorai-joygir-1083174356.html
+og m5b https://asiaplus.news/2026/12/12/v-tadzhikistane-razmestyat-stancziyu-rossijskoj-navigaczionnoj-sistemy-glonass/
+page b7 https://asiaplus.news/2026/12/12/bezhenczam-v-tadzhikistane-bolshe-ne-nuzhno-poluchat-razreshenie-na-rabotu-chto-eto-menyaet/
+og m7 https://asiaplus.news/2026/12/12/bezhenczam-v-tadzhikistane-bolshe-ne-nuzhno-poluchat-razreshenie-na-rabotu-chto-eto-menyaet/
