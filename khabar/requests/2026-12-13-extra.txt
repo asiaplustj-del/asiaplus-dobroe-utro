@@ -1,0 +1,12 @@
+page x-asiaplus-home https://asiaplus.news/
+page x-asiaplus-tg-home https://asiaplus.news/tg/
+page x-sputnik-lenta https://sputnik.tj/lenta/
+page x-sputnikru-lenta https://tj.sputniknews.ru/lenta/
+page x-avesta-home https://avesta.tj/
+page x-khovar-home https://khovar.tj/
+page x-tg-ozodi https://t.me/s/ozodi_tj
+page x-tg-khovar https://t.me/s/khovar_tj
+page x-tg-avesta https://t.me/s/avestatj
+page x-tg-sputnik https://t.me/s/sputnik_tj
+page x-tg-mvd https://t.me/s/mvd_tj
+page x-tg-kchs https://t.me/s/kchs_tj
