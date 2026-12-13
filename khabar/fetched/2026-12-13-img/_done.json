@@ -1,0 +1,35 @@
+[
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/IMG_8484.jpeg",
+  "bytes": 55340
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/pizishki-3.jpg",
+  "bytes": 124089
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.png",
+  "src": "https://ru.themoscowtimes.com/image/article_1360/a6/sh45848.png",
+  "bytes": 1840054
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 223108
+ },
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 102105
+ }
+]
