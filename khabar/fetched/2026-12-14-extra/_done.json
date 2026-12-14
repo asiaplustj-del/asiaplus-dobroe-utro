@@ -1,0 +1,68 @@
+[
+ {
+  "name": "ap-home",
+  "ok": true,
+  "file": "ap-home.html",
+  "bytes": 236106
+ },
+ {
+  "name": "ap-tg-home",
+  "ok": true,
+  "file": "ap-tg-home.html",
+  "bytes": 236563
+ },
+ {
+  "name": "ap-news",
+  "ok": true,
+  "file": "ap-news.html",
+  "bytes": 126156
+ },
+ {
+  "name": "avesta-home",
+  "ok": true,
+  "file": "avesta-home.html",
+  "bytes": 355017
+ },
+ {
+  "name": "newstj",
+  "ok": true,
+  "file": "newstj.html",
+  "bytes": 151215
+ },
+ {
+  "name": "sputnik-ru-lenta",
+  "ok": true,
+  "file": "sputnik-ru-lenta.html",
+  "bytes": 150339
+ },
+ {
+  "name": "khovar-tj",
+  "ok": true,
+  "file": "khovar-tj.html",
+  "bytes": 186970
+ },
+ {
+  "name": "tass-rss",
+  "ok": true,
+  "file": "tass-rss.html",
+  "bytes": 64942
+ },
+ {
+  "name": "interfax-rss",
+  "ok": true,
+  "file": "interfax-rss.html",
+  "bytes": 22948
+ },
+ {
+  "name": "fergana",
+  "ok": true,
+  "file": "fergana.html",
+  "bytes": 34911
+ },
+ {
+  "name": "ozodi-rus",
+  "ok": false,
+  "url": "https://rus.ozodi.org/z/2347",
+  "error": "HTTP Error 404: Not Found"
+ }
+]
