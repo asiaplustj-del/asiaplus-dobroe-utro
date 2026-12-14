@@ -1,0 +1,9 @@
+og n1 https://www.m24.ru/news/14122026/975420
+page a6 https://www.m24.ru/news/14122026/975420
+og n1b https://www.mk.ru/incident/2026/12/14/v-kitae-proizoshlo-zemletryasenie-magnitudoy-5-6.html
+og n2 https://sputnik.tj/20261213/maqomot-tojikiston-tamin-nafaqa-muhojir-1083206207.html
+og n3 https://www.interfax.ru/world/1135347
+og n4 https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621
+page a7 https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621
+og n5 https://khovar.tj/2026/12/dar-no-iyai-k-shoniyon-shumorai-garmhona-oi-mavsim-afzudaast/
+page a8 https://www.interfax.ru/russia/1135358
