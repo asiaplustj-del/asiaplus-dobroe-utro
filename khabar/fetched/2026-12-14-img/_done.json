@@ -1,0 +1,62 @@
+[
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://www.m24.ru/b/d/nBkSUhL2h1QgmMmwIL6BrNOp2Z318Ji-mifGnuWR9mOBdDebBizCnTY8qdJf6ReJ58vU9meMMok3Ee2nhSR6ISeO9G1N_wjJ=AUxBb0tsofOhx6x-iJ_SSg.jpg",
+  "bytes": 180101
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 104757
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://static.mk.ru/upload/entities/2026/12/14/01/articles/facebookPicture/a7/41/b6/c6/c5d0e4be1c2be516a93c496bbaee83ea.jpg",
+  "bytes": 972946
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e8/07/1a/1063675811_0:0:3312:1864_2072x0_60_0_0_35cce769b58a86a600f943ac69a81080.jpg",
+  "bytes": 80562
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://www.interfax.ru/aspimg/1135347.jpg",
+  "bytes": 95106
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.webp",
+  "src": "https://storage.kun.uz/source/1/jIUFFwtHM9LSJDBXaXoh3rAoS40iknH2.webp",
+  "bytes": 384060
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 260964
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/garmhona.jpg",
+  "bytes": 110102
+ },
+ {
+  "name": "a8",
+  "ok": true,
+  "file": "a8.html",
+  "bytes": 65128
+ }
+]
