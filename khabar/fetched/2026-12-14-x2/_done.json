@@ -1,0 +1,68 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 90278
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 93694
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 1810
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 71688
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 1805
+ },
+ {
+  "name": "ozodi-home",
+  "ok": true,
+  "file": "ozodi-home.html",
+  "bytes": 139555
+ },
+ {
+  "name": "khovar-rus-rss",
+  "ok": true,
+  "file": "khovar-rus-rss.html",
+  "bytes": 55217
+ },
+ {
+  "name": "kunuz",
+  "ok": true,
+  "file": "kunuz.html",
+  "bytes": 199512
+ },
+ {
+  "name": "kg24",
+  "ok": true,
+  "file": "kg24.html",
+  "bytes": 505108
+ },
+ {
+  "name": "sputnik-tj-lenta",
+  "ok": true,
+  "file": "sputnik-tj-lenta.html",
+  "bytes": 143383
+ },
+ {
+  "name": "ap-tj-news",
+  "ok": true,
+  "file": "ap-tj-news.html",
+  "bytes": 126156
+ }
+]
