@@ -1,0 +1,11 @@
+page ap-home https://asiaplus.news/
+page ap-tg-home https://asiaplus.news/tg/
+page ap-news https://asiaplus.news/news/
+page avesta-home https://avesta.tj/
+page newstj https://news.tj/ru/news
+page sputnik-ru-lenta https://tj.sputniknews.ru/lenta/
+page khovar-tj https://khovar.tj/
+page tass-rss https://tass.ru/rss/v2.xml
+page interfax-rss https://www.interfax.ru/rss.asp
+page fergana https://fergana.agency/news/
+page ozodi-rus https://rus.ozodi.org/z/2347
