@@ -1,0 +1,2 @@
+page b1 https://news.mail.ru/incident/73449591/
+og n1 https://news.mail.ru/incident/73449591/
