@@ -1,0 +1,93 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 233350
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 239747
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 237985
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 101414
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 75733
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 242398
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://gdb.rferl.org/D83812AB-E161-4360-8A12-04ECC2C88C2A.jpg",
+  "bytes": 168507
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://gdb.rferl.org/35B05939-A912-46CD-B60F-6C70452BF7E9.jpg",
+  "bytes": 109874
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://gdb.rferl.org/44DC6340-A661-43D9-93CE-BA3378D318C9.jpg",
+  "bytes": 122322
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/0e/1083230733_0:0:1333:749_2072x0_60_0_0_b53651a3e74f296a521564d8366cc864.jpg",
+  "bytes": 132867
+ },
+ {
+  "name": "n5b",
+  "ok": true,
+  "file": "n5b.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/0e/1083230733_0:0:1333:749_2072x0_60_0_0_b53651a3e74f296a521564d8366cc864.jpg",
+  "bytes": 132867
+ },
+ {
+  "name": "n3b",
+  "ok": true,
+  "file": "n3b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/knr.jpg",
+  "bytes": 308478
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://cdn4.telesco.pe/file/q2TAQSzyhiTY3fnJSoKfep0lMZTqdv_0LiGOnra-Sczh3yzsmbDVDJrJ_mS1GH0oJZouwKRy85iGXFjfZm_fvsxn3IPOTcJQpUF2h2NfkOv9QpPE7ebBTcs3ZRxn3zW67fjCrQJEoBPZq4E2FEpKi2SOMi6tbTnNYOcbggCZb0rFC-OrQLqZ9-9OYbtE_1aBhuQIfH5so2drhg-q299tXsUA2yZ2b1-li0lbMNcFdxcAIePBvBXoHskBG73PQ4nqP-3KtK8N7ObpzzMiiM0_PLlDVBWya07NaQ84oStbIwuYLVfiUqwkak7Bi6ah5zi4hPyRrnghuK-vItXUzELzGg.jpg",
+  "bytes": 129595
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 98871
+ }
+]
