@@ -1,0 +1,14 @@
+page a1 https://asiaplus.news/tg/
+page a2 https://www.ozodi.org/a/jarohati-yak-shahrvandi-tojikiston-dar-sadamae-dar-olmon/33919578.html
+page a3 https://www.ozodi.org/a/zaminlarza-dar-chin-sababi-margi-dahho-kas-shud/33919652.html
+page a4 https://www.ozodi.org/a/yak-shahrvandi-tojikiston-ki-dar-amriko-jazo-girift-ba-dushanbe-bargashtaast/33919617.html
+page a5 https://tj.sputniknews.ru/20261214/novy-god-menu-olive-tajikistan-1083233278.html
+page a6 https://asiaplus.news/
+og n2 https://www.ozodi.org/a/jarohati-yak-shahrvandi-tojikiston-dar-sadamae-dar-olmon/33919578.html
+og n3 https://www.ozodi.org/a/zaminlarza-dar-chin-sababi-margi-dahho-kas-shud/33919652.html
+og n4 https://www.ozodi.org/a/yak-shahrvandi-tojikiston-ki-dar-amriko-jazo-girift-ba-dushanbe-bargashtaast/33919617.html
+og n5 https://tj.sputniknews.ru/20261214/novy-god-menu-olive-tajikistan-1083233278.html
+og n5b https://sputnik.tj/20261214/omoda-kardan-olivye-tojikiston-1083232930.html
+og n3b https://asiaplus.news/2026/12/14/zemletryasenie-na-severo-zapade-kitaya-uneslo-zhizni-61-cheloveka-bolee-120-postradali/
+img n6 https://cdn4.telesco.pe/file/q2TAQSzyhiTY3fnJSoKfep0lMZTqdv_0LiGOnra-Sczh3yzsmbDVDJrJ_mS1GH0oJZouwKRy85iGXFjfZm_fvsxn3IPOTcJQpUF2h2NfkOv9QpPE7ebBTcs3ZRxn3zW67fjCrQJEoBPZq4E2FEpKi2SOMi6tbTnNYOcbggCZb0rFC-OrQLqZ9-9OYbtE_1aBhuQIfH5so2drhg-q299tXsUA2yZ2b1-li0lbMNcFdxcAIePBvBXoHskBG73PQ4nqP-3KtK8N7ObpzzMiiM0_PLlDVBWya07NaQ84oStbIwuYLVfiUqwkak7Bi6ah5zi4hPyRrnghuK-vItXUzELzGg.jpg
+page a7 https://t.me/s/mewrtj
