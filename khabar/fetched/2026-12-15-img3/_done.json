@@ -1,0 +1,43 @@
+[
+ {
+  "name": "c1",
+  "ok": true,
+  "file": "c1.html",
+  "bytes": 94654
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/102663/31/1026633121_0:66:2048:1218_2072x0_60_0_0_34e7d40d71199498d72f53cfdb77a133.jpg",
+  "bytes": 325413
+ },
+ {
+  "name": "n7b",
+  "ok": true,
+  "file": "n7b.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/D-tibbi.jpg",
+  "bytes": 85021
+ },
+ {
+  "name": "n8",
+  "ok": true,
+  "file": "n8.jpg",
+  "src": "https://directus.iamexpat.com/assets/a83839fb-9cf5-4091-8f97-53f2f6d47c13?width=1200&height=630&fit=cover&format=jpg&q=85&v=1796694368",
+  "bytes": 179648
+ },
+ {
+  "name": "n8b",
+  "ok": true,
+  "file": "n8b.jpg",
+  "src": "https://www.aviation24.be/wp-content/uploads/2025/07/Flixbus-crash-1.jpeg",
+  "bytes": 113682
+ },
+ {
+  "name": "n8c",
+  "ok": true,
+  "file": "n8c.jpg",
+  "src": "https://www.zdfheute.de/assets/busunfall-flixbus-a11-100~1280x720?cb=1736650098786",
+  "bytes": 144068
+ }
+]
