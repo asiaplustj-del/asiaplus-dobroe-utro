@@ -1,0 +1,42 @@
+[
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 313297
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://24kgr2.bemint.pro/assets/1781253901682-13eefdec-90e4-4d6b-8b62-ad1c074a416c-grin-karta-ap-newsjpg-optimized.webp",
+  "bytes": 72670
+ },
+ {
+  "name": "a8",
+  "ok": true,
+  "file": "a8.html",
+  "bytes": 228165
+ },
+ {
+  "name": "n8",
+  "ok": true,
+  "file": "n8.jpg",
+  "src": "https://tengrinews.kz/userdata/news/2026/news_615357/resize/photo_560792.jpg",
+  "bytes": 372449
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.webp",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/khadzh-2.jpg.webp",
+  "bytes": 124484
+ },
+ {
+  "name": "n1c",
+  "ok": true,
+  "file": "n1c.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/102076/57/1020765752_0:0:3071:1728_2072x0_60_0_0_4d9764063938d185565d22567e52b799.jpg",
+  "bytes": 427997
+ }
+]
