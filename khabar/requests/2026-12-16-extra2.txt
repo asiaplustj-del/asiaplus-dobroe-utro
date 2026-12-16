@@ -1,0 +1,17 @@
+# статьи и фото кандидатов 2026-12-16
+page a1 https://asiaplus.news/tg/2026/12/15/800-somony-garontar-shud-kumitai-din-arzishi-safari-haj-2027-ro-elon-kard/
+og n1 https://asiaplus.news/tg/2026/12/15/800-somony-garontar-shud-kumitai-din-arzishi-safari-haj-2027-ro-elon-kard/
+page a2 https://tj.sputniknews.ru/20261215/natsbank-tajikistan-tsifrovye-finansovye-uslugi-1083276178.html
+og n2 https://tj.sputniknews.ru/20261215/natsbank-tajikistan-tsifrovye-finansovye-uslugi-1083276178.html
+page a3 https://asiaplus.news/2026/12/15/luchshie-hity-tadzhikistana-za-poslednie-30-let-kak-proshla-tarona-music-award-2026/
+og n3 https://asiaplus.news/2026/12/15/luchshie-hity-tadzhikistana-za-poslednie-30-let-kak-proshla-tarona-music-award-2026/
+page a4 https://khovar.tj/2026/12/dar-no-iyai-asht-majdonchai-varzish-va-tarabhonai-zamonav-iftito-gardid/
+og n4 https://khovar.tj/2026/12/dar-no-iyai-asht-majdonchai-varzish-va-tarabhonai-zamonav-iftito-gardid/
+page a5 https://ria.ru/20261216/ukraina-2138666435.html
+og n5 https://ria.ru/20261216/ukraina-2138666435.html
+page a6 https://ria.ru/20261216/tramp-2138667118.html
+og n6 https://ria.ru/20261216/tramp-2138667118.html
+page kg24 https://24.kg/rss/
+page kunuz https://kun.uz/ru/news/rss
+page tengri https://tengrinews.kz/news.rss
+page tg-ap-tj https://t.me/s/asiaplustj
