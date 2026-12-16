@@ -1,0 +1,86 @@
+[
+ {
+  "name": "asiaplus-home",
+  "ok": true,
+  "file": "asiaplus-home.html",
+  "bytes": 240749
+ },
+ {
+  "name": "asiaplus-rss2",
+  "ok": true,
+  "file": "asiaplus-rss2.html",
+  "bytes": 520692
+ },
+ {
+  "name": "avesta-home",
+  "ok": true,
+  "file": "avesta-home.html",
+  "bytes": 354725
+ },
+ {
+  "name": "newstj",
+  "ok": true,
+  "file": "newstj.html",
+  "bytes": 156326
+ },
+ {
+  "name": "sputnik-lenta",
+  "ok": true,
+  "file": "sputnik-lenta.html",
+  "bytes": 149615
+ },
+ {
+  "name": "sputnik-tj-lenta",
+  "ok": true,
+  "file": "sputnik-tj-lenta.html",
+  "bytes": 141220
+ },
+ {
+  "name": "khovar-home",
+  "ok": true,
+  "file": "khovar-home.html",
+  "bytes": 204442
+ },
+ {
+  "name": "tass-rss",
+  "ok": true,
+  "file": "tass-rss.html",
+  "bytes": 62044
+ },
+ {
+  "name": "ria-rss",
+  "ok": true,
+  "file": "ria-rss.html",
+  "bytes": 63781
+ },
+ {
+  "name": "fergana-rss",
+  "ok": false,
+  "url": "https://fergana.agency/rss/",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "name": "tg-khovar",
+  "ok": true,
+  "file": "tg-khovar.html",
+  "bytes": 26873
+ },
+ {
+  "name": "tg-sputnik",
+  "ok": true,
+  "file": "tg-sputnik.html",
+  "bytes": 9729
+ },
+ {
+  "name": "tg-ozodi2",
+  "ok": true,
+  "file": "tg-ozodi2.html",
+  "bytes": 118441
+ },
+ {
+  "name": "tg-asiaplus2",
+  "ok": true,
+  "file": "tg-asiaplus2.html",
+  "bytes": 128684
+ }
+]
