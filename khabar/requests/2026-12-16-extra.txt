@@ -1,0 +1,15 @@
+# доп. источники 2026-12-16
+page asiaplus-home https://asiaplus.news/
+page asiaplus-rss2 https://asiaplus.news/feed/?nocache=1612
+page avesta-home https://avesta.tj/
+page newstj https://news.tj/ru/news
+page sputnik-lenta https://tj.sputniknews.ru/lenta/
+page sputnik-tj-lenta https://sputnik.tj/lenta/
+page khovar-home https://khovar.tj/
+page tass-rss https://tass.ru/rss/v2.xml
+page ria-rss https://ria.ru/export/rss2/archive/index.xml
+page fergana-rss https://fergana.agency/rss/
+page tg-khovar https://t.me/s/khovar_tj
+page tg-sputnik https://t.me/s/sputniktj
+page tg-ozodi2 https://t.me/s/radioozodi
+page tg-asiaplus2 https://t.me/s/asiaplus
