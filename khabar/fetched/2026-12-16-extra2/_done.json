@@ -1,0 +1,104 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 216311
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2020/09/khadzh-1.jpg",
+  "bytes": 113312
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 96260
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/04/1082866467_0:27:1422:827_2072x0_60_0_0_584091bda6e4695fa2a666de91404767.jpg",
+  "bytes": 391274
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 251677
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/tarona-glav-1536x1024.jpg",
+  "bytes": 213867
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 105230
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/936448340_931013086691164_3054282237009402711_n.jpg",
+  "bytes": 63392
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 208386
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn21.imgria.ru/images/sharing/article/2138666435.jpg?21370014461797374924",
+  "bytes": 90611
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 224998
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://cdnn21.imgria.ru/images/sharing/article/2138667118.jpg?21383410701797375406",
+  "bytes": 71050
+ },
+ {
+  "name": "kg24",
+  "ok": true,
+  "file": "kg24.html",
+  "bytes": 44974
+ },
+ {
+  "name": "kunuz",
+  "ok": true,
+  "file": "kunuz.html",
+  "bytes": 17386
+ },
+ {
+  "name": "tengri",
+  "ok": true,
+  "file": "tengri.html",
+  "bytes": 813041
+ },
+ {
+  "name": "tg-ap-tj",
+  "ok": true,
+  "file": "tg-ap-tj.html",
+  "bytes": 167348
+ }
+]
