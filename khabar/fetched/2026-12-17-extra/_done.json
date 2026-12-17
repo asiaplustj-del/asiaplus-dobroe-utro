@@ -1,0 +1,107 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 102507
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e8/01/17/1061372127_0:0:1332:749_2072x0_60_0_0_6c7e95191d897e7ea8ea6528f3637246.jpg",
+  "bytes": 64514
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 96745
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/10/1083298981_0:22:1280:742_2072x0_60_0_0_cd33942b1454628655b2394caa833f2e.jpg",
+  "bytes": 139012
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdn4.telesco.pe/file/DHQpg8Rv2YM2WTzREdu6dns5A1HvZJVZNL7Pkug_WVG_9RqTcGywaFeP2uMk8Boearn8QGIcZopEbjWupEmfjsLx9jG5eik7YVCe8Ik4gk2aqgKt5Jm7SCDGJu-PfTHQnFwvtooUChKdzXx6s13KWErjWvAnJhr05Byzw6C17S8izWp0P6r-x2FAzShXec87j0LwPsG0jI9mEQN4ohQvIN6bXqomHSDHGPj2tjRlMJh7fQ6iTggVUZxjzHYuwpO2gdV3ApFLRT3RO_5k-SYiskhxE9llnoGNAVsg76dRhEBgADOyd964m77BGqLvnaGFwwKEt8JI-dCe7VvLCRcAcg",
+  "bytes": 20476
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 110299
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/IMG_8893.jpeg",
+  "bytes": 54452
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 295496
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/mmexport1797425993372.jpg",
+  "bytes": 63211
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 265051
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/zhavohir-sindarov4.jpg",
+  "bytes": 174479
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 103758
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/image001-15.jpg",
+  "bytes": 142142
+ },
+ {
+  "name": "a8",
+  "ok": true,
+  "file": "a8.html",
+  "bytes": 244929
+ },
+ {
+  "name": "n8",
+  "ok": true,
+  "file": "n8.png",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/trudovye-migranty.png",
+  "bytes": 3702447
+ },
+ {
+  "name": "n9",
+  "ok": true,
+  "file": "n9.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/IMG_8890.jpeg",
+  "bytes": 70535
+ }
+]
