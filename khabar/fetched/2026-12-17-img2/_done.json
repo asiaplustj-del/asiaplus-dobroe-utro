@@ -1,0 +1,37 @@
+[
+ {
+  "name": "p1",
+  "ok": true,
+  "file": "p1.jpg",
+  "src": "https://www.spot.uz/media/img/2018/11/xHecgC15421103638961_l.jpg",
+  "bytes": 156432
+ },
+ {
+  "name": "p2",
+  "ok": true,
+  "file": "p2.png",
+  "src": "https://static.s3.novayagazeta.eu/static/previews/2025/04/10/migrantov-iz-tadzhikistana-ne-ostanavlivaet-uzhestochenie-migratsionnoi-politiki-v-rossii.12889565.png",
+  "bytes": 1078632
+ },
+ {
+  "name": "p3",
+  "ok": true,
+  "file": "p3.jpg",
+  "src": "https://storage.yandexcloud.net/moskvichmag/uploads/2022/11/mmc1.jpg",
+  "bytes": 488974
+ },
+ {
+  "name": "p4",
+  "ok": true,
+  "file": "p4.jpg",
+  "src": "https://msk1.ru/html-to-img/og/yOXsIsMk-DNjIwaaXSIWTA/article-id7334096-16x9.jpg?1790949106",
+  "bytes": 199997
+ },
+ {
+  "name": "c1",
+  "ok": true,
+  "file": "c1.jpg",
+  "src": "https://www.kathmanduandbeyond.com/wp-content/uploads/2025/07/State-Tajikistan-Circus-Dushanbe-Tajikistan-MAY25-11.jpg",
+  "bytes": 98766
+ }
+]
