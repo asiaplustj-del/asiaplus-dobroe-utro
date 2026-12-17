@@ -1,0 +1,16 @@
+page a1 https://tj.sputniknews.ru/20261216/stoimost-patenta-migrantov-regionah-russia-2027-god-1083304254.html
+og n1 https://sputnik.tj/20261216/patent-muhojiron-sol-2027-garon-rusia-1083303234.html
+page a2 https://tj.sputniknews.ru/20261216/muftii-russia-tajikistan-memorandum-vzaimoponimanii-1083307087.html
+og n2 https://tj.sputniknews.ru/20261216/muftii-russia-tajikistan-memorandum-vzaimoponimanii-1083307087.html
+img n3 https://cdn4.telesco.pe/file/DHQpg8Rv2YM2WTzREdu6dns5A1HvZJVZNL7Pkug_WVG_9RqTcGywaFeP2uMk8Boearn8QGIcZopEbjWupEmfjsLx9jG5eik7YVCe8Ik4gk2aqgKt5Jm7SCDGJu-PfTHQnFwvtooUChKdzXx6s13KWErjWvAnJhr05Byzw6C17S8izWp0P6r-x2FAzShXec87j0LwPsG0jI9mEQN4ohQvIN6bXqomHSDHGPj2tjRlMJh7fQ6iTggVUZxjzHYuwpO2gdV3ApFLRT3RO_5k-SYiskhxE9llnoGNAVsg76dRhEBgADOyd964m77BGqLvnaGFwwKEt8JI-dCe7VvLCRcAcg
+page a4 https://khovar.tj/2026/12/bajni-to-ikiston-va-umon-sozishnoma-dar-borai-bekor-namudani-talaboti-ravodid-baroi-dorandagoni-shinosnoma-oi-diplomat-hizmat-va-mahsus-ba-imzo-rasid/
+og n4 https://khovar.tj/2026/12/bajni-to-ikiston-va-umon-sozishnoma-dar-borai-bekor-namudani-talaboti-ravodid-baroi-dorandagoni-shinosnoma-oi-diplomat-hizmat-va-mahsus-ba-imzo-rasid/
+page a5 https://avesta.tj/2026/12/16/si-tszinpin-i-donald-tramp-obsudili-perspektivy-dvustoronnego-sotrudnichestva-v-majami/
+og n5 https://avesta.tj/2026/12/16/si-tszinpin-i-donald-tramp-obsudili-perspektivy-dvustoronnego-sotrudnichestva-v-majami/
+page a6 https://asiaplus.news/2026/12/16/uzbekistan-pokoril-shahmatnyj-mir-a-chego-ne-hvataet-tadzhikistanu-dlya-bolshogo-proryva/
+og n6 https://asiaplus.news/2026/12/16/uzbekistan-pokoril-shahmatnyj-mir-a-chego-ne-hvataet-tadzhikistanu-dlya-bolshogo-proryva/
+page a7 https://khovar.tj/2026/12/dar-no-iyai-yovon-kishti-kartoshka-o-oz-gardid/
+og n7 https://khovar.tj/2026/12/dar-no-iyai-yovon-kishti-kartoshka-o-oz-gardid/
+page a8 https://asiaplus.news/2026/12/16/chego-net-v-novom-zakone-tadzhikistana-o-migraczii/
+og n8 https://asiaplus.news/2026/12/16/chego-net-v-novom-zakone-tadzhikistana-o-migraczii/
+og n9 https://khovar.tj/2026/12/dar-dushanbe-voh-rii-vazironi-kor-oi-hori-ii-to-ikiston-va-umon-barguzor-gardid/
