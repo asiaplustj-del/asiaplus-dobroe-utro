@@ -1,0 +1,11 @@
+page a1 https://www.ozodi.org/a/navori-bastai-pulho-dar-marzi-tojikistonu-qirghiziston/33922871.html
+page a2 https://sputnik.tj/20261217/gardish-mol-tojikiston-iiao-afzoyad-video-1083349933.html
+page a3 https://sputnik.tj/20261217/putin-ia-samt-militarizatsiya-fishor-tahrim-1083351033.html
+og n1 https://www.ozodi.org/a/navori-bastai-pulho-dar-marzi-tojikistonu-qirghiziston/33922871.html
+og n2 https://asiaplus.news/tg/2026/12/17/korvon-chor-ruz-basta-meshavad-boz-kadom-bozorhoi-dushanbe-ba-munosibati-soli-nav-kor-namekunand/
+og n3 https://sputnik.tj/20261217/gardish-mol-tojikiston-iiao-afzoyad-video-1083349933.html
+og n4 https://asiaplus.news/tg/2026/12/17/abdulloh-ghurbaty-rasman-ba-ozody-baromad/
+img n5 https://cdn4.telesco.pe/file/vW422NcyBm1LHTEdYKIJObICa9M_Ddo24wQo9bgkahG7uar0BJshaRvsHp_yFCfNEODdZcv1J3AoJH4vpdAZkeoVKpQO99WmcCksy7y42XqjQqUJYOo0Gphnbz0WqME9q4U0m1DVRDvuTkMnPGWi-tV5Rtv2UVqs-c14fa7NLA4-qZQ9OuRHW7XY6MOL2xbWg7-2f4obKipJRjXJBTRP3R_5M37Glpy4GV_hB4KWyKfLkDjsT_G8UutHj8_uVC3eYwz5vXX99IXfV8F5yi6-dvcPgMgcCkx5a29Y3FobnALhQp3TE9HMu4A9cG7cAf_EdajSx6iPTpo8UuKKmUbHOw
+og n6 https://sputnik.tj/20261217/putin-ia-samt-militarizatsiya-fishor-tahrim-1083351033.html
+og n7 https://asiaplus.news/tg/2026/12/17/otash-to-osmon-merasid-pas-az-otashsuzii-buzurg-dar-bohtar-chy-boqy-mond/
+og n8 https://www.ozodi.org/a/cpj-341-khabarnigor-dar-jahon-zindoni-hastand/33922881.html
