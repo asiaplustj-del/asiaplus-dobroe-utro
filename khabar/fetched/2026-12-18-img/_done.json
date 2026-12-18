@@ -1,0 +1,76 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 309386
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 72709
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 100687
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://gdb.rferl.org/C0D10464-E02B-4B1D-8567-370485315FD6_cx0_cy40_cw0_w1200_h630.jpg",
+  "bytes": 164833
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/photo_2026-12-17_10-17-16.jpg",
+  "bytes": 210985
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/11/1083349428_0:0:1920:1080_2072x0_60_0_0_fba647cc92a8b1a88148c95b5ce61b69.jpg",
+  "bytes": 62451
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/abdulloh.jpg",
+  "bytes": 188137
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdn4.telesco.pe/file/vW422NcyBm1LHTEdYKIJObICa9M_Ddo24wQo9bgkahG7uar0BJshaRvsHp_yFCfNEODdZcv1J3AoJH4vpdAZkeoVKpQO99WmcCksy7y42XqjQqUJYOo0Gphnbz0WqME9q4U0m1DVRDvuTkMnPGWi-tV5Rtv2UVqs-c14fa7NLA4-qZQ9OuRHW7XY6MOL2xbWg7-2f4obKipJRjXJBTRP3R_5M37Glpy4GV_hB4KWyKfLkDjsT_G8UutHj8_uVC3eYwz5vXX99IXfV8F5yi6-dvcPgMgcCkx5a29Y3FobnALhQp3TE9HMu4A9cG7cAf_EdajSx6iPTpo8UuKKmUbHOw",
+  "bytes": 13828
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/0a/1083087819_0:45:3095:1787_2072x0_60_0_0_ef6616f81bca5ff709663c379a89ff66.jpg",
+  "bytes": 87894
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/oblozhka-1.jpg",
+  "bytes": 229416
+ },
+ {
+  "name": "n8",
+  "ok": true,
+  "file": "n8.jpg",
+  "src": "https://gdb.rferl.org/884b73b1-67f0-4f6f-9541-08dd5c87a9a5_w1200_h630.jpg",
+  "bytes": 73983
+ }
+]
