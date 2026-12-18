@@ -1,0 +1,22 @@
+[
+ {
+  "name": "k1",
+  "ok": true,
+  "file": "k1.png",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/qobiljon-2.png",
+  "bytes": 1807383
+ },
+ {
+  "name": "h1",
+  "ok": true,
+  "file": "h1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/ekodrajv.jpg",
+  "bytes": 162798
+ },
+ {
+  "name": "h2",
+  "ok": true,
+  "file": "h2.html",
+  "bytes": 106060
+ }
+]
