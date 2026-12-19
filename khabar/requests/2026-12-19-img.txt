@@ -1,0 +1,16 @@
+og n1a https://asiaplus.news/2026/12/18/v-tadzhikistane-zapretili-vvoz-avtomobilej-starshe-10-let/
+og n1b https://www.ozodi.org/a/man-i-ovardani-moshinhoi-az-10-sola-bolo-ba-tojikiston/33923324.html
+page a1 https://asiaplus.news/2026/12/18/v-tadzhikistane-zapretili-vvoz-avtomobilej-starshe-10-let/
+og n2a https://t.me/asiaplus/110074
+og n2b https://t.me/asiaplustj/56739
+img n2c https://cdn4.telesco.pe/file/qxuIzFMx80MJlk8amb_8koazDjKgVkbESEnSbty5LwVrVzHzmqkNRva_MUNRRerTmLTvpzlHv9HyYtJwSBIUZ4nKbIiA2wcEruyGcoLVQ99kRZxio1VQrAtkZqu4hFYE3MBga3xANTv0694H0k6PUKFwmtWsgHodUeqw2Rnjouqytxv_lGUhaKPHM3lMkAowhmnz9p9SmXKzHLK2tWD41OdmzbFAzPChs7OKB9ElnUgrK63-pnNxQ0UtGPWIPTG_z5jL66gc6-75BgN5vibrGWRRU5634xW5R5SNbykRBdIoxRHOpwfNza5DL-gifDWd-MxbXyDQrvri7WaCYQ-5Yg.jpg
+og n3a https://khovar.tj/rus/2026/12/agentstvo-po-gidrometeorologii-tadzhikistana-preduprezhdaet-o-poholodanii/
+og n3b https://avesta.tj/2026/12/17/v-tadzhikistane-19-dekabrya-ozhidaetsya-shod-snezhnyh-lavin/
+og n3c https://vecherka.tj/archives/75716
+og n4a https://www.tatar-inform.ru/news/v-rossii-za-god-na-10-snizilos-kolicestvo-vexavsix-migrantov-6053298
+og n4b https://24.kg/english/359750__Number_of_migrants_in_Russia_decreased_by_10_percent__Interior_Ministry
+img n5a https://cdn4.telesco.pe/file/cJE7YT0qho-r_--NcnRtABhvzCew3tH9Gdv5ccudA8v3LQx7xRrtL34yAqxWiuJGfLcXlFQwBnAQZX1gQhEMCpB26IEHa0xLifYJA--siRgxjIZ0_4ZCEdakAQbcsn2pIplbPTmrPyDDe2RvGPTM7HbuxHWQAHSD_8pJmegA_aFA7ViptDG8i69LWWFRZKoO0ulgCtf9-JsEFjmOqDUDeiT78Snm0YO47YnGW8vjQj8sYX7EZEiCcUkWFBW69MJzw4fc92vfl_nG58ZXxRCjU0THdRH1FeL4zkwhCcCaZzkm-v1g6oSwKvvkbLWOFyhb_FXtrQ9CjfuEfRoYzdUvZw.jpg
+og n5b https://khovar.tj/2026/12/peshvoi-millat-emomal-ra-mon-prezidenti-federatsiyai-bajnalmilalii-udo-marius-vizerro-ba-uzur-paziruftand/
+img n6a https://cdn4.telesco.pe/file/buObQh2MnqeOnBCPt-FkgI7cno9vSWq2QFw4Y7zqCu52QTli2HmLboijSvFahdJ2M1g6CKBcwR-54eBcjPfLK1MF0K-3GT7C5SCsh5Pc5TI5TIeoUNQvYiNsqlW68j272O0VY9ZBSJtVVW1eRghA-aqqkZGKLcjpuJ_hmJeIplklOKwSToxRbUw_k4qqOy5U5azzJSp_D9EXJxXNuH2EKqdRjOELVE2EtBKGaK0p6350aNfJD6f72bKoupcXgGPbpzqYOVZcmqd9XPNZXUgySJr-wU17793gjvE9b_tyha-IkSYDn4DPawlPY__D9jPjooeG0gMr4_RkAbnALmnjzQ.jpg
+og n7a https://fontanka.ru/2026/12/19/76844659
+page a7 https://fontanka.ru/2026/12/19/76844659
