@@ -1,0 +1,37 @@
+[
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdn-uz.kursiv.media/wp-content/uploads/2026/12/3363ea81981e1db8d5a0.jpg",
+  "bytes": 128837
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://static.mk.ru/upload/entities/2026/12/20/01/articles/facebookPicture/8b/02/8f/15/e410d86deab89d242771cfa4f626e84a.jpg",
+  "bytes": 196832
+ },
+ {
+  "name": "n4b",
+  "ok": true,
+  "file": "n4b.jpg",
+  "src": "https://images.news.ru/2026/12/20/N8eAMF4kwzN7kA1KVjyPv4xLakLbMOXus1APevsm_1200.jpg",
+  "bytes": 86975
+ },
+ {
+  "name": "n4c",
+  "ok": true,
+  "file": "n4c.jpg",
+  "src": "https://tafs.uz/media/news/c1/c10965b8be56befe2b5daa0457dcc840c623ab736d04506cd9b398ac90291754.jpg",
+  "bytes": 331724
+ },
+ {
+  "name": "n5b",
+  "ok": true,
+  "file": "n5b.jpg",
+  "src": "http://bombardir.ru/images/nut_news/social/6d7c4216dd25ff50dbfd8642cc46e377.jpg",
+  "bytes": 865657
+ }
+]
