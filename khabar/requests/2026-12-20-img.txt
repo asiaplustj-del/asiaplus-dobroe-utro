@@ -1,0 +1,6 @@
+page a4 https://tass.ru/proisshestviya/28435859
+page a5 https://tass.ru/sport/28435873
+og n4 https://tass.ru/proisshestviya/28435859
+og n5 https://tass.ru/sport/28435873
+og n1b https://asiaplus.news/2026/12/19/istoricheskoe-zoloto-emomali-nurali-stal-pervym-chempionom-world-judo-masters-iz-tadzhikistana/
+og n1c https://asiaplus.news/en/2026/12/19/historic-gold-emomali-nurali-becomes-first-tajikistan-champion-at-world-judo-masters/
