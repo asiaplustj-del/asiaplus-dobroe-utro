@@ -1,0 +1,77 @@
+[
+ {
+  "name": "asiaplus-en",
+  "ok": true,
+  "file": "asiaplus-en.html",
+  "bytes": 300381
+ },
+ {
+  "name": "centralasia",
+  "ok": true,
+  "file": "centralasia.html",
+  "bytes": 69294
+ },
+ {
+  "name": "tass-sng",
+  "ok": true,
+  "file": "tass-sng.html",
+  "bytes": 66913
+ },
+ {
+  "name": "ozodi-rus",
+  "ok": true,
+  "file": "ozodi-rus.html",
+  "bytes": 35018
+ },
+ {
+  "name": "news-tj",
+  "ok": true,
+  "file": "news-tj.html",
+  "bytes": 240513
+ },
+ {
+  "name": "vestnik",
+  "ok": true,
+  "file": "vestnik.html",
+  "bytes": 787515
+ },
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 212530
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 116538
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 92135
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/zhan_klod_van_damm_priehal_v_dushanbe_foto.jpg",
+  "bytes": 166809
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdn4.telesco.pe/file/C-vpvYP7nZ8vhfv117yrhAksGxaNsHMtHCW5DjckoQK8ZMn_V1Rj5PpuwnB1EgYt_C5d1qt5CWWOCm-LQtipAsQaUw8OOwkMm1pVMolZiFa3_tFM-Jx7U1I64lrlcQmSUD-9X2kR8vAEayr13XhCtGlKimh5fHHQpQiNoLSQabtOktNXRKeJFPUstYbeuxvaqxlSyQNXNVbSWtYusHBOFAojnE9O0EqbEPAUL9aP_R08JSnpkTMdWv4WGq6S1FnFE1cbrdHA1VSHDyw8jjnR7mSW0eHJS_8G4r5d53KHl97aDu-Dx7QpKlmpjCRu253XKHGesk9xrkf5kvwqGCz-fw.jpg",
+  "bytes": 88920
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e9/06/02/1067806027_0:160:3072:1888_2072x0_60_0_0_b83a75877faa7025357de0e6660c85da.jpg",
+  "bytes": 276010
+ }
+]
