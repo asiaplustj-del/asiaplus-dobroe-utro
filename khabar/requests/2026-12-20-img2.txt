@@ -1,0 +1,5 @@
+img n5 https://cdn-uz.kursiv.media/wp-content/uploads/2026/12/3363ea81981e1db8d5a0.jpg
+img n4 https://static.mk.ru/upload/entities/2026/12/20/01/articles/facebookPicture/8b/02/8f/15/e410d86deab89d242771cfa4f626e84a.jpg
+og n4b https://news.ru/world/u-granicy-turcii-s-armeniej-proizoshlo-zemletryasenie
+og n4c https://tafs.uz/ru/2026/12/20/zemletryasenie-magnitudoy-5-3-proizoshlo-v-turtsii-bliz-granitsy-s-armeniey
+og n5b https://bombardir.ru/news/839641-primera-barselona-v-menshinstve-razgromila-sosedad-zaharyana-30
