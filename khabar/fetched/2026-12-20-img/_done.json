@@ -1,0 +1,40 @@
+[
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 1810
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 1801
+ },
+ {
+  "name": "n4",
+  "ok": false,
+  "url": "https://tass.ru/proisshestviya/28435859",
+  "error": "og:image not found"
+ },
+ {
+  "name": "n5",
+  "ok": false,
+  "url": "https://tass.ru/sport/28435873",
+  "error": "og:image not found"
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/emomali-nurali-1.jpg",
+  "bytes": 195528
+ },
+ {
+  "name": "n1c",
+  "ok": true,
+  "file": "n1c.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/emomali-nurali-1.jpg",
+  "bytes": 195528
+ }
+]
