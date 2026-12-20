@@ -1,0 +1,12 @@
+page asiaplus-en https://asiaplus.news/en/feed/
+page centralasia https://centralasia.media/
+page tass-sng https://tass.ru/rss/v2.xml
+page ozodi-rus https://rus.ozodi.org/api/
+page news-tj https://news.tj/
+page vestnik https://www.sports.ru/martialarts/1117479593-rossijskaya-dzyudoistka-tajmazova-vzyala-serebro-na-masterse-v-dushanb.html
+page a1 https://asiaplus.news/2026/12/19/zhan-klod-van-damm-vpervye-priehal-v-dushanbe/
+page a2 https://t.me/s/asiaplustj/56760
+page a3 https://sputnik.tj/20261219/hisob-chi-gardish-mol-rusiya-tojikiston-afzoish-1083405909.html
+og n1 https://asiaplus.news/2026/12/19/zhan-klod-van-damm-vpervye-priehal-v-dushanbe/
+img n2 https://cdn4.telesco.pe/file/C-vpvYP7nZ8vhfv117yrhAksGxaNsHMtHCW5DjckoQK8ZMn_V1Rj5PpuwnB1EgYt_C5d1qt5CWWOCm-LQtipAsQaUw8OOwkMm1pVMolZiFa3_tFM-Jx7U1I64lrlcQmSUD-9X2kR8vAEayr13XhCtGlKimh5fHHQpQiNoLSQabtOktNXRKeJFPUstYbeuxvaqxlSyQNXNVbSWtYusHBOFAojnE9O0EqbEPAUL9aP_R08JSnpkTMdWv4WGq6S1FnFE1cbrdHA1VSHDyw8jjnR7mSW0eHJS_8G4r5d53KHl97aDu-Dx7QpKlmpjCRu253XKHGesk9xrkf5kvwqGCz-fw.jpg
+og n3 https://sputnik.tj/20261219/hisob-chi-gardish-mol-rusiya-tojikiston-afzoish-1083405909.html
