@@ -42,7 +42,7 @@ body.render .vp{width:1080px;height:1920px}
 /* ---------- главная новость ---------- */
 .hero{position:absolute;left:var(--M);right:var(--M);top:470px}
 .photo{position:relative;height:560px;border-radius:40px;overflow:hidden;background:#1B1B22;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.photo .im{position:absolute;inset:0;background-size:cover;background-position:center}
+.photo .im{position:absolute;inset:0;background-size:cover;background-position:50% 30%;transform-origin:50% 30%}
 .photo .fb{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(closest-side,rgba(227,35,44,.28),transparent)}
 .photo .fb svg{width:260px;height:260px}
 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(8,8,11,.5))}
@@ -168,7 +168,7 @@ function build(D){
   </div>`;
 
   const hero=`<div class="hero" style="--hx:${HX}s">
-    <div class="photo a-pop" style="--d:.5s">${main.img?`<div class="im" style="background-image:url('${main.img}')"></div>`:`<div class="fb">${ico(main.cat,"#FF4A52")}</div>`}</div>
+    <div class="photo a-pop" style="--d:.5s">${main.img?`<div class="im" style="background-image:url('${main.img}');background-position:${main.pos||"50% 30%"};transform-origin:${main.origin||main.pos||"50% 30%"}"></div>`:`<div class="fb">${ico(main.cat,"#FF4A52")}</div>`}</div>
     <div class="chip a-pop" style="--d:.95s">${ico(main.cat,"#fff")}${(CAT[main.cat]||CAT.jomea)[0]}</div>
     <div class="htitle">${lines(main.text,22).map((l,i)=>`<span class="hl"><span style="--d:${(1.1+i*.14).toFixed(2)}s">${esc(l)}</span></span>`).join("")}</div>
   </div>`;

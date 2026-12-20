@@ -2,7 +2,8 @@
 Рендер объединённой утренней рубрики (Азия-Плюс, Shorts 1080×1920, ~38 с):
 «Хабарҳои шаби гузашта» (0–22 с) → рассвет (22–23,5 с) → «Обу ҳаво / қурби асъор» (до конца).
     python3 render.py news.json weather.json out.mp4
-news.json   — {"date","items":[{"cat","text","img"}],"sources"} (как у «Хабарҳои шаб»; img относительно news.json)
+news.json   — {"date","items":[{"cat","text","img","crop"?,"pos"?}],"sources"} (img относительно news.json;
+              crop [x0,y0,x1,y1] в долях — вырезать плашки; pos "50% 20%" — ручная точка кадра; без pos — по лицам, focus.py)
 weather.json — data.json от dobroe/collect.py ({"date","src","cities","rub","usd","eur"} с v/prev)
 Рядом: fonts/ (fonts.css + Nunito из khabar/kit/fonts + SF Pro из закрытого артефакта), music.mp3 (трек «Хабарҳои шаб»).
 Звук: музыка новостей на весь ролик, тики на заголовках; на экране погоды — те же два тика под блоками погоды и курса.
@@ -15,10 +16,14 @@ HERE = pathlib.Path(__file__).resolve().parent
 FPS, SR = 30, 48000
 news_p, wx_p, out = (pathlib.Path(a).resolve() for a in sys.argv[1:4])
 news = json.loads(news_p.read_text(encoding="utf-8"))
-for it in news["items"]:
+sys.path.insert(0, str(HERE))
+from focus import prepare   # кадрирование по лицам: голова главной новости не должна обрезаться
+for i, it in enumerate(news["items"]):
     if it.get("img"):
-        p = (news_p.parent / it["img"]).resolve()
-        it["img"] = p.as_uri() if p.exists() else ""
+        rep = prepare(it, news_p.parent, out.parent / "_parts")
+        print("photo", i + 1, json.dumps(rep, ensure_ascii=False), flush=True)
+        if rep.get("warn"):
+            print(f"ВНИМАНИЕ: фото {i + 1}: {rep['warn']} — проверь кадр 3.5 с, при нужде замени фото или задай crop/pos", flush=True)
 wx = json.loads(wx_p.read_text(encoding="utf-8"))
 for k in ("rub", "usd", "eur"):
     wx[k]["c"] = round(wx[k]["v"] - wx[k]["prev"], 4)
