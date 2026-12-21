@@ -1,0 +1,11 @@
+page main-asiaplus https://asiaplus.news/
+page main-asiaplus-tg https://asiaplus.news/tg/
+page main-avesta https://avesta.tj/news/
+page main-khovar https://khovar.tj/rus/
+page main-yourtj https://your.tj/
+page main-sputnik-ru https://tj.sputniknews.ru/
+page main-sputnik-tj https://sputnik.tj/
+page a1 https://sputnik.tj/20261220/judokoron-tojik-yak-medal-dushanbe-judo-masters-anjom-1083431454.html
+page a2 https://tj.sputniknews.ru/20261220/sogd-import-kartofelya-rost-urozhay-1083430659.html
+page main-ozodi https://www.ozodi.org/
+page main-news-tj https://news.tj/
