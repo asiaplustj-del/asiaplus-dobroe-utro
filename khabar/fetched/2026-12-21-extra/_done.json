@@ -1,0 +1,68 @@
+[
+ {
+  "name": "main-asiaplus",
+  "ok": true,
+  "file": "main-asiaplus.html",
+  "bytes": 235717
+ },
+ {
+  "name": "main-asiaplus-tg",
+  "ok": true,
+  "file": "main-asiaplus-tg.html",
+  "bytes": 234253
+ },
+ {
+  "name": "main-avesta",
+  "ok": true,
+  "file": "main-avesta.html",
+  "bytes": 297211
+ },
+ {
+  "name": "main-khovar",
+  "ok": true,
+  "file": "main-khovar.html",
+  "bytes": 225992
+ },
+ {
+  "name": "main-yourtj",
+  "ok": true,
+  "file": "main-yourtj.html",
+  "bytes": 134486
+ },
+ {
+  "name": "main-sputnik-ru",
+  "ok": true,
+  "file": "main-sputnik-ru.html",
+  "bytes": 150546
+ },
+ {
+  "name": "main-sputnik-tj",
+  "ok": true,
+  "file": "main-sputnik-tj.html",
+  "bytes": 142512
+ },
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 105859
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 98001
+ },
+ {
+  "name": "main-ozodi",
+  "ok": true,
+  "file": "main-ozodi.html",
+  "bytes": 137720
+ },
+ {
+  "name": "main-news-tj",
+  "ok": true,
+  "file": "main-news-tj.html",
+  "bytes": 235717
+ }
+]
