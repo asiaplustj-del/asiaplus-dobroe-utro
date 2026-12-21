@@ -1,0 +1,81 @@
+[
+ {
+  "name": "b1",
+  "ok": true,
+  "file": "b1.html",
+  "bytes": 63532
+ },
+ {
+  "name": "b2",
+  "ok": true,
+  "file": "b2.html",
+  "bytes": 67487
+ },
+ {
+  "name": "b3",
+  "ok": true,
+  "file": "b3.html",
+  "bytes": 64128
+ },
+ {
+  "name": "b4",
+  "ok": false,
+  "url": "https://www.gazeta.uz/ru/2026/12/20/visit/",
+  "error": "Remote end closed connection without response"
+ },
+ {
+  "name": "b5",
+  "ok": true,
+  "file": "b5.html",
+  "bytes": 62985
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e7/02/0c/1054860116_0:106:1080:714_2072x0_60_0_0_6a3d705f6792138782fcb9ac7e75a2ac.jpg",
+  "bytes": 114487
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0a/1c/1081588369_0:0:3072:1728_2072x0_60_0_0_fba422c388a1c931cac50d0b4d6604b8.jpg",
+  "bytes": 227085
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://www.interfax.ru/aspimg/1137831.jpg",
+  "bytes": 26103
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://www.interfax.ru/aspimg/1137838.jpg",
+  "bytes": 28721
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://www.interfax.ru/aspimg/1137835.jpg",
+  "bytes": 132718
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://www.interfax.ru/aspimg/1137834.jpg",
+  "bytes": 27509
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://www.interfax.ru/aspimg/1137840.jpg",
+  "bytes": 29575
+ }
+]
