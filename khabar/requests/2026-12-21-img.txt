@@ -1,0 +1,12 @@
+page b1 https://www.interfax.ru/russia/1137831
+page b2 https://www.interfax.ru/world/1137835
+page b3 https://www.interfax.ru/world/1137834
+page b4 https://www.gazeta.uz/ru/2026/12/20/visit/
+page b5 https://www.interfax.ru/russia/1137840
+img n1 https://cdnn1.img.sputnik.tj/img/07e7/02/0c/1054860116_0:106:1080:714_2072x0_60_0_0_6a3d705f6792138782fcb9ac7e75a2ac.jpg
+img n2 https://cdnn1.img.sputnik.tj/img/07ea/0a/1c/1081588369_0:0:3072:1728_2072x0_60_0_0_fba422c388a1c931cac50d0b4d6604b8.jpg
+og n3 https://www.interfax.ru/russia/1137831
+og n4 https://www.interfax.ru/world/1137838
+og n5 https://www.interfax.ru/world/1137835
+og n6 https://www.interfax.ru/world/1137834
+og n7 https://www.interfax.ru/russia/1137840
