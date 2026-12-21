@@ -1,0 +1,76 @@
+[
+ {
+  "name": "j1",
+  "ok": true,
+  "file": "j1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/emomali-nurali-1.jpg",
+  "bytes": 195528
+ },
+ {
+  "name": "j2",
+  "ok": true,
+  "file": "j2.jpg",
+  "src": "https://images.euronews.com/articles/stories/10/04/12/24/1200x675_cmsv2_c1c66370-0dbf-5a11-95b2-7c24e1707fb9-10041224.jpg",
+  "bytes": 145198
+ },
+ {
+  "name": "j3",
+  "ok": false,
+  "url": "https://judoinside.com/news/nurali-emomali-ends-tajikistan-s-wait-for-u66kg-gold-at-the-dushanbe-world-judo-masters-100083/",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "name": "s1",
+  "ok": false,
+  "url": "https://tass.ru/politika/28433521",
+  "error": "og:image not found"
+ },
+ {
+  "name": "s2",
+  "ok": true,
+  "file": "s2.jpg",
+  "src": "https://cdn.dp.ru/images/article/2026/12/18/3b692c95-b6cd-4386-8464-d74c42187ac6.jpg",
+  "bytes": 181162
+ },
+ {
+  "name": "s3",
+  "ok": true,
+  "file": "s3.webp",
+  "src": "https://mr-7.ru/static/snippets/89c1ba53737c456ebc2c6b8de8a661ce.webp",
+  "bytes": 31372
+ },
+ {
+  "name": "s4",
+  "ok": true,
+  "file": "s4.jpg",
+  "src": "https://saint-petersburg.ru/storage/wp-content/uploads/2025/12/photo_2025-12-19_17-08-01.jpg__1200_16x9.jpg",
+  "bytes": 388415
+ },
+ {
+  "name": "h1",
+  "ok": true,
+  "file": "h1.jpg",
+  "src": "https://static.mk.ru/upload/entities/2026/12/21/01/articles/facebookPicture/7f/29/3e/70/811fe987921493269da89f06f861c59f.jpg",
+  "bytes": 67784
+ },
+ {
+  "name": "h2",
+  "ok": false,
+  "url": "https://www.gazeta.ru/army/news/2026/12/21/30011137.shtml",
+  "error": "og:image not found"
+ },
+ {
+  "name": "h3",
+  "ok": true,
+  "file": "h3.jpg",
+  "src": "https://img8.eadaily.com/og/544495",
+  "bytes": 85436
+ },
+ {
+  "name": "h4",
+  "ok": true,
+  "file": "h4.jpg",
+  "src": "https://tafs.uz/media/news/29/29938f97373d373aa4e770c70f8ee9b9c34f355487814dae16957046c087f949.jpg",
+  "bytes": 57947
+ }
+]
