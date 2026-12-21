@@ -1,0 +1,86 @@
+[
+ {
+  "name": "tg-niatkhovar",
+  "ok": true,
+  "file": "tg-niatkhovar.html",
+  "bytes": 90842
+ },
+ {
+  "name": "tg-khovar",
+  "ok": true,
+  "file": "tg-khovar.html",
+  "bytes": 26871
+ },
+ {
+  "name": "tg-sputniktj",
+  "ok": true,
+  "file": "tg-sputniktj.html",
+  "bytes": 33331
+ },
+ {
+  "name": "tg-avesta",
+  "ok": true,
+  "file": "tg-avesta.html",
+  "bytes": 9604
+ },
+ {
+  "name": "tg-ozodi2",
+  "ok": true,
+  "file": "tg-ozodi2.html",
+  "bytes": 9602
+ },
+ {
+  "name": "tg-mvd",
+  "ok": true,
+  "file": "tg-mvd.html",
+  "bytes": 116776
+ },
+ {
+  "name": "tg-tajmigrant",
+  "ok": true,
+  "file": "tg-tajmigrant.html",
+  "bytes": 25548
+ },
+ {
+  "name": "ozodi-news",
+  "ok": false,
+  "url": "https://www.ozodi.org/z/316",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "name": "ifx-hormuz",
+  "ok": true,
+  "file": "ifx-hormuz.html",
+  "bytes": 64158
+ },
+ {
+  "name": "ifx-mks",
+  "ok": true,
+  "file": "ifx-mks.html",
+  "bytes": 65321
+ },
+ {
+  "name": "ifx-news",
+  "ok": true,
+  "file": "ifx-news.html",
+  "bytes": 59605
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 443279
+ },
+ {
+  "name": "kg24",
+  "ok": true,
+  "file": "kg24.html",
+  "bytes": 539275
+ },
+ {
+  "name": "gazetauz",
+  "ok": true,
+  "file": "gazetauz.html",
+  "bytes": 139705
+ }
+]
