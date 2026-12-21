@@ -1,0 +1,11 @@
+og j1 https://asiaplus.news/2026/12/19/istoricheskoe-zoloto-emomali-nurali-stal-pervym-chempionom-world-judo-masters-iz-tadzhikistana/
+og j2 https://ru.euronews.com/2026/12/18/ru-home-hero-emomali-delights-fans-at-the-dushanbe-world-judo-masters
+og j3 https://judoinside.com/news/nurali-emomali-ends-tajikistan-s-wait-for-u66kg-gold-at-the-dushanbe-world-judo-masters-100083/
+og s1 https://tass.ru/politika/28433521
+og s2 https://www.dp.ru/a/2026/12/18/neformalnij-sammit-sng-projdjot
+og s3 https://mr-7.ru/articles/2026/12/19/putin-provedet-v-peterburge-dva-dnia-na-vstrechakh-s-glavami-gosudarstv-sng-news
+og s4 https://saint-petersburg.ru/news/2026/12/19/54344
+og h1 https://www.mk.ru/incident/2026/12/21/ocherednoy-tanker-podorvalsya-v-ormuzskom-prolive.html
+og h2 https://www.gazeta.ru/army/news/2026/12/21/30011137.shtml
+og h3 https://eadaily.com/ru/news/2026/12/21/ksir-dva-neftetankera-podorvalis-na-minah-v-ormuzskom-prolive
+og h4 https://tafs.uz/ru/2026/12/21/tanker-zagorelsya-posle-podryva-na-morskoy-mine-vostochnee-ormuzskogo-proliva
