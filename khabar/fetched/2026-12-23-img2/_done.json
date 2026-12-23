@@ -1,0 +1,84 @@
+[
+ {
+  "name": "kaz",
+  "ok": true,
+  "file": "kaz.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e8/09/0b/1064291686_189:338:1863:1280_2072x0_60_0_0_57ee338316f46037e7a3721865bcc032.jpg",
+  "bytes": 321155
+ },
+ {
+  "name": "a_kaz",
+  "ok": true,
+  "file": "a_kaz.html",
+  "bytes": 89750
+ },
+ {
+  "name": "heat1",
+  "ok": true,
+  "file": "heat1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/01/MBG.jpg",
+  "bytes": 79014
+ },
+ {
+  "name": "heat2",
+  "ok": true,
+  "file": "heat2.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2025/09/photo_2025-09-27_16-31-55.jpg",
+  "bytes": 66712
+ },
+ {
+  "name": "heat3",
+  "ok": true,
+  "file": "heat3.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2025/10/photo_2025-10-07_09-45-57.jpg",
+  "bytes": 347090
+ },
+ {
+  "name": "vat1",
+  "ok": true,
+  "file": "vat1.jpg",
+  "src": "https://storage.ghost.io/c/c3/a6/c3a66635-73fd-4349-a382-8bf5c41013f8/content/images/size/w1200/2024/01/photo-1626266061368-46a8f578ddd6.jpeg",
+  "bytes": 75125
+ },
+ {
+  "name": "vat2",
+  "ok": true,
+  "file": "vat2.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2025/09/photo_2025-09-10_17-05-53.jpg",
+  "bytes": 246873
+ },
+ {
+  "name": "vat3",
+  "ok": true,
+  "file": "vat3.jpg",
+  "src": "https://bizmedia.kz/app/uploads/2024/01/nds-pri-beznalichnyh-operacziyah-snizili-v-tadzhikistane-s-2024-goda_bizmedia.kz_.jpg",
+  "bytes": 70982
+ },
+ {
+  "name": "mig1",
+  "ok": true,
+  "file": "mig1.jpg",
+  "src": "https://cdn.dp.ru/images/article/2024/05/09/06140183-52df-42a7-b707-35abe377170a.jpg",
+  "bytes": 106932
+ },
+ {
+  "name": "mig2",
+  "ok": true,
+  "file": "mig2.jpg",
+  "src": "https://cdn.dp.ru/images/article/2026/03/12/81911786-bf10-47e6-aa99-40bb32f4efdd.jpg",
+  "bytes": 126559
+ },
+ {
+  "name": "mig3",
+  "ok": false,
+  "url": "https://fedpress.ru/article/3152651",
+  "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+ },
+ {
+  "name": "mig4",
+  "ok": true,
+  "file": "mig4.jpg",
+  "src": "https://gdb.rferl.org/B2F6E0C4-C6EE-4344-9FC3-A7B1378C8BF7.jpg",
+  "bytes": 131528
+ }
+]
