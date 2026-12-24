@@ -1,0 +1,97 @@
+[
+ {
+  "name": "n1a",
+  "ok": true,
+  "file": "n1a.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/utilizacziya-mashiny.jpg",
+  "bytes": 585604
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://cdn4.telesco.pe/file/GN00YJC7mR-OiRkeTOTWiikSZ4JHwWf5-0nI-sf0wKN_694yNDCIkhtqC_apzMen_n3HOMymbMNc64QDjm6PItiwp-k_IFzAO5W0UVkbFPVODP-UR9Q-JJs_cvx7baIhZk2fud0QlUNQcjfqcGGYdyXhVHUq8LVxHSDzMgXdOiWzZ68WGGzHMU4bIWalLu7-oRCvjCqkvFnD4UEssBtXeIX3KiMWeEqf6abtZTB-c3g9rwUKDKaARDWppVVzFMxElbDsD_3PaWGFR2Kcnrg16_KhXHmWmALtx5JoxxH1H-RT5QQ8P1B0DRS3Ge562X-r9ZC6t5hbbcuNououY3wIHw",
+  "bytes": 12129
+ },
+ {
+  "name": "n2a",
+  "ok": true,
+  "file": "n2a.jpg",
+  "src": "https://cdn4.telesco.pe/file/m-Ke7uphgOoz0lQhU_v3-wZkupCh8hyAw2SsA9UM-JevOWFt89Tc_ZVWR6lxTI3xuvgrG223f_tiyYNYnfE03r7LLNd8KUm2Vs0raqUjYwvTcAFu3VJxE_IFgWWZXpD7selpuPSROFs7RplSY1n4wSlp6fDlJO3W1YL7OscuHT7iZ5u6Wy1RLvevi--oxNyzjAdWg7bpRWCmMqIum59mS2OkoRGlWV0zsp-py8yiLkoo_RGq8rEnb2AM0Ts6BXbavDDU3iHJI8DHr1FKLqFdHqLaRXOzTLloSnaDmrmmgI5WgBeFD71bFLcvRufW_8BqmTyp8duIAsXhxyyG-ZHhEg.jpg",
+  "bytes": 58144
+ },
+ {
+  "name": "n2b",
+  "ok": true,
+  "file": "n2b.jpg",
+  "src": "https://gdb.rferl.org/861A0B3B-317B-4BD5-8BA3-77C9BD408BA1.jpg",
+  "bytes": 79356
+ },
+ {
+  "name": "n3a",
+  "ok": true,
+  "file": "n3a.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/09/nurek.jpg",
+  "bytes": 480579
+ },
+ {
+  "name": "n3b",
+  "ok": true,
+  "file": "n3b.jpg",
+  "src": "https://cdn4.telesco.pe/file/vsXoiGOR97v4vqRfqJKunhoa13QCYVJ5PtG2c-ppuFDPXuWydnWfLJYdM8bfVfguE1qaUcruSxEyCY4BtqxessMBVIO3iw0U4e6aJtu3JiTbfg5AyZTSoUiULiP4xPR6GxhcCpu5KIB5vA6dYseEKTzeYlzaQJv4XiOaKOnCfai_fEu0uNUaRyF8aLcgeqL3f8LAzXhvFs14GP3II6cmntQs53P4py7XbBXpSq4_HLYIIYfcaNh39dKm2EJQgEvn15aVx8qgQSdtQnfCuabaKt6uIY2Y00QLuYFVcs6ARLxfhA5gqYK6EG1c8wpfgmUQsK80Cy_8B77MRek3Jdjapg.jpg",
+  "bytes": 128244
+ },
+ {
+  "name": "n4a",
+  "ok": true,
+  "file": "n4a.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/porsolstvo-sa2.jpg",
+  "bytes": 308402
+ },
+ {
+  "name": "n4b",
+  "ok": true,
+  "file": "n4b.jpg",
+  "src": "https://cdn4.telesco.pe/file/rtSvncvLOTG-0wa_ympsf-V80LWFdDGY8mLLfBLXUjFVZfUEZY1A9CtzJaTv9zIlXjhbYfIDCWN7KQ57EaU4TgcpCUukvj5X3f2lWZmdLANRUYo9Tvo0MB_Enozer4Wwq2Vod6u0a-FQ-t_AABTpDqyq8vlmQqJRQH2QnoFdePaiHY8Nwa1VIi2MoQy1mWxeTmGRr1Td3pta2keQWZT5_zuuHwkdiFyrCAwhZqY5b5nAq74vKuHbl0qOdoByrGuU6kQqEm-AqkHweHqljw8X90YX-K71-kycz2X3pY4s7lrcLpOCM_BjlTAd_jl5mjBtTNVhUBhc5leA7BBIXUyfBA.jpg",
+  "bytes": 121605
+ },
+ {
+  "name": "n5a",
+  "ok": true,
+  "file": "n5a.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e8/09/03/1064182777_67:172:966:678_2072x0_60_0_0_10c6b1d7f6af852f69ac3105e3b7e87d.jpg",
+  "bytes": 305363
+ },
+ {
+  "name": "n5b",
+  "ok": true,
+  "file": "n5b.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e4/0c/12/1032480405_0:160:3072:1888_2072x0_60_0_0_4cc90906739945e66681c28f56c08577.jpg",
+  "bytes": 162100
+ },
+ {
+  "name": "n6a",
+  "ok": true,
+  "file": "n6a.jpg",
+  "src": "https://cdn4.telesco.pe/file/XVmvE52itqZsnY2Bkg1t9694rJIeS94Jg8ScHmkPK2sjuIaV6uKOffew8iZFjH26-qBWlAfe0ZZX9FkKg_mZ7ddumTXL9QVOPiiGJ3Zf1OVJcPySSdblQ0RTyqSJi-DvsT_rl-BgOpQU3O5NlcnJh34sRq96jPV5HHVg8gestHgqyZjKHqUejdG3ePdG3C03f8ZFYJ5ljUs9oT32TVotK4d21_UKvFUUg7fT5gHasrdsJrswtbuq3O0SsrEoIjOLUeE98r0VyyOCfAeTzHXjbe5cfi4dEgyHNhW-9vunReQPm_UiRvcA5ULrFMaDAMNCSIWWzC9Lrp8-PUvY7nwVwA.jpg",
+  "bytes": 153518
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 90081
+ },
+ {
+  "name": "a5r",
+  "ok": true,
+  "file": "a5r.html",
+  "bytes": 98896
+ },
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 232599
+ }
+]
