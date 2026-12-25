@@ -1,0 +1,122 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 235174
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 77206
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 106501
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 326522
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 270078
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 102314
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/dengi-1.jpg",
+  "bytes": 161761
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/0a/1083129381_213:494:1761:1365_2072x0_60_0_0_da78a706872e079863a4f485bdb82cd9.jpg",
+  "bytes": 341391
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://gdb.rferl.org/A5514D5E-6A0E-4584-B0A8-71346CEF5095.jpg",
+  "bytes": 117858
+ },
+ {
+  "name": "n2b",
+  "ok": true,
+  "file": "n2b.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/photo_2026-12-24_15-21-31.jpg",
+  "bytes": 172322
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/masnavi-1.jpg",
+  "bytes": 537204
+ },
+ {
+  "name": "n3b",
+  "ok": true,
+  "file": "n3b.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2022/06/Masnavii-manav-.jpg",
+  "bytes": 31375
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/payom-1.jpg",
+  "bytes": 192440
+ },
+ {
+  "name": "n4b",
+  "ok": true,
+  "file": "n4b.png",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/18/1083592161_0:251:1024:827_2072x0_60_0_0_ddf20275d54eb2f1042283adaaf81d65.png",
+  "bytes": 5196692
+ },
+ {
+  "name": "n4c",
+  "ok": true,
+  "file": "n4c.png",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/image_2026-12-24_19-22-04.png",
+  "bytes": 536863
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdn4.telesco.pe/file/u9a25BhiUNFMrh63MtrNwk3bqXYjBglTqFrmaqp2OqQGo5rCmwlPoRm_iWyoPKiqFpk5uwJ7Edhc_LuZyJnpQP8bWnC2ODYDeW6Zzc-hYp1G2oobPr1WTvpmhbuLQ1KUKBCQN_08dGbpBD1hp0aoTYYC-PQeW2FB_gvoga9Xo0eZDxLoYa7c5A1kNshxQabQRciQNadsNMd-CP8335W7oDbMhpCn5Y7MspF1yhQTK5d8cNJVNTiCcFR7QXt2LfU4nADucCRMHkSdOvOgj5A4EmW0NxLQ-1uiMAd_uo0EH_Kx1X5bjJUb4pKpfXWSf9AkFfiM24JeiFDh9vFFyTXrJw.jpg",
+  "bytes": 128865
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://gdb.rferl.org/AFA6789E-0156-4015-83CE-7134C635DA02.jpg",
+  "bytes": 181986
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/04/1082857037_0:0:2730:1536_2072x0_60_0_0_b4d6180d2a76a33127c9c4a02f3d0ccc.jpg",
+  "bytes": 79560
+ }
+]
