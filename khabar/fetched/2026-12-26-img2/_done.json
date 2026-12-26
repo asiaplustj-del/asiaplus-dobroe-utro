@@ -1,0 +1,23 @@
+[
+ {
+  "name": "k2",
+  "ok": true,
+  "file": "k2.jpg",
+  "src": "https://gdb.rferl.org/d2236f55-2a69-4a17-a6f2-366056101e85.jpg",
+  "bytes": 2372101
+ },
+ {
+  "name": "k3",
+  "ok": true,
+  "file": "k3.jpg",
+  "src": "https://gdb.rferl.org/1021BB6C-E8EB-4A24-AAD7-E50FE34EFC43.jpg",
+  "bytes": 43469
+ },
+ {
+  "name": "k4",
+  "ok": true,
+  "file": "k4.jpg",
+  "src": "https://gdb.rferl.org/F76C0A24-9C81-4042-8533-B8A1CB2AFB47.jpg",
+  "bytes": 923682
+ }
+]
