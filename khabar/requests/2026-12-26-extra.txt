@@ -1,0 +1,11 @@
+page a1 https://avesta.tj/2026/12/25/emomali-rahmon-podpisal-zakon-o-moratorii-na-proverki-malogo-i-srednego-biznesa/
+page a2 https://www.ozodi.org/a/yorii-pulisi-qazoqiston-ba-yak-musofir-az-tojikiston/33927844.html
+page a3 https://www.ozodi.org/a/bahsi-modari-kiroya-dar-qirghiziston/33927859.html
+page a4 https://www.ozodi.org/a/abdusalom-azizovro-dar-uzbekiston-15-sol-zindoni-kardaand/33927863.html
+page a5 https://sputnik.tj/20261225/rusiya-rioya-shart-otashbas-rioya-1083639631.html
+page a6 https://avesta.tj/2026/12/25/belgiya-odobrila-peredachu-ukraine-desyati-f-16-ssha-poobeshhali-rakety-dlya-patriot/
+page a7 https://khovar.tj/2026/12/prezidenti-um-urii-to-ikiston-ba-yakchand-onun-imzo-guzoshtand-3/
+page a8 https://asiaplus.news/tg/2026/12/25/qonuni-mani-sanjishi-sohibkoronro-qabul-shud-kiho-bo-vujudi-qabuli-qonun-sanjish-meshavand/
+page a9 https://asiaplus.news/tg/2026/12/25/dar-tojikiston-az-har-5-kalonsol-yak-kas-nushokii-nerudihanda-menushad/
+page a10 https://asiaplus.news/tg/2026/12/25/mukofotpuly-ba-direktoron-va-dastmuzdi-ziyod-ba-tabibon-mablaghguzory-ba-bahshi-maorifu-tandurusty-taghijir-meyobad/
+page a11 https://asiaplus.news/
