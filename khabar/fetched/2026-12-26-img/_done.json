@@ -1,0 +1,58 @@
+[
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/96472_big_1787130382_4404.jpg",
+  "bytes": 156225
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2024/01/Kasri-millat.jpg",
+  "bytes": 55371
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://gdb.rferl.org/2599DBC9-F7D6-4679-8454-0F58FA986A71.jpg",
+  "bytes": 168600
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://gdb.rferl.org/06186348-304A-45A5-9203-84CF33556FB9.jpg",
+  "bytes": 103210
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://gdb.rferl.org/1E244397-06B8-4264-AB8B-B26957FA13FE.jpg",
+  "bytes": 161477
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/04/1082872852_0:209:3194:2006_2072x0_60_0_0_3c204e8bd083f63f0a999947d5ccbc13.jpg",
+  "bytes": 157281
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.webp",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/80147226_1004.webp",
+  "bytes": 19714
+ },
+ {
+  "name": "n1c",
+  "ok": true,
+  "file": "n1c.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/photo_2026-12-25_10-39-54.jpg",
+  "bytes": 253839
+ }
+]
