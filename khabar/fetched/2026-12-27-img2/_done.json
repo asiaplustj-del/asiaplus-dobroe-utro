@@ -1,0 +1,42 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 343802
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.webp",
+  "src": "https://24kgr2.bemint.pro/assets/1798281597941-f6fac481-48c1-4346-85ec-75a16793095f-bez-nazvaniya-5png-optimized.webp",
+  "bytes": 91218
+ },
+ {
+  "name": "n6c",
+  "ok": true,
+  "file": "n6c.jpg",
+  "src": "https://cdnn21.imgria.ru/images/sharing/article/2141571503.jpg?19399431061798321174",
+  "bytes": 79340
+ },
+ {
+  "name": "n6d",
+  "ok": true,
+  "file": "n6d.jpg",
+  "src": "https://cdnn21.imgria.ru/images/sharing/article/2141571368.jpg?19399695551798318575",
+  "bytes": 94455
+ },
+ {
+  "name": "n6e",
+  "ok": true,
+  "file": "n6e.jpg",
+  "src": "https://cdnn21.imgria.ru/images/sharing/article/2141579916.jpg?21380555631798331170",
+  "bytes": 180791
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 197223
+ }
+]
