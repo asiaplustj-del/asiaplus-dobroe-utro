@@ -1,0 +1,12 @@
+page a1 https://rus.ozodi.org/a/uzbekistan-dogovorilsya-o-postavkah-benzina-iz-chetyreh-stran-pervye-partii-ozhidayutsya-iz-kazahstana/33928219.html
+page a2 https://24.kg/article/po-delu-o-22-mladencah-zaderzhana-rukovoditel-reproduktivnogo-centra
+page a3 https://www.interfax.ru/world/1139129
+page a4 https://www.interfax.ru/world/1139142
+page a5 https://www.interfax.ru/world/1139139
+page a6 https://ria.ru/20261227/indonezija-2141575464.html
+page a7 https://www.ozodi.org/a/andozi-balandu-jarimahoi-tarsnok-dar-tojikiston/33927904.html
+page a8 https://t.me/s/asiaplustj/57022
+page a9 https://asiaplus.news/2026/12/26/tadzhikskie-boksyory-v-mirovom-rejtinge-world-boxing-kto-zanimaet-samye-vysokie-poziczii/
+page a10 https://rus.ozodi.org/a/tokaev-poruchil-razrabotat-otdelnyy-zakon-o-bespilotnyh-sistemah/33928235.html
+page a11 https://www.interfax.ru/world/1139130
+page a12 https://ria.ru/20261227/kanada-2141581444.html
