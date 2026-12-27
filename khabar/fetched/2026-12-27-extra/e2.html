@@ -1,0 +1,2485 @@
+
+<!DOCTYPE html>
+<html lang="tg" dir="ltr" class="no-js">
+<head>
+        <link rel="stylesheet" href="/Content/responsive/RFE/tg-TJ/RFE-tg-TJ.css?&amp;av=0.0.0.0&amp;cb=396">
+<script src="https://tags.ozodi.org/rferl-pangea/prod/utag.sync.js"></script><script type='text/javascript' src='https://www.youtube.com/iframe_api' async></script>            <link rel="manifest" href="/manifest.json">
+    <script type="text/javascript">
+        //a general 'js' detection, must be on top level in <head>, due to CSS performance
+        document.documentElement.className = "js";
+        var cacheBuster = "396";
+        var appBaseUrl = "/";
+        var imgEnhancerBreakpoints = [0, 144, 256, 408, 650, 1023, 1597];
+        var isLoggingEnabled = false;
+        var isPreviewPage = false;
+        var isLivePreviewPage = false;
+        var isForPdf = false;
+
+                var vjsLocalization = {
+                        "Play Video": "пахш кардан",
+                        "Play": "пахш кардан",
+                        "Pause": "ист кардан",
+                        "Current Time": "",
+                        "Duration": "",
+                        "Remaining Time": "",
+                        "Mute": "баландии садо",
+                        "Unmute": "баландии садо",
+                        "LIVE": "Пахши зинда",
+                        "Quality": "тағйири манбаъ"
+                };
+            
+        if (!isPreviewPage) {
+            window.RFE = window.RFE || {};
+            window.RFE.cacheEnabledByParam = window.location.href.indexOf('nocache=1') === -1;
+
+            const url = new URL(window.location.href);
+            const params = new URLSearchParams(url.search);
+
+            // Remove the 'nocache' parameter
+            params.delete('nocache');
+
+            // Update the URL without the 'nocache' parameter
+            url.search = params.toString();
+            window.history.replaceState(null, '', url.toString());
+        } else if (!isForPdf) {
+            window.addEventListener('load', function() {
+                const links = window.document.links;
+                for (let i = 0; i < links.length; i++) {
+                    links[i].href = '#';
+                    links[i].target = '_self';
+                }
+             })
+        }
+
+        // Iframe & Embed detection
+        var embedProperties = {};
+
+        try {
+            // Reliable way to check if we are in an iframe.
+            var isIframe = window.self !== window.top;
+            embedProperties.is_iframe = isIframe;
+
+            if (!isIframe) {
+                embedProperties.embed_context = "main";
+            } else {
+                // We are in an iframe. Let's try to access the parent.
+                // This access will only fail with strict cross-origin (without document.domain).
+                var parentLocation = window.top.location;
+
+                // The access succeeded. Now we explicitly compare the hostname.
+                if (window.location.hostname === parentLocation.hostname) {
+                    embedProperties.embed_context = "embed_self";
+                } else {
+                    // Hostname is different (e.g. different subdomain with document.domain)
+                    embedProperties.embed_context = "embed_cross";
+                }
+
+                // Since the access works, we can safely get the details.
+                embedProperties.url_parent = parentLocation.href;
+                embedProperties.title_parent = window.top.document.title;
+            }
+        } catch (err) {
+            // We are in an iframe, and an error occurred, probably due to cross-origin restrictions.
+            embedProperties.is_iframe = true;
+            embedProperties.embed_context = "embed_cross";
+
+            // We cannot access the properties of window.top.
+            // `document.referrer` can sometimes provide the URL of the parent page.
+            // It is not 100% reliable, but it is the best we can do in this situation.
+            embedProperties.url_parent = document.referrer || null;
+            embedProperties.title_parent = null; // We can't get to the title in a cross-origin scenario.
+        }
+
+var pwaEnabled = false;        var swCacheDisabled;
+    </script>
+    <meta charset="utf-8" />
+
+                <title>Радиои Озодӣ</title>
+            <meta name="description" content="Радиои Озодӣ хабару гузоришҳо, баҳсу таҳлил ва аксу видеои гуногунро аз Тоҷикистон, минтақа ва ҷаҳон нашр мекунад." />
+            <meta name="keywords" content="Радиои Озодӣ, Озоди, хабархои тоҷикистон, Новости Таджикистана, ахбор, точикистон, ozodivideo, рахмон, дин, ислам, ozodi.tj, tajikistan, озоди тч, озоди орг, хабархои имруза, имруз, ходиса, садама, вкд, чемпионат, месси, гемини, ии, чап гпт, чап чпт, рубл, валюта, иран, замонави, россия, эрон" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<meta name="robots" content="max-image-preview:large"><meta property="fb:pages" content="174906359256843" /> <meta name="yandex-verification" content="5dc03567353abd09" />
+
+        <link href="https://www.ozodi.org/" rel="canonical" />
+
+        <meta name="apple-mobile-web-app-title" content="РАО/РО" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+            <meta name="apple-itunes-app" content="app-id=1448678370" />
+<meta content="article" property="og:type"></meta>
+<meta content="Радиои Озодӣ" property="og:title"></meta>
+<meta content="Радиои Озодӣ хабару гузоришҳо, баҳсу таҳлил ва аксу видеои гуногунро аз Тоҷикистон, минтақа ва ҷаҳон нашр мекунад." property="og:description"></meta>
+<meta content="https://gdb.rferl.org/74cd776c-1f0e-4139-4bfc-08df13aec0bb_cx0_cy8_cw100_w1200_r1.png" property="og:image"></meta>
+<meta content="1200" property="og:image:width"></meta>
+<meta content="675" property="og:image:height"></meta>
+<meta content="https://www.ozodi.org/" property="og:url"></meta>
+<meta content="Радиои Озодӣ" property="og:site_name"></meta>
+                <meta name="twitter:card" content="summary" />
+                    <meta name="twitter:site" content="@RadioiOzodi" />
+<meta name="google-site-verification" content="atlfHrh_XTCCYDQFOpp75sVo0eebMepU1L0J4RsMW6M" /><script type="application/ld+json">{"isAccessibleForFree":true,"headline":"Радиои Озодӣ","inLanguage":"tg-TJ","keywords":"Радиои Озодӣ, Озоди, хабархои тоҷикистон, Новости Таджикистана, ахбор, точикистон, ozodivideo, рахмон, дин, ислам, ozodi.tj, tajikistan, озоди тч, озоди орг, хабархои имруза, имруз, ходиса, садама, вкд, чемпионат, месси, гемини, ии, чап гпт, чап чпт, рубл, валюта, иран, замонави, россия, эрон","datePublished":"2026-12-27 01:09:00Z","dateModified":"2026-12-27 01:09:00Z","publisher":{"logo":{"width":512,"height":220,"@type":"ImageObject","url":"https://www.ozodi.org/Content/responsive/RFE/tg-TJ/img/logo.png"},"@type":"Organization","url":"https://www.ozodi.org","sameAs":["http://facebook.com/radio.ozodi","http://www.youtube.com/user/Ozodivideo","https://www.instagram.com/radioiozodi/?hl=en","https://t.me/radioozodi"],"name":"Радиои Озодӣ","alternateName":"Радиои Озодӣ"},"@context":"https://schema.org","@type":"WebSite","mainEntityOfPage":"https://www.ozodi.org/","url":"https://www.ozodi.org/","description":"Радиои Озодӣ хабару гузоришҳо, баҳсу таҳлил ва аксу видеои гуногунро аз Тоҷикистон, минтақа ва ҷаҳон нашр мекунад.","name":"Радиои Озодӣ","potentialAction":{"target":"https://www.ozodi.org/s?k={search_term_string}","query-input":"required name=search_term_string","@type":"SearchAction"}}</script>    <script src="/Scripts/responsive/infographics.bundle.min.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+        <script src="/Scripts/responsive/dollardom.min.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+        <script src="/Scripts/responsive/modules/commons.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+        <script src="/Scripts/responsive/modules/app_code.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+
+        <link rel="icon" type="image/svg+xml" href="/Content/responsive/RFE/img/webApp/favicon.svg" />
+        <link rel="alternate icon" href="/Content/responsive/RFE/img/webApp/favicon.ico" />
+            <link rel="mask-icon" color="#ea6903" href="/Content/responsive/RFE/img/webApp/favicon_safari.svg" />
+        <link rel="apple-touch-icon" sizes="152x152" href="/Content/responsive/RFE/img/webApp/ico-152x152.png" />
+        <link rel="apple-touch-icon" sizes="144x144" href="/Content/responsive/RFE/img/webApp/ico-144x144.png" />
+        <link rel="apple-touch-icon" sizes="114x114" href="/Content/responsive/RFE/img/webApp/ico-114x114.png" />
+        <link rel="apple-touch-icon" sizes="72x72" href="/Content/responsive/RFE/img/webApp/ico-72x72.png" />
+        <link rel="apple-touch-icon-precomposed" href="/Content/responsive/RFE/img/webApp/ico-57x57.png" />
+        <link rel="icon" sizes="192x192" href="/Content/responsive/RFE/img/webApp/ico-192x192.png" />
+        <link rel="icon" sizes="128x128" href="/Content/responsive/RFE/img/webApp/ico-128x128.png" />
+        <meta name="msapplication-TileColor" content="#ffffff" />
+        <meta name="msapplication-TileImage" content="/Content/responsive/RFE/img/webApp/ico-144x144.png" />
+                <link rel="preload" href="/Content/responsive/fonts/Skolar-Lt_Cyrl_v2.4.woff" type="font/woff" as="font" crossorigin="anonymous" />
+                <link rel="preload" href="/Content/responsive/fonts/SkolarSans-Cn-Bd_LatnCyrl_v2.3.woff" type="font/woff" as="font" crossorigin="anonymous" />
+    <link rel="alternate" type="application/rss+xml" title="RFE/RL - Top Stories [RSS]" href="/api/" />
+    <link rel="sitemap" type="application/rss+xml" href="/sitemap.xml" />
+    
+    
+
+
+
+        <script type="text/javascript">
+            var analyticsData = Object.assign(embedProperties, {url:"https://www.ozodi.org/",property_id:"422",page_title:"радиои озодӣ",page_type:"homepage",content_type:"index",subcontent_type:"homepage",last_modified:"2026-12-27 01:09:00Z",pub_datetime:"2016-08-08 00:00:00Z",pub_year:"2016",pub_month:"08",pub_day:"08",pub_hour:"00",pub_weekday:"monday",section:"радиои озодӣ",english_section:"radio ozodi",domain:"www.ozodi.org",language:"tajik",language_service:"rferl tajik",platform:"web",copied:"no",copied_article:"not set",copied_title:"not set",runs_js:"yes",cms_release:"8.50.0.0.396",enviro_type:"prod",slug:"radio ozodi",entity:"rfe",short_language_service:"taj",platform_short:"w",page_name:"радиои озодӣ"});
+            // Push Analytics data as GTM message (without "event" attribute and before GTM initialization)
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push(analyticsData);
+        </script>
+        <script type="text/javascript" data-cookiecategory="analytics">
+
+            var gtmEventObject = {event: 'page_meta_ready'};window.dataLayer = window.dataLayer || [];window.dataLayer.push(gtmEventObject);
+            var renderGtm = "true";
+            if (renderGtm === "true") {
+                (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WXZBPZ');
+            }
+        </script>
+</head>
+<body class=" nav-no-loaded cc_theme pg-section pg-home nojs-images ">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXZBPZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>        <script type="text/javascript" data-cookiecategory="analytics">
+
+            var gtmEventObject = {event: 'page_meta_ready'};window.dataLayer = window.dataLayer || [];window.dataLayer.push(gtmEventObject);
+
+            var renderGtm = "true";
+            if (renderGtm === "true") {
+                (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WXZBPZ');
+            }
+
+        </script>
+        <!--Analytics tag js version start-->
+            <script type="text/javascript" data-cookiecategory="analytics">
+                var utag_data = Object.assign({}, analyticsData, {pub_year:"2016",pub_month:"08",pub_day:"08",pub_hour:"00",pub_weekday:"monday"});
+if(typeof(TealiumTagFrom)==='function' && typeof(TealiumTagSearchKeyword)==='function') {
+var utag_from=TealiumTagFrom();var utag_searchKeyword=TealiumTagSearchKeyword();
+if(utag_searchKeyword!=null && utag_searchKeyword!=='' && utag_data["search_keyword"]==null) utag_data["search_keyword"]=utag_searchKeyword;if(utag_from!=null && utag_from!=='') utag_data["from"]=TealiumTagFrom();}
+                if(window.top!== window.self&&utag_data.page_type==="snippet"){utag_data.page_type = 'iframe';}
+                try{if(window.top!==window.self&&window.self.location.hostname===window.top.location.hostname){utag_data.platform = 'self-embed';utag_data.platform_short = 'se';}}catch(e){if(window.top!==window.self&&window.self.location.search.includes("platformType=self-embed")){utag_data.platform = 'cross-promo';utag_data.platform_short = 'cp';}}
+                (function(a,b,c,d){    a="https://tags.ozodi.org/rferl-pangea/prod/utag.js";    b=document;c="script";d=b.createElement(c);d.src=a;d.type="text/java"+c;d.async=true;    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a);    })();
+            </script>
+            <!--Analytics tag js version end-->
+<!-- Analytics tag management NoScript -->
+<noscript>
+<img style="position: absolute; border: none;" src="https://ssc.ozodi.org/b/ss/bbgprod,bbgentityrferl/1/G.4--NS/2108524685?pageName=rfe%3ataj%3aw%3ahomepage%3a%d0%a0%d0%b0%d0%b4%d0%b8%d0%be%d0%b8%20%d0%9e%d0%b7%d0%be%d0%b4%d3%a3&amp;c6=%d0%a0%d0%b0%d0%b4%d0%b8%d0%be%d0%b8%20%d0%9e%d0%b7%d0%be%d0%b4%d3%a3&amp;v36=8.50.0.0.396&amp;v6=D=c6&amp;g=https%3a%2f%2fwww.ozodi.org%2f&amp;c1=D=g&amp;v1=D=g&amp;events=event1&amp;c16=rferl%20tajik&amp;v16=D=c16&amp;c5=radio%20ozodi&amp;v5=D=c5&amp;ch=%d0%a0%d0%b0%d0%b4%d0%b8%d0%be%d0%b8%20%d0%9e%d0%b7%d0%be%d0%b4%d3%a3&amp;c15=tajik&amp;v15=D=c15&amp;c4=index&amp;v4=D=c4&amp;v20=no&amp;c17=web&amp;v17=D=c17&amp;mcorgid=518abc7455e462b97f000101%40adobeorg&amp;server=www.ozodi.org&amp;pageType=D=c4&amp;ns=bbg&amp;v29=D=server&amp;v25=rfe&amp;v30=422&amp;v105=D=User-Agent " alt="analytics" width="1" height="1" /></noscript>
+<!-- End of Analytics tag management NoScript -->
+
+
+        <!--*** Accessibility links - For ScreenReaders only ***-->
+        <nav class="sr-only" aria-label="Пайвандҳои дастрасӣ">
+            <ul>
+                <li><a href="#content" data-disable-smooth-scroll="1">Ҷаҳиш ба мояи аслӣ</a></li>
+                <li><a href="#navigation" data-disable-smooth-scroll="1">Ҷаҳиш ба феҳристи аслӣ</a></li>
+                <li><a href="#txtHeaderSearch" data-disable-smooth-scroll="1">Ҷаҳиш ба ҷустор</a></li>
+            </ul>
+        </nav>
+
+
+
+
+
+<div dir="ltr">
+    <div id="page">
+            <aside>
+                
+<div class="ctc-message pos-fix">
+    <div class="ctc-message__inner">Пайванд нусхабардорӣ шуд</div>
+</div>
+            </aside>
+
+
+<div class="hdr-20 hdr-20--big">
+    <div class="hdr-20__inner">
+        <div class="hdr-20__max pos-rel">
+            <div class="hdr-20__side hdr-20__side--primary d-flex">
+                <label data-for="main-menu-ctrl" data-switcher-trigger="true" data-switch-target="main-menu-ctrl" class="burger hdr-trigger pos-rel trans-trigger" data-trans-evt="click" data-trans-id="menu">
+                    <span class="ico ico-close hdr-trigger__ico hdr-trigger__ico--close burger__ico burger__ico--close"></span>
+                    <span class="ico ico-menu hdr-trigger__ico hdr-trigger__ico--open burger__ico burger__ico--open"></span>
+                        <span class="burger__label">ТАРҲҲО</span>
+                </label>
+                <div class="menu-pnl pos-fix trans-target" data-switch-target="main-menu-ctrl" data-trans-id="menu">
+                    <div class="menu-pnl__inner">
+                        <nav class="main-nav menu-pnl__item menu-pnl__item--first">
+                            <ul class="main-nav__list accordeon" data-analytics-tales="false" data-promo-name="link" data-location-name="nav,secnav">
+                                
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/tajikistan" title="Тоҷикистон" data-item-name="all-of-tajikistan-section-articles" >Тоҷикистон</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/538" title="Хабарҳои кӯтоҳ" data-item-name="news" >Хабарҳои кӯтоҳ</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/23512" title="Дунё" data-item-name="dunyo" >Дунё</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/24184" title="Эрон" data-item-name="iran" >Эрон</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/22610" title="Ҷанг дар Украина" data-item-name="ukraine-war" >Ҷанг дар Украина</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/22433" title="Таҳқиқот" data-item-name="investigation" >Таҳқиқот</a>
+        </li>
+
+        <li class="main-nav__item accordeon__item" data-switch-target="menu-item-3142">
+            <label class="main-nav__item-name main-nav__item-name--label accordeon__control-label" data-switcher-trigger="true" data-for="menu-item-3142">
+                Гӯшаҳо
+                <span class="ico ico-chevron-down main-nav__chev"></span>
+            </label>
+            <div class="main-nav__sub-list">
+                
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/542" title="Сиёсат" data-item-name="politics" >Сиёсат</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/543" title="Иқтисод" data-item-name="economics" >Иқтисод</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/16829" title="Ҷомеа" data-item-name="society" >Ҷомеа</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/23154" title="Қазияи &quot;Крокус&quot;" data-item-name="moscow-attack" >Қазияи &quot;Крокус&quot;</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/3537" title="Осиёи Марказӣ" data-item-name="central_asia" >Осиёи Марказӣ</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/545" title="Фарҳанг" data-item-name="culture" >Фарҳанг</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/17632" title="Меҳмони Озодӣ" data-item-name="guest-of-ozodi" >Меҳмони Озодӣ</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/562" title="Варзиш" data-item-name="Sports" >Варзиш</a>
+
+            </div>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/freetalk" title="Гапи Озод" data-item-name="gapi-ozod" >Гапи Озод</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/migrantslife" title="Рӯзгори муҳоҷир" data-item-name="migrantslife" >Рӯзгори муҳоҷир</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/hellosister" title="Салом, хоҳар" data-item-name="hellosister" >Салом, хоҳар</a>
+        </li>
+
+        <li class="main-nav__item accordeon__item" data-switch-target="menu-item-3161">
+            <label class="main-nav__item-name main-nav__item-name--label accordeon__control-label" data-switcher-trigger="true" data-for="menu-item-3161">
+                Чандрасонаӣ
+                <span class="ico ico-chevron-down main-nav__chev"></span>
+            </label>
+            <div class="main-nav__sub-list">
+                
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/643" title="Видео" data-item-name="video_report" >Видео</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/16875" title="Нигористон" data-item-name="photo-gallery" >Нигористон</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/z/17274" title="Гузоришҳои радиоӣ" data-item-name="radio-reports" >Гузоришҳои радиоӣ</a>
+
+            </div>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/ozodi-lists" title="Рӯйхатҳо" data-item-name="ozodi-lists" >Рӯйхатҳо</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/23080" title="Китобҳои Озодӣ" data-item-name="books" >Китобҳои Озодӣ</a>
+        </li>
+
+
+
+                            </ul>
+                        </nav>
+                        
+
+<div class="menu-pnl__item">
+        <a href="https://rus.ozodi.org" class="menu-pnl__item-link" alt="Русский">Русский</a>
+</div>
+
+
+                        
+                            <div class="menu-pnl__item menu-pnl__item--social">
+                                    <p class="menu-pnl__sub-head">Моро пайгирӣ кунед </p>
+
+            <a href="https://www.google.com/preferences/source?q=https://www.ozodi.org/" title="Мо дар  Google" data-analytics-text="follow_on_google" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-google"  target="_blank" rel="noopener">
+                <span class="ico ico-google ico--rounded"></span>
+            </a>
+
+            <a href="http://facebook.com/radio.ozodi" title="Мо дар  Facebook" data-analytics-text="follow_on_facebook" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-facebook"  target="_blank" rel="noopener">
+                <span class="ico ico-facebook-alt ico--rounded"></span>
+            </a>
+
+            <a href="http://www.youtube.com/user/Ozodivideo" title="Мо дар  Youtube" data-analytics-text="follow_on_youtube" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-youtube"  target="_blank" rel="noopener">
+                <span class="ico ico-youtube ico--rounded"></span>
+            </a>
+
+            <a href="https://www.instagram.com/radioiozodi/?hl=en" title="Мо дар  Instagram" data-analytics-text="follow_on_instagram" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-instagram"  target="_blank" rel="noopener">
+                <span class="ico ico-instagram ico--rounded"></span>
+            </a>
+
+            <a href="https://t.me/radioozodi" title="Мо дар  Telegram" data-analytics-text="follow_on_telegram" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-telegram"  target="_blank" rel="noopener">
+                <span class="ico ico-telegram ico--rounded"></span>
+            </a>
+
+                            </div>
+                            <div class="menu-pnl__item">
+                                <a href="/navigation/allsites" class="menu-pnl__item-link">
+                                    <span class="ico ico-languages "></span>
+                                    Ҳамаи сомонаҳои RFE/RL
+                                </a>
+                            </div>
+                    </div>
+                </div>
+                <label data-for="top-search-ctrl" data-switcher-trigger="true" data-switch-target="top-search-ctrl" class="top-srch-trigger hdr-trigger">
+                    <span class="ico ico-close hdr-trigger__ico hdr-trigger__ico--close top-srch-trigger__ico top-srch-trigger__ico--close"></span>
+                    <span class="ico ico-search hdr-trigger__ico hdr-trigger__ico--open top-srch-trigger__ico top-srch-trigger__ico--open"></span>
+                </label>
+                <div class="srch-top srch-top--in-header" data-switch-target="top-search-ctrl">
+                    <div class="container">
+                        
+<form action="/s" class="srch-top__form srch-top__form--in-header" id="form-topSearchHeader" method="get" role="search">    <label for="txtHeaderSearch" class="sr-only">Ҷустуҷӯ</label>
+    <input type="text" id="txtHeaderSearch" name="k" placeholder="Ҷустуҷӯи матн ..." accesskey="s" value="" class="srch-top__input analyticstag-event" onkeydown="if (event.keyCode === 13) { FireAnalyticsTagEventOnSearch('search', $dom.get('#txtHeaderSearch')[0].value) }" />
+    <button title="Ҷустуҷӯ" type="submit" class="btn btn--top-srch analyticstag-event" onclick="FireAnalyticsTagEventOnSearch('search', $dom.get('#txtHeaderSearch')[0].value) ">
+        <span class="ico ico-search"></span>
+    </button>
+</form>
+                    </div>
+                </div>
+                <a href="/" class="main-logo-link">
+                    <img src="/Content/responsive/RFE/tg-TJ/img/logo-compact.svg?cb=396" class="main-logo main-logo--comp" alt="Рамзи сомона">
+                        <img src="/Content/responsive/RFE/tg-TJ/img/logo.svg?cb=396" class="main-logo main-logo--big" alt="Рамзи сомона">
+                </a>
+            </div>
+            <div class="hdr-20__side hdr-20__side--secondary d-flex">
+                
+
+    <a href="https://www.youtube.com/user/Ozodivideo" title="YouTube" class="hdr-20__secondary-item" data-item-name="video">
+        
+    <span class="ico ico-video hdr-20__secondary-icon"></span>
+
+    </a>
+
+    <a href="/s" title="Ҷустуҷӯ" class="hdr-20__secondary-item hdr-20__secondary-item--search" data-item-name="search">
+        
+    <span class="ico ico-search hdr-20__secondary-icon hdr-20__secondary-icon--search"></span>
+
+    </a>
+
+
+
+                
+                <div class="srch-bottom">
+                    
+<form action="/s" class="srch-bottom__form d-flex" id="form-bottomSearch" method="get" role="search">    <label for="txtSearch" class="sr-only">Ҷустуҷӯ</label>
+    <input type="search" id="txtSearch" name="k" placeholder="Ҷустуҷӯи матн ..." accesskey="s" value="" class="srch-bottom__input analyticstag-event" onkeydown="if (event.keyCode === 13) { FireAnalyticsTagEventOnSearch('search', $dom.get('#txtSearch')[0].value) }" />
+    <button title="Ҷустуҷӯ" type="submit" class="btn btn--bottom-srch analyticstag-event" onclick="FireAnalyticsTagEventOnSearch('search', $dom.get('#txtSearch')[0].value) ">
+        <span class="ico ico-search"></span>
+    </button>
+</form>
+                </div>
+            </div>
+            <img src="/Content/responsive/RFE/tg-TJ/img/logo-print.gif?cb=396" class="logo-print" loading="lazy" alt="Рамзи сомона">
+            <img src="/Content/responsive/RFE/tg-TJ/img/logo-print_color.png?cb=396" class="logo-print logo-print--color" loading="lazy" alt="Рамзи сомона">
+        </div>
+    </div>
+</div>
+    <script>
+        if (document.body.className.indexOf('pg-home') > -1) {
+            var nav2In = document.querySelector('.hdr-20__inner');
+            var nav2Sec = document.querySelector('.hdr-20__side--secondary');
+            var secStyle = window.getComputedStyle(nav2Sec);
+            if (nav2In && window.pageYOffset < 150 && secStyle['position'] !== 'fixed') {
+                nav2In.classList.add('hdr-20__inner--big')
+            }
+        }
+    </script>
+
+
+
+<div class="c-hlights c-hlights--breaking c-hlights--no-item" data-hlight-display="mobile,desktop">
+    <div class="c-hlights__wrap container p-0">
+        <div class="c-hlights__nav">
+            <a role="button" href="#" title="Пешӣ">
+                <span class="ico ico-chevron-backward m-0"></span>
+                <span class="sr-only">Пешӣ</span>
+            </a>
+            <a role="button" href="#" title="Баъдӣ">
+                <span class="ico ico-chevron-forward m-0"></span>
+                <span class="sr-only">Баъдӣ</span>
+            </a>
+        </div>
+        <span class="c-hlights__label">
+            <span class="">Хабари нав</span>
+            <span class="switcher-trigger">
+                <label data-for="more-less-1" data-switcher-trigger="true" class="switcher-trigger__label switcher-trigger__label--more p-b-0" title="Бештар">
+                    <span class="ico ico-chevron-down"></span>
+                </label>
+                <label data-for="more-less-1" data-switcher-trigger="true" class="switcher-trigger__label switcher-trigger__label--less p-b-0" title="Камтар...">
+                    <span class="ico ico-chevron-up"></span>
+                </label>
+            </span>
+        </span>
+        <ul class="c-hlights__items switcher-target" data-switch-target="more-less-1">
+            
+        </ul>
+    </div>
+</div>
+
+
+
+    <div class="sub-nav container">
+        <div class="sub-nav__inner">
+            
+<a class="sub-nav__link" href="/tajikistan" title="Тоҷикистон" >Тоҷикистон</a>
+<a class="sub-nav__link" href="/p/11215.html" title="Эрон" >Эрон</a>
+<a class="sub-nav__link" href="/z/22610" title="Украина" >Украина</a>
+<a class="sub-nav__link" href="/investigation" title="Таҳқиқот" >Таҳқиқот</a>
+<a class="sub-nav__link" href="/ozodi-lists" title="Рӯйхатҳо" >Рӯйхатҳо</a>
+        </div>
+    </div>
+
+        <div id="content">
+            
+
+
+    <div class="container" id="wrowblock-53478_135" >
+        
+    <div class="row" id="wrowblock-53478_136" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-53478_137" >
+        
+    <div class="media-block-wrap" id="wrowblock-53478_140" data-area-id=R1_1>
+        
+
+    <div class="row">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-2c">
+                <div class="row">
+                    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="media-block ">
+                <a href="/a/andozi-balandu-jarimahoi-tarsnok-dar-tojikiston/33927904.html"  class="img-wrap img-wrap--t-spac img-wrap--size-1" title="&quot;Пулро аҳолӣ медиҳад.&quot; Андози баланду ҷаримаҳои &quot;тарснок&quot; дар Тоҷикистон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/15d512f5-1afc-40ad-38d0-08df5c3f1f53_w250_r1.jpg" alt="Раисҷумҳури Тоҷикистон дастур додааст, ки то моҳи январи соли 2029 фаъолияти соҳибкоронро тафтиш накунанд. Нозирони Кумитаи андоз истисно ҳастанд. Дар акс: Эмомалӣ Раҳмон, раисҷумҳури Тоҷикистон, бо писараш Рустами Эмомалӣ. Душанбе, 13-уми ноябри 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/15d512f5-1afc-40ad-38d0-08df5c3f1f53_w250_r1.jpg" src="" alt="Раисҷумҳури Тоҷикистон дастур додааст, ки то моҳи январи соли 2029 фаъолияти соҳибкоронро тафтиш накунанд. Нозирони Кумитаи андоз истисно ҳастанд. Дар акс: Эмомалӣ Раҳмон, раисҷумҳури Тоҷикистон, бо писараш Рустами Эмомалӣ. Душанбе, 13-уми ноябри 2026" class="" />
+                    </div>
+                </a>
+        </div>
+    </li>
+
+                    </ul>
+                </div>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-2c">
+                <div class="row">
+                    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="media-block media-block--top-story-package">
+                <div class="media-block__content">
+                        <a href="/a/andozi-balandu-jarimahoi-tarsnok-dar-tojikiston/33927904.html" >
+        <h4 class="media-block__title media-block__title--size-1" title="&quot;Пулро аҳолӣ медиҳад.&quot; Андози баланду ҷаримаҳои &quot;тарснок&quot; дар Тоҷикистон">
+            &quot;Пулро аҳолӣ медиҳад.&quot; Андози баланду ҷаримаҳои &quot;тарснок&quot; дар Тоҷикистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="media-block package-list">
+                <div class="media-block__content">
+                        <a href="/a/be-saforat-ba-muboriza-idoma-medihem/33927907.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Муҳаммадзоҳир Ағбар: “Бо ё бе сафорат ба мубориза идома медиҳем”">
+            Муҳаммадзоҳир Ағбар: “Бо ё бе сафорат ба мубориза идома медиҳем”
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="media-block package-list">
+                <div class="media-block__content">
+                        <a href="/a/rusiya-dar-soli-2026-bo-muhojiron-az-osiyoi-markazi-chi-kor-kard/33927761.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Русия дар соли 2026 бо муҳоҷирон аз Осиёи Марказӣ чӣ кор кард?">
+            Русия дар соли 2026 бо муҳоҷирон аз Осиёи Марказӣ чӣ кор кард?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="media-block package-list package-list--last">
+                <div class="media-block__content">
+                        <a href="/a/eronu-tolibon-chi-guna-nazdik-meshavand/33927836.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="&quot;Ҳамкорӣ аз ночорӣ.&quot; Эрону Толибон чӣ гуна наздик мешаванд?">
+            &quot;Ҳамкорӣ аз ночорӣ.&quot; Эрону Толибон чӣ гуна наздик мешаванд?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+                    </ul>
+                </div>
+            </div>
+    </div>
+
+    </div>
+
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-53478_138" >
+        
+    <div class="media-block-wrap" id="wrowblock-53478_142" data-area-id=R1_3>
+        
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/emomali-rahmon-berun-az-koghaz-chi-guft/33927194.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="&quot;Ин фирор аз масъулият аст.&quot; Эмомалӣ Раҳмон берун аз коғаз чӣ гуфт?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/145bcdcb-5943-4ff2-387e-08df5c3f1f53_cx15_cy10_cw71_w100_r1.jpg" alt="Эмомалӣ Раҳмон, раисҷумҳури Тоҷикистон, ҳангоми ироаи паёми солона ба вакилони порлумон. Шаҳри Душанбе, 24-уми декабри 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/145bcdcb-5943-4ff2-387e-08df5c3f1f53_cx15_cy10_cw71_w33_r1.jpg" src="" alt="Эмомалӣ Раҳмон, раисҷумҳури Тоҷикистон, ҳангоми ироаи паёми солона ба вакилони порлумон. Шаҳри Душанбе, 24-уми декабри 2026" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/emomali-rahmon-berun-az-koghaz-chi-guft/33927194.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="&quot;Ин фирор аз масъулият аст.&quot; Эмомалӣ Раҳмон берун аз коғаз чӣ гуфт?">
+            &quot;Ин фирор аз масъулият аст.&quot; Эмомалӣ Раҳмон берун аз коғаз чӣ гуфт?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/afzoishi-haqqi-utilizatsiya-dar-tojikiston/33926421.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="То 32 ҳазор сомонӣ. Афзоиши ҳаққи “утилизатсия” дар Тоҷикистон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/e1f9e9b8-9c2b-4eb6-152d-08decad58b60_cx0_cy11_cw75_w100_r1.jpg" alt="Акс аз бойгонӣ" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/e1f9e9b8-9c2b-4eb6-152d-08decad58b60_cx0_cy11_cw75_w33_r1.jpg" src="" alt="Акс аз бойгонӣ" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/afzoishi-haqqi-utilizatsiya-dar-tojikiston/33926421.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="То 32 ҳазор сомонӣ. Афзоиши ҳаққи “утилизатсия” дар Тоҷикистон">
+            То 32 ҳазор сомонӣ. Афзоиши ҳаққи “утилизатсия” дар Тоҷикистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/tojikiston-baroi-peshgiri-az-mers-chorahoro-dar-marz-sakhttar-kardaast/33927310.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Тоҷикистон барои пешгирӣ аз MERS чораҳоро дар марз сахттар кардааст">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/4BDACC07-06F6-4003-8506-72C64D831417_cx0_cy9_cw0_w100_r1.jpg" alt="Соли 2015 дар Куриёи Ҷанубӣ чанд мавриди фавти одамон аз бемории MERS сабт шудааст" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/4BDACC07-06F6-4003-8506-72C64D831417_cx0_cy9_cw0_w33_r1.jpg" src="" alt="Соли 2015 дар Куриёи Ҷанубӣ чанд мавриди фавти одамон аз бемории MERS сабт шудааст" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/tojikiston-baroi-peshgiri-az-mers-chorahoro-dar-marz-sakhttar-kardaast/33927310.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Тоҷикистон барои пешгирӣ аз MERS чораҳоро дар марз сахттар кардааст">
+            Тоҷикистон барои пешгирӣ аз MERS чораҳоро дар марз сахттар кардааст
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/az-hukm-hargiz-rozi-nestam/33926608.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="&quot;Аз ҳукм ҳаргиз розӣ нестам. Ҳафт сол куҷо шуд? Хӯрданд?&quot;">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/f20a457b-2eba-4a72-2b35-08df5c4259f0_w100_r1.png" alt="Умедҷон Файзиев (чап), сокини ноҳияи Деваштич, мегӯяд, писараш Солеҳ Файзиев (рост) аз сӯйи як ҳамхидматаш ба марг расидааст" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/f20a457b-2eba-4a72-2b35-08df5c4259f0_w33_r1.png" src="" alt="Умедҷон Файзиев (чап), сокини ноҳияи Деваштич, мегӯяд, писараш Солеҳ Файзиев (рост) аз сӯйи як ҳамхидматаш ба марг расидааст" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/az-hukm-hargiz-rozi-nestam/33926608.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="&quot;Аз ҳукм ҳаргиз розӣ нестам. Ҳафт сол куҷо шуд? Хӯрданд?&quot;">
+            &quot;Аз ҳукм ҳаргиз розӣ нестам. Ҳафт сол куҷо шуд? Хӯрданд?&quot;
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/rahmon-az-barqu-iqtisodu-vatandusti-guft-ammo-az-intikhobot-yod-naovard/33927136.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Раҳмон аз барқу иқтисод гуфт, аммо аз муҳоҷирону интихобот ёд наовард">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/ac7ef1ea-68ff-48e4-2b5d-08df5c4259f0_cx15_cy16_cw72_w100_r1.jpg" alt="Эмомалӣ Раҳмон ҳангоми ироаи паёми солона ба порлумон. Шаҳри Душанбе, 24-уми декабри 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/ac7ef1ea-68ff-48e4-2b5d-08df5c4259f0_cx15_cy16_cw72_w33_r1.jpg" src="" alt="Эмомалӣ Раҳмон ҳангоми ироаи паёми солона ба порлумон. Шаҳри Душанбе, 24-уми декабри 2026" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/rahmon-az-barqu-iqtisodu-vatandusti-guft-ammo-az-intikhobot-yod-naovard/33927136.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Раҳмон аз барқу иқтисод гуфт, аммо аз муҳоҷирону интихобот ёд наовард">
+            Раҳмон аз барқу иқтисод гуфт, аммо аз муҳоҷирону интихобот ёд наовард
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/qat-i-vakolati-du-mansabdori-peshin-dar-majlisi-milli/33926656.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="&quot;Пеш аз муҳлат.&quot; Қатъи узвияти ду мансабдори пешин дар Маҷлиси Миллӣ">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/2e10baf9-d979-4b19-bc6c-08de3c914337_cx7_cy0_cw81_w100_r1.jpg" alt="Абдуғаффор Ҳикматуллозода (чап) ва Бахтиёр Назарзода (рост) " />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/2e10baf9-d979-4b19-bc6c-08de3c914337_cx7_cy0_cw81_w33_r1.jpg" src="" alt="Абдуғаффор Ҳикматуллозода (чап) ва Бахтиёр Назарзода (рост) " class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/qat-i-vakolati-du-mansabdori-peshin-dar-majlisi-milli/33926656.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="&quot;Пеш аз муҳлат.&quot; Қатъи узвияти ду мансабдори пешин дар Маҷлиси Миллӣ">
+            &quot;Пеш аз муҳлат.&quot; Қатъи узвияти ду мансабдори пешин дар Маҷлиси Миллӣ
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+<a class="link-more" href="/z/539">Идома</a>
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-53478_139" >
+        
+    <div class="media-block-wrap" id="wrowblock-53478_143" data-area-id=R1_4>
+        
+<h2 class="section-head">
+<a href="/news"><span class="ico ico-chevron-forward pull-right flip"></span>Дар чанд ҷумла</a></h2>
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/be-saforat-ba-muboriza-idoma-medihem/33927907.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Муҳаммадзоҳир Ағбар: “Бо ё бе сафорат ба мубориза идома медиҳем”">
+            Муҳаммадзоҳир Ағбар: “Бо ё бе сафорат ба мубориза идома медиҳем”
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/abdusalom-azizovro-dar-uzbekiston-15-sol-zindoni-kardaand/33927863.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Абдусалом Азизовро дар Узбекистон 15 сол зиндонӣ кардаанд">
+            Абдусалом Азизовро дар Узбекистон 15 сол зиндонӣ кардаанд
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/bahsi-modari-kiroya-dar-qirghiziston/33927859.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="22 навзод дар як хона. Баҳси модари &quot;кироя&quot; дар Қирғизистон">
+            22 навзод дар як хона. Баҳси модари &quot;кироя&quot; дар Қирғизистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/yorii-pulisi-qazoqiston-ba-yak-musofir-az-tojikiston/33927844.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Ёрии пулиси Қазоқистон ба як мусофир аз Тоҷикистон">
+            Ёрии пулиси Қазоқистон ба як мусофир аз Тоҷикистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+    <div class="media-block-wrap" id="wrowblock-53478_144" data-area-id=R1_5>
+        
+<h2 class="section-head">
+<a href="https://www.youtube.com/@Radio-Ozodi" onclick="window.open(&#39;https://www.youtube.com/@Radio-Ozodi&#39;);return false;" target="_blank"><span class="ico ico-chevron-forward pull-right flip"></span>Ахбори Озодӣ</a></h2>
+
+<div class="wsw">
+
+
+<div class="clear"></div>
+<div class="wsw__embed mediaReplacer externalMedia">
+        <div class="c-sticky-container">
+            <div class="c-sticky-element" data-sp_api="youtube">
+                <span class="c-sticky-element__close-el c-sticky-element__swipe-el ta-c" title="бастан">
+                    <span class="ico ico-close m-0"></span>
+                </span>
+                <div class="external-content-placeholder"></div><script>renderExternalContent("https://www.youtube.com/embed/Q5HGWKqds3A?&&&fs=1&enablejsapi=1")</script>
+            </div>
+        </div>
+</div></div>
+<a class="link-more" href="https://www.youtube.com/@Radio-Ozodi" onclick="window.open(&#x27;https://www.youtube.com/@Radio-Ozodi&#x27;);return false;" target="_blank">Барномаҳои мо дар YouTube</a>
+    </div>
+
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-62419_73" >
+        
+    <div class="row" id="wrowblock-62419_49" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-4c" id="wrowblock-62419_50" >
+        
+    <div class="media-block-wrap" id="wrowblock-62419_51" data-area-id=R2_1>
+        
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/valentina-chupik-rusiya-digar-tanho-joyi-kor-meshavad-na-zindagi/33925679.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Валентина Чупик: Русия дигар танҳо ҷойи кор мешавад, на зиндагӣ">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/96220a5f-b648-4433-2cb0-08de3c92853e_cx0_cy2_cw0_w160_r1.png" alt="Валентина Чупик, ҳомии ҳуқуқи муҳоҷирон" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/96220a5f-b648-4433-2cb0-08de3c92853e_cx0_cy2_cw0_w100_r1.png" src="" alt="Валентина Чупик, ҳомии ҳуқуқи муҳоҷирон" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+
+<span class="category category--mb category--size-2" >Мусоҳиба</span>                        <a href="/a/valentina-chupik-rusiya-digar-tanho-joyi-kor-meshavad-na-zindagi/33925679.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Валентина Чупик: Русия дигар танҳо ҷойи кор мешавад, на зиндагӣ">
+            Валентина Чупик: Русия дигар танҳо ҷойи кор мешавад, на зиндагӣ
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/payomadhoi-basta-budani-marzi-pokiston-va-afghoniston/33925915.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Долони Вахон. Пайомадҳои баста будани марзи Покистон ва Афғонистон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/8DB60256-3636-4320-81FF-9403FE495A14_w160_r1.jpg" alt="Акс аз бойгонӣ" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/8DB60256-3636-4320-81FF-9403FE495A14_w100_r1.jpg" src="" alt="Акс аз бойгонӣ" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+
+<span class="category category--mb category--size-2" >Таҳлил</span>                        <a href="/a/payomadhoi-basta-budani-marzi-pokiston-va-afghoniston/33925915.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Долони Вахон. Пайомадҳои баста будани марзи Покистон ва Афғонистон">
+            Долони Вахон. Пайомадҳои баста будани марзи Покистон ва Афғонистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/vokunish-ba-guzorishi-radioi-ozodi/33926480.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="&quot;Танҳо хоси Тоҷикистон нест.&quot; Вокуниш ба гузориши Радиои Озодӣ">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/80280000-c0a8-0242-a4f5-08da6fbaeefb_w160_r1.jpg" alt="Ҷамолиддин Абдуллозода, вазири тандурустии Тоҷикистон, соли 2022 ба муҳоҷират рафтани пизишконро &quot;проблемаи актуалӣ&quot; дониста буд" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/80280000-c0a8-0242-a4f5-08da6fbaeefb_w100_r1.jpg" src="" alt="Ҷамолиддин Абдуллозода, вазири тандурустии Тоҷикистон, соли 2022 ба муҳоҷират рафтани пизишконро &quot;проблемаи актуалӣ&quot; дониста буд" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+
+<span class="category category--mb category--size-2" >баъд аз гузориши мо</span>                        <a href="/a/vokunish-ba-guzorishi-radioi-ozodi/33926480.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="&quot;Танҳо хоси Тоҷикистон нест.&quot; Вокуниш ба гузориши Радиои Озодӣ">
+            &quot;Танҳо хоси Тоҷикистон нест.&quot; Вокуниш ба гузориши Радиои Озодӣ
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/buhroni-enerzhi-dar-uzbekiston/33925708.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="&quot;Ҷаноби президент! Шумо дар осмонед, аммо…&quot; Буҳрон дар Узбекистон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/068f6f5e-761a-459f-f22b-08df5c400b87_cx0_cy30_cw0_w160_r1.png" alt="Дар шаҳри Тошканд, пойтахти Узбекистон, барои гирифтани газу бензин навбатҳои тӯлонӣ ба вуҷуд омадааст" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/068f6f5e-761a-459f-f22b-08df5c400b87_cx0_cy30_cw0_w100_r1.png" src="" alt="Дар шаҳри Тошканд, пойтахти Узбекистон, барои гирифтани газу бензин навбатҳои тӯлонӣ ба вуҷуд омадааст" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+
+<span class="category category--mb category--size-2" >дар кишвари ҳамсоя</span>                        <a href="/a/buhroni-enerzhi-dar-uzbekiston/33925708.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="&quot;Ҷаноби президент! Шумо дар осмонед, аммо…&quot; Буҳрон дар Узбекистон">
+            &quot;Ҷаноби президент! Шумо дар осмонед, аммо…&quot; Буҳрон дар Узбекистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-62421_9" >
+        
+    <div class="row" id="wrowblock-62421_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-62421_11" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-44566_73" >
+        
+    <div class="row" id="wrowblock-44566_49" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-4c" id="wrowblock-44566_50" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-56891_9" >
+        
+    <div class="row" id="wrowblock-56891_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-56891_11" >
+        
+    <div class="media-block-wrap" id="wrowblock-56891_12" data-area-id=R5_1>
+        
+
+<div class="wsw">
+
+
+        <div class="clear"></div>
+        <div class="wsw__embed">
+            <div class="infgraphicsAttach" >
+                <script type="text/javascript">
+              
+                initInfographicsParams(
+                {
+                    params:[],
+                    isMobile:true
+                });
+                </script>
+                <style>
+#GR-2490 {
+  background-image: url(https://gdb.rferl.org/2391d01b-d0d3-4f64-b2c6-701b93b1827f_w1280.jpg);
+  background-position: 74% center;
+  background-color: #1A3948;
+  height: 100px;
+  position: relative;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  -ms-grid-row-align: flex-start;
+  align-items: flex-start;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+  #GR-2490 button {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  font-size: 78%;
+}
+
+#GR-2490:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to left,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(26, 57, 72, 0.1) 50%,
+    rgba(26, 57, 72, 0.8) 100%
+  );
+}
+
+#GR-2490 h5 {
+  color: #ffffff;
+  font-size: 25px;
+  margin-left: 8px;
+  max-width: 58%;
+  text-align: left;
+  line-height: 110%;
+  text-transform: uppercase;
+  position: relative;
+}
+
+ .GR-2490-txt-main {
+  display: inline-block;
+}
+
+@media (min-width: 600px) {
+  #GR-2490 {
+  background-position: 87% center;
+  height: 150px;
+  }
+  
+  #GR-2490 button {
+    font-size: 100%;
+  }
+ 
+  
+  #GR-2490 h5 {
+   font-size: 36px;
+    margin-left: 16px;
+    max-width: 50%;
+  }
+  
+   .GR-2490-txt-main {
+  display: inline-block;
+}
+}
+
+@media (min-width: 992px) {
+  #GR-2490 {
+  background-position: right;
+}
+  
+  #GR-2490 h5 {
+    font-size: 40px;
+  }
+}
+
+@media(max-width: 600px) {
+    #GR-2490 button span {
+    display: none;
+  }
+}
+</style>
+
+<link href="https://docs.rferl.org/branding/cdn/html_banners/banners-styles.css" rel="stylesheet">
+                    <a id="GR-2490" href="https://www.ozodi.org/qissai-khudro-bigu?int_cid=banner:tell-me_gr-2490:rferl-tajik:full-width" class="banner banner--cover">  
+                   
+                      <h5 class="font-2">Қиссаи <span class="GR-2490-txt-main">худро бигӯ</h5>
+                      <button class="btn font-2"><span>Дар ин ҷо</span> →</button>
+          </a>
+            </div>
+        </div>
+
+
+</div>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-63222_9" >
+        
+    <div class="row" id="wrowblock-63222_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-63222_11" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-60173_83" >
+        
+    <div class="row" id="wrowblock-60173_84" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-60173_85" >
+        
+    <div class="media-block-wrap" id="wrowblock-60173_92" data-area-id=R7_1>
+        
+<h2 class="section-head">
+<a href="/z/23512"><span class="ico ico-chevron-forward pull-right flip"></span>Аз бахшҳои дигар</a></h2>
+
+    <div class="row">
+        <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block media-block--io media-block--t-spac">
+                <a href="/a/mudiri-cia-putin-shoyad-in-zimiston-jangro-dar-ukraina-bas-nakunad/33915580.html"  class="img-wrap img-wrap--size-1" title="Мудири CIA: Путин шояд ин зимистон ҷангро дар Украина бас накунад">
+                    <div class="thumb thumb3_4">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/8986ff0f-bf41-41e4-8efa-2dfd74cad930_cx37_cy7_cw42_w100_r6.jpg" alt="Ҷон Ратклифф" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/8986ff0f-bf41-41e4-8efa-2dfd74cad930_cx37_cy7_cw42_w100_r6.jpg" src="" alt="Ҷон Ратклифф" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content img-overlay img-overlay--vertical">
+
+    <a class="category category--mb category--size-1" href="/z/22610"  title="Ҷанги Украина">
+        Ҷанги Украина
+    </a>
+                        <a href="/a/mudiri-cia-putin-shoyad-in-zimiston-jangro-dar-ukraina-bas-nakunad/33915580.html" >
+        <h4 class="media-block__title media-block__title--size-1 media-block__title--io media-block__title--iov" title="Мудири CIA: Путин шояд ин зимистон ҷангро дар Украина бас накунад">
+            Мудири CIA: Путин шояд ин зимистон ҷангро дар Украина бас накунад
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+        </ul>
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-9 col-lg-9" id="wrowblock-60173_86" >
+        
+    <div class="row" id="wrowblock-60173_87" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 wg-area-2c" id="wrowblock-60173_88" >
+        
+    <div class="media-block-wrap" id="wrowblock-60173_93" data-area-id=R7_2>
+        
+<h2 class="section-head">
+<a href="/ozodi-lists"><span class="ico ico-chevron-forward pull-right flip"></span>Рӯйхат</a></h2>
+
+    <div class="row">
+        <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="media-block media-block--io media-block--t-spac">
+                <a href="/a/ruykhati-baze-az-qurboniyoni-sarkub-sar-eron/33670351.html"  class="img-wrap img-wrap--size-1" title="Инҳо на шумора, балки инсонанд. Рӯйхати баъзе аз ҷонбохтагони саркӯб дар Эрон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/7d2e83ff-2835-4230-48b2-08de3c91433d_w250_r1.png" alt="" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/7d2e83ff-2835-4230-48b2-08de3c91433d_w250_r1.png" src="" alt="" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content img-overlay">
+
+    <a class="category category--mb category--size-1" href="/z/22043"  title="Инфографика">
+        Инфографика
+    </a>
+                        <a href="/a/ruykhati-baze-az-qurboniyoni-sarkub-sar-eron/33670351.html" >
+        <h4 class="media-block__title media-block__title--size-1 media-block__title--io" title="Инҳо на шумора, балки инсонанд. Рӯйхати баъзе аз ҷонбохтагони саркӯб дар Эрон">
+            Инҳо на шумора, балки инсонанд. Рӯйхати баъзе аз ҷонбохтагони саркӯб дар Эрон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+        </ul>
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-60173_89" >
+        
+    <div class="media-block-wrap" id="wrowblock-60173_94" data-area-id=R7_3>
+        
+<h2 class="section-head">
+<a href="/z/539"><span class="ico ico-chevron-forward pull-right flip"></span>Тоҷикистон</a></h2>
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-6 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/hamsari-prezidentho-dar-osiyoi-markazi/33914275.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Ҳамсари президентҳо дар Осиёи Марказӣ. Кӣ чӣ кор мекунад?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/9bcff768-2bc7-4f6f-323d-08df407f9921_cx12_cy6_cw87_w100_r1.jpg" alt="Эмомалӣ Раҳмон, раисҷумҳури Тоҷикистон, бо ҳамсараш Азизмо Раҳмонова" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/9bcff768-2bc7-4f6f-323d-08df407f9921_cx12_cy6_cw87_w33_r1.jpg" src="" alt="Эмомалӣ Раҳмон, раисҷумҳури Тоҷикистон, бо ҳамсараш Азизмо Раҳмонова" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/hamsari-prezidentho-dar-osiyoi-markazi/33914275.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Ҳамсари президентҳо дар Осиёи Марказӣ. Кӣ чӣ кор мекунад?">
+            Ҳамсари президентҳо дар Осиёи Марказӣ. Кӣ чӣ кор мекунад?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/33909258.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="&quot;Нагузорем, ҷавононро ба ҷанг баранд&quot;. Даъват ба фарохони миллӣ дар Тоҷикистон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/cf2865d2-abc0-46e3-b101-b09affe2d5d8_w100_r1.jpg" alt="Ҷалби муҳоҷирон дар Русия барои ширкат дар ҷанги Украина" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/cf2865d2-abc0-46e3-b101-b09affe2d5d8_w33_r1.jpg" src="" alt="Ҷалби муҳоҷирон дар Русия барои ширкат дар ҷанги Украина" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/33909258.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="&quot;Нагузорем, ҷавононро ба ҷанг баранд&quot;. Даъват ба фарохони миллӣ дар Тоҷикистон">
+            &quot;Нагузорем, ҷавононро ба ҷанг баранд&quot;. Даъват ба фарохони миллӣ дар Тоҷикистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/oyo-intiqoli-qudrat-nazdik-ast/33907158.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Ҳузури бештари Рустами Эмомалӣ. Интиқоли қудрат наздик аст?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/01000000-0aff-0242-8d09-08dc4cfbaf4f_cx7_cy12_cw82_w100_r1.jpg" alt="Рустами Эмомалӣ (чап) бо падараш Эмомалӣ Раҳмон (рост) ҳангоми ба истифода додани Театри Миллӣ. Шаҳри Душанбе, моҳи августи 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/01000000-0aff-0242-8d09-08dc4cfbaf4f_cx7_cy12_cw82_w33_r1.jpg" src="" alt="Рустами Эмомалӣ (чап) бо падараш Эмомалӣ Раҳмон (рост) ҳангоми ба истифода додани Театри Миллӣ. Шаҳри Душанбе, моҳи августи 2026" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/oyo-intiqoli-qudrat-nazdik-ast/33907158.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Ҳузури бештари Рустами Эмомалӣ. Интиқоли қудрат наздик аст?">
+            Ҳузури бештари Рустами Эмомалӣ. Интиқоли қудрат наздик аст?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/dusti-putin-dar-dushanbe-chi-mesozad/33901225.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Бурҷи баҳсбарангез. Дӯсти Путин дар Душанбе чӣ месозад?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/357781de-62eb-4d36-97f7-08df3eea91fd_w100_r1.png" alt="Коллаж" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/357781de-62eb-4d36-97f7-08df3eea91fd_w33_r1.png" src="" alt="Коллаж" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/dusti-putin-dar-dushanbe-chi-mesozad/33901225.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Бурҷи баҳсбарангез. Дӯсти Путин дар Душанбе чӣ месозад?">
+            Бурҷи баҳсбарангез. Дӯсти Путин дар Душанбе чӣ месозад?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+
+    </div>
+
+    </div>
+
+    <div class="row" id="wrowblock-60173_90" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-60173_91" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-62420_73" >
+        
+    <div class="row" id="wrowblock-62420_49" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-4c" id="wrowblock-62420_50" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="fredContent" id="wrowblock-44528_42" >
+        
+    <div class="fredContent__bg fredContent__bg--light" id="wrowblock-44528_44" data-area-id=R9_1>
+        <div class="container">
+
+<h2 class="section-head">
+<a href="/z/3693"><span class="ico ico-chevron-forward pull-right flip"></span>Чандрасонаӣ</a></h2>
+
+<div class="fredContent__controls">
+    <div class="fredContent__controls-inner">
+        <div class="fredContent__control fredContent__control--prev" title="пешина">
+            <span class="sr-only access-help-text">пешина</span>
+            <span class="ico ico-chevron-left"></span>
+        </div>
+        <div class="fredContent__control fredContent__control--next" title="баъдӣ">
+            <span class="sr-only access-help-text">баъдӣ</span>
+            <span class="ico ico-chevron-right"></span>
+        </div>
+    </div>
+</div>
+<div class="fredContent__slider pos-rel fredContent__slider--light">
+    <div class="swipe-slide swipe-slide--stepper swipe-slide--overflow">
+        <ul class="swipe-slide__inner swipe-slide__inner--fred">
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/rusiya-dar-yak-sol-muhojiron-chi-kor-kard/33927906.html"  class="img-wrap img-wrap--size-3" title="Русия дар як сол муҳоҷирон  чӣ кор кард?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/83a5a61f-bd59-43d0-f6f9-08df5c40fe43_tv_w160_r1.jpg" alt="Русия дар як сол муҳоҷирон  чӣ кор кард?" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/83a5a61f-bd59-43d0-f6f9-08df5c40fe43_tv_w66_r1.jpg" src="" alt="Русия дар як сол муҳоҷирон  чӣ кор кард?" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/rusiya-dar-yak-sol-muhojiron-chi-kor-kard/33927906.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Русия дар як сол муҳоҷирон  чӣ кор кард?">
+            Русия дар як сол муҳоҷирон  чӣ кор кард?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/raftori-navrasi-eroni-dar-maydon-janjoli-shud/33927878.html"  class="img-wrap img-wrap--size-3" title="Рафтори навраси эронӣ дар майдон ҷанҷолӣ шуд">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/f4bd730c-aec0-4cb4-5046-08df5c40c93a_tv_w160_r1.jpg" alt="Рафтори навраси эронӣ дар майдон ҷанҷолӣ шуд" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/f4bd730c-aec0-4cb4-5046-08df5c40c93a_tv_w66_r1.jpg" src="" alt="Рафтори навраси эронӣ дар майдон ҷанҷолӣ шуд" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/raftori-navrasi-eroni-dar-maydon-janjoli-shud/33927878.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Рафтори навраси эронӣ дар майдон ҷанҷолӣ шуд">
+            Рафтори навраси эронӣ дар майдон ҷанҷолӣ шуд
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/soli-sakhti-muhojiron-tars-az-virusi-mers-ruzi-zaboni-forsi-akhbori-ozodi-az-25-dekabri-2026/33927875.html"  class="img-wrap img-wrap--size-3" title="Соли сахти муҳоҷирон. Ахбори Озодӣ, 25 декабри 2026">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/d9ad7577-720c-42f5-5045-08df5c40c93a_tv_w160_r1.jpg" alt="Соли сахти муҳоҷирон. Ахбори Озодӣ, 25 декабри 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/d9ad7577-720c-42f5-5045-08df5c40c93a_tv_w66_r1.jpg" src="" alt="Соли сахти муҳоҷирон. Ахбори Озодӣ, 25 декабри 2026" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/soli-sakhti-muhojiron-tars-az-virusi-mers-ruzi-zaboni-forsi-akhbori-ozodi-az-25-dekabri-2026/33927875.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Соли сахти муҳоҷирон. Ахбори Озодӣ, 25 декабри 2026">
+            Соли сахти муҳоҷирон. Ахбори Озодӣ, 25 декабри 2026
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/rahmon-ba-vakilon-chi-guft/33927275.html"  class="img-wrap img-wrap--size-3" title="Раҳмон ба вакилон чӣ гуфт?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/42385127-3544-4d62-2b6f-08df5c4259f0_tv_w160_r1.jpg" alt="Раҳмон ба вакилон чӣ гуфт?" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/42385127-3544-4d62-2b6f-08df5c4259f0_tv_w66_r1.jpg" src="" alt="Раҳмон ба вакилон чӣ гуфт?" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/rahmon-ba-vakilon-chi-guft/33927275.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Раҳмон ба вакилон чӣ гуфт?">
+            Раҳмон ба вакилон чӣ гуфт?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/haqqi-mahvi-moshinho-ziyodtar-meshavad/33927205.html"  class="img-wrap img-wrap--size-3" title="Ҳаққи маҳви мошинҳо зиёдтар мешавад">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/f5c5883f-8da8-4da0-f6ad-08df5c40fe43_tv_w160_r1.jpg" alt="Ҳаққи маҳви мошинҳо зиёдтар мешавад" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/f5c5883f-8da8-4da0-f6ad-08df5c40fe43_tv_w66_r1.jpg" src="" alt="Ҳаққи маҳви мошинҳо зиёдтар мешавад" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/haqqi-mahvi-moshinho-ziyodtar-meshavad/33927205.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Ҳаққи маҳви мошинҳо зиёдтар мешавад">
+            Ҳаққи маҳви мошинҳо зиёдтар мешавад
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/murojiati-rahmon-ba-mardum-akhbori-ozodi-24-dekabri-2026/33927225.html"  class="img-wrap img-wrap--size-3" title="Муроҷиати Раҳмон ба мардум. Ахбори Озодӣ, 24 декабри 2026&#xA;">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/e173cbea-0b95-4ea2-2b65-08df5c4259f0_tv_w160_r1.jpg" alt="Муроҷиати Раҳмон ба мардум. Ахбори Озодӣ, 24 декабри 2026&#xA;" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/e173cbea-0b95-4ea2-2b65-08df5c4259f0_tv_w66_r1.jpg" src="" alt="Муроҷиати Раҳмон ба мардум. Ахбори Озодӣ, 24 декабри 2026&#xA;" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/murojiati-rahmon-ba-mardum-akhbori-ozodi-24-dekabri-2026/33927225.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Муроҷиати Раҳмон ба мардум. Ахбори Озодӣ, 24 декабри 2026&#xA;">
+            Муроҷиати Раҳмон ба мардум. Ахбори Озодӣ, 24 декабри 2026&#xA;
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/hamlahoi-margbori-pokiston-ba-paktikoi-afghoniston/33927204.html"  class="img-wrap img-wrap--size-3" title="Ҳамлаҳои маргбори Покистон ба Пактикои Афғонистон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/31830516-5796-4198-f6ac-08df5c40fe43_tv_w160_r1.jpg" alt="Ҳамлаҳои маргбори Покистон ба Пактикои Афғонистон" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/31830516-5796-4198-f6ac-08df5c40fe43_tv_w66_r1.jpg" src="" alt="Ҳамлаҳои маргбори Покистон ба Пактикои Афғонистон" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/hamlahoi-margbori-pokiston-ba-paktikoi-afghoniston/33927204.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Ҳамлаҳои маргбори Покистон ба Пактикои Афғонистон">
+            Ҳамлаҳои маргбори Покистон ба Пактикои Афғонистон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/nolai-modari-sarboz-akhbori-ozodi-23-dekabri-2026/33926678.html"  class="img-wrap img-wrap--size-3" title="Нолаи модари сарбоз. Ахбори Озодӣ, 23 декабри 2026">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/b4e8af24-163e-4946-f67e-08df5c40fe43_tv_w160_r1.jpg" alt="Нолаи модари сарбоз. Ахбори Озодӣ, 23 декабри 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/b4e8af24-163e-4946-f67e-08df5c40fe43_tv_w66_r1.jpg" src="" alt="Нолаи модари сарбоз. Ахбори Озодӣ, 23 декабри 2026" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/nolai-modari-sarboz-akhbori-ozodi-23-dekabri-2026/33926678.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Нолаи модари сарбоз. Ахбори Озодӣ, 23 декабри 2026">
+            Нолаи модари сарбоз. Ахбори Озодӣ, 23 декабри 2026
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/hamlahoi-vayrongari-rusiya-ba-kiev/33926593.html"  class="img-wrap img-wrap--size-3" title="Ҳамлаҳои вайронгари Русия ба Киев">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/e5a0ef26-fb99-4ca3-d3e2-08df5c3dd137_tv_w160_r1.jpg" alt="Ҳамлаҳои вайронгари Русия ба Киев" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/e5a0ef26-fb99-4ca3-d3e2-08df5c3dd137_tv_w66_r1.jpg" src="" alt="Ҳамлаҳои вайронгари Русия ба Киев" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/hamlahoi-vayrongari-rusiya-ba-kiev/33926593.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Ҳамлаҳои вайронгари Русия ба Киев">
+            Ҳамлаҳои вайронгари Русия ба Киев
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/kulohi-bachaamro-megiradu-giryavu-nola-mekunad/33926591.html"  class="img-wrap img-wrap--size-3" title="&quot;Кулоҳи бачаамро мегираду гиряву нола мекунад&quot;">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/c8337cf4-38f6-41bf-f294-08df5c400b87_tv_w160_r1.jpg" alt="&quot;Кулоҳи бачаамро мегираду гиряву нола мекунад&quot;" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/c8337cf4-38f6-41bf-f294-08df5c400b87_tv_w66_r1.jpg" src="" alt="&quot;Кулоҳи бачаамро мегираду гиряву нола мекунад&quot;" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/kulohi-bachaamro-megiradu-giryavu-nola-mekunad/33926591.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="&quot;Кулоҳи бачаамро мегираду гиряву нола мекунад&quot;">
+            &quot;Кулоҳи бачаамро мегираду гиряву нола мекунад&quot;
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/biznesi-domodho-dar-osiyoi-markazi/33926592.html"  class="img-wrap img-wrap--size-3" title="Бизнеси домодҳо дар Осиёи Марказӣ">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/503b76b2-f105-4e0b-f675-08df5c40fe43_tv_w160_r1.jpg" alt="Бизнеси домодҳо дар Осиёи Марказӣ" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/503b76b2-f105-4e0b-f675-08df5c40fe43_tv_w66_r1.jpg" src="" alt="Бизнеси домодҳо дар Осиёи Марказӣ" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/biznesi-domodho-dar-osiyoi-markazi/33926592.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Бизнеси домодҳо дар Осиёи Марказӣ">
+            Бизнеси домодҳо дар Осиёи Марказӣ
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/az-1-yanvar-muhojironi-tojikro-chi-intizor-ast-sharhi-huquqshinos/33925829.html"  class="img-wrap img-wrap--size-3" title="Аз 1 январ муҳоҷиронро дар Русия чӣ интизор аст?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/d6838c35-768e-4d68-f257-08df5c400b87_tv_w160_r1.jpg" alt="Аз 1 январ муҳоҷиронро дар Русия чӣ интизор аст?" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/d6838c35-768e-4d68-f257-08df5c400b87_tv_w66_r1.jpg" src="" alt="Аз 1 январ муҳоҷиронро дар Русия чӣ интизор аст?" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/az-1-yanvar-muhojironi-tojikro-chi-intizor-ast-sharhi-huquqshinos/33925829.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Аз 1 январ муҳоҷиронро дар Русия чӣ интизор аст?">
+            Аз 1 январ муҳоҷиронро дар Русия чӣ интизор аст?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/talabi-muolijai-sisatmadori-mahbus-mahmurod-odinaev/33925804.html"  class="img-wrap img-wrap--size-3" title="Талаби муолиҷаи Маҳмурод Одинаев дар зиндон">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/1f867133-d8ca-4169-f619-08df5c40fe43_tv_w160_r1.jpg" alt="Талаби муолиҷаи Маҳмурод Одинаев дар зиндон" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/1f867133-d8ca-4169-f619-08df5c40fe43_tv_w66_r1.jpg" src="" alt="Талаби муолиҷаи Маҳмурод Одинаев дар зиндон" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/talabi-muolijai-sisatmadori-mahbus-mahmurod-odinaev/33925804.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Талаби муолиҷаи Маҳмурод Одинаев дар зиндон">
+            Талаби муолиҷаи Маҳмурод Одинаев дар зиндон
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/hukmi-habsi-nuhsolai-sarbozi-tojik-baroi-margi-hamkhidmatash-betaghyir-mond/33925803.html"  class="img-wrap img-wrap--size-3" title="Як сарбози тоҷикро 9 сол зиндонӣ карданд">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/37761794-df02-41c9-380d-08df5c3f1f53_tv_w160_r1.jpg" alt="Як сарбози тоҷикро 9 сол зиндонӣ карданд" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/37761794-df02-41c9-380d-08df5c3f1f53_tv_w66_r1.jpg" src="" alt="Як сарбози тоҷикро 9 сол зиндонӣ карданд" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/hukmi-habsi-nuhsolai-sarbozi-tojik-baroi-margi-hamkhidmatash-betaghyir-mond/33925803.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Як сарбози тоҷикро 9 сол зиндонӣ карданд">
+            Як сарбози тоҷикро 9 сол зиндонӣ карданд
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/suhbati-rahmonu-jabborov-dar-hoshiyai-nishasti-sankt-peterburg/33925795.html"  class="img-wrap img-wrap--size-3" title="Мулоқоти Раҳмону Ҷабборов дар Санкт-Петербург">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/38882dcd-b48f-400e-2ae4-08df5c4259f0_tv_w160_r1.jpg" alt="Мулоқоти Раҳмону Ҷабборов дар Санкт-Петербург" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/38882dcd-b48f-400e-2ae4-08df5c4259f0_tv_w66_r1.jpg" src="" alt="Мулоқоти Раҳмону Ҷабборов дар Санкт-Петербург" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/suhbati-rahmonu-jabborov-dar-hoshiyai-nishasti-sankt-peterburg/33925795.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Мулоқоти Раҳмону Ҷабборов дар Санкт-Петербург">
+            Мулоқоти Раҳмону Ҷабборов дар Санкт-Петербург
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/akhbori-ozodi-az-22-dekabri-2026/33925793.html"  class="img-wrap img-wrap--size-3" title="Мулоқоти Раҳмону Ҷабборов. Ҳукми сарбоз. Қонунҳои нави муҳоҷират.Ахбори Озодӣ аз 22 декабри 2026">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/1642e183-8e16-4fb2-d39a-08df5c3dd137_tv_w160_r1.jpg" alt="Мулоқоти Раҳмону Ҷабборов. Ҳукми сарбоз. Қонунҳои нави муҳоҷират.Ахбори Озодӣ аз 22 декабри 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/1642e183-8e16-4fb2-d39a-08df5c3dd137_tv_w66_r1.jpg" src="" alt="Мулоқоти Раҳмону Ҷабборов. Ҳукми сарбоз. Қонунҳои нави муҳоҷират.Ахбори Озодӣ аз 22 декабри 2026" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/akhbori-ozodi-az-22-dekabri-2026/33925793.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Мулоқоти Раҳмону Ҷабборов. Ҳукми сарбоз. Қонунҳои нави муҳоҷират.Ахбори Озодӣ аз 22 декабри 2026">
+            Мулоқоти Раҳмону Ҷабборов. Ҳукми сарбоз. Қонунҳои нави муҳоҷират.Ахбори Озодӣ аз 22 декабри 2026
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/imshab-shabi-yaldo-yo-chilla-budaast/33925095.html"  class="img-wrap img-wrap--size-3" title="Ялдо, шаби дарозтарини сол">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/79d77dee-bb92-42dc-f5ce-08df5c40fe43_tv_w160_r1.jpg" alt="Ялдо, шаби дарозтарини сол" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/79d77dee-bb92-42dc-f5ce-08df5c40fe43_tv_w66_r1.jpg" src="" alt="Ялдо, шаби дарозтарини сол" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/imshab-shabi-yaldo-yo-chilla-budaast/33925095.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Ялдо, шаби дарозтарини сол">
+            Ялдо, шаби дарозтарини сол
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/muhosirai-iqtisodii-amriko-vaz-i-maishii-eronihoro-khele-sangin-kardaast/33925090.html"  class="img-wrap img-wrap--size-3" title="Муҳосираи иқтисодии Амрико вазъи маишии эрониҳоро хеле сангин кардааст">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/a4d0ef31-7ee6-4292-f20f-08df5c400b87_tv_w160_r1.jpg" alt="Муҳосираи иқтисодии Амрико вазъи маишии эрониҳоро хеле сангин кардааст" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/a4d0ef31-7ee6-4292-f20f-08df5c400b87_tv_w66_r1.jpg" src="" alt="Муҳосираи иқтисодии Амрико вазъи маишии эрониҳоро хеле сангин кардааст" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/muhosirai-iqtisodii-amriko-vaz-i-maishii-eronihoro-khele-sangin-kardaast/33925090.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Муҳосираи иқтисодии Амрико вазъи маишии эрониҳоро хеле сангин кардааст">
+            Муҳосираи иқтисодии Амрико вазъи маишии эрониҳоро хеле сангин кардааст
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/33925088.html"  class="img-wrap img-wrap--size-3" title="Табибони тоҷик ба муҳоҷирати корӣ мераванд?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/0ead19fd-3196-4066-f20d-08df5c400b87_tv_w160_r1.jpg" alt="Табибони тоҷик ба муҳоҷирати корӣ мераванд?" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/0ead19fd-3196-4066-f20d-08df5c400b87_tv_w66_r1.jpg" src="" alt="Табибони тоҷик ба муҳоҷирати корӣ мераванд?" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/33925088.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="Табибони тоҷик ба муҳоҷирати корӣ мераванд?">
+            Табибони тоҷик ба муҳоҷирати корӣ мераванд?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block media-block--io">
+                <a href="/a/omuzishi-shevahoi-bekhatari-istifoda-az-shabakahoi-ijtimoi-dar-tojikiston/33925086.html"  class="img-wrap img-wrap--size-3" title="“На бадгӯӣ, на таблиғи ифротгароӣ”">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/0184e0d1-8741-41d6-f201-08df5c400b87_tv_w160_r1.jpg" alt="“На бадгӯӣ, на таблиғи ифротгароӣ”" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/0184e0d1-8741-41d6-f201-08df5c400b87_tv_w66_r1.jpg" src="" alt="“На бадгӯӣ, на таблиғи ифротгароӣ”" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/omuzishi-shevahoi-bekhatari-istifoda-az-shabakahoi-ijtimoi-dar-tojikiston/33925086.html" >
+        <h4 class="media-block__title media-block__title--size-3 media-block__title--io" title="“На бадгӯӣ, на таблиғи ифротгароӣ”">
+            “На бадгӯӣ, на таблиғи ифротгароӣ”
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+        </ul>
+    </div>
+</div></div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-60174_13" >
+        
+    <div class="row" id="wrowblock-60174_14" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-60174_15" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-60174_16" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-60174_17" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-63223_9" >
+        
+    <div class="row" id="wrowblock-63223_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-63223_11" >
+        
+    <div class="media-block-wrap" id="wrowblock-63223_12" data-area-id=R11_1>
+        
+<h2 class="section-head">
+<a href="/z/22433"><span class="ico ico-chevron-forward pull-right flip"></span>Таҳқиқ</a></h2>
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-4 col-md-4 col-lg-4 mb-grid">
+        <div class="media-block ">
+                <a href="/a/emiratskiy-pasport-i-nedvizhimost-v-dubae-komu-sluzhit-otabek-umarov-zyat-shavkata-mirziyoeva/33874943.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Шиноснома ва дороиҳо дар Дубай. Домоди Мирзиёев дар хидмати кист?">
+                    <div class="thumb thumb16_9">
+
+    <video playsinline class="video video--loop enhanced video--play"
+       data-sources="[{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_720p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_720p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;Auto&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_240p.mp4&quot;,&quot;FilePurpose&quot;:2,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_240p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;240p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0.mp4&quot;,&quot;FilePurpose&quot;:17,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;360p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_480p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_480p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;480p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_720p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_720p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;720p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_1080p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_1080p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;1080p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null}]"
+       loop="" muted="" poster="https://gdb.rferl.org/146a79ad-f69a-4da8-e5ed-08df13afe2a0_tv_w250_r1.jpg"></video>
+    <noscript>
+    <video class="video-nojs" src="https://rfe-video-ns.akamaized.net/pangeavideo/2026/10/1/14/146a79ad-f69a-4da8-e5ed-08df13afe2a0_720p.mp4" autoplay loop muted poster="https://gdb.rferl.org/146a79ad-f69a-4da8-e5ed-08df13afe2a0_tv_w250_r1.jpg"></video>
+    </noscript>
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/emiratskiy-pasport-i-nedvizhimost-v-dubae-komu-sluzhit-otabek-umarov-zyat-shavkata-mirziyoeva/33874943.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Шиноснома ва дороиҳо дар Дубай. Домоди Мирзиёев дар хидмати кист?">
+            Шиноснома ва дороиҳо дар Дубай. Домоди Мирзиёев дар хидмати кист?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-4 col-md-4 col-lg-4 mb-grid">
+        <div class="media-block ">
+                <a href="/a/kor-dar-oilai-makhfi/33770833.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="&quot;Оилаи махфӣ&quot;. Писарони эҳтимолии Путинро кӣ тарбия мекунад?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/01000000-c0a8-0242-41c4-08dc3fa02577_cx13_cy0_cw50_w160_r1.jpg" alt="" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/01000000-c0a8-0242-41c4-08dc3fa02577_cx13_cy0_cw50_w100_r1.jpg" src="" alt="" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/kor-dar-oilai-makhfi/33770833.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="&quot;Оилаи махфӣ&quot;. Писарони эҳтимолии Путинро кӣ тарбия мекунад?">
+            &quot;Оилаи махфӣ&quot;. Писарони эҳтимолии Путинро кӣ тарбия мекунад?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-4 col-md-4 col-lg-4 mb-grid">
+        <div class="media-block ">
+                <a href="/a/qarorgohi-boznishastagii-yak-rahbari-khudkoma/33581961.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Ҳавзу ҳаммому кабобпазӣ. Қароргоҳи “бознишастагӣ”-и як раҳбари худкома">
+                    <div class="thumb thumb16_9">
+
+    <video playsinline class="video video--loop enhanced video--play"
+       data-sources="[{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_720p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_720p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;Auto&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_240p.mp4&quot;,&quot;FilePurpose&quot;:2,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_240p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;240p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de.mp4&quot;,&quot;FilePurpose&quot;:17,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;360p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_480p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_480p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;480p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_720p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_720p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;720p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null},{&quot;AmpSrc&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_1080p.mp4&quot;,&quot;FilePurpose&quot;:1,&quot;Src&quot;:&quot;https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_1080p.mp4&quot;,&quot;Type&quot;:&quot;video/mp4&quot;,&quot;DataInfo&quot;:&quot;1080p&quot;,&quot;Url&quot;:null,&quot;BlockAutoTo&quot;:null,&quot;BlockAutoFrom&quot;:null}]"
+       loop="" muted="" poster="https://gdb.rferl.org/756d8bf9-94e2-438c-94a3-08ddfa9b85de_tv_w250_r1.jpg"></video>
+    <noscript>
+    <video class="video-nojs" src="https://rfe-video-ns.akamaized.net/pangeavideo/2025/10/7/75/756d8bf9-94e2-438c-94a3-08ddfa9b85de_720p.mp4" autoplay loop muted poster="https://gdb.rferl.org/756d8bf9-94e2-438c-94a3-08ddfa9b85de_tv_w250_r1.jpg"></video>
+    </noscript>
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/qarorgohi-boznishastagii-yak-rahbari-khudkoma/33581961.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Ҳавзу ҳаммому кабобпазӣ. Қароргоҳи “бознишастагӣ”-и як раҳбари худкома">
+            Ҳавзу ҳаммому кабобпазӣ. Қароргоҳи “бознишастагӣ”-и як раҳбари худкома
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-49650_13" >
+        
+    <div class="row" id="wrowblock-49650_14" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-49650_15" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-49650_16" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-49650_17" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-24657_73" >
+        
+    <div class="row" id="wrowblock-24657_49" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-4c" id="wrowblock-24657_50" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-49646_76" >
+        
+    <div class="row sm-clear-third" id="wrowblock-49646_64" >
+        
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49646_65" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49646_66" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49646_67" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49646_68" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-49648_76" >
+        
+    <div class="row sm-clear-third" id="wrowblock-49648_64" >
+        
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49648_65" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49648_66" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49648_67" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49648_68" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-53967_1" >
+        
+    <div class="row" id="wrowblock-53967_2" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 wg-area-2c" id="wrowblock-53967_3" >
+        
+
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-53967_4" >
+        
+
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-44543_83" >
+        
+    <div class="row" id="wrowblock-44543_84" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-44543_85" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-9 col-lg-9" id="wrowblock-44543_86" >
+        
+    <div class="row" id="wrowblock-44543_87" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 wg-area-2c" id="wrowblock-44543_88" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-44543_89" >
+        
+
+
+    </div>
+
+    </div>
+
+    <div class="row" id="wrowblock-44543_90" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-44543_91" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="fredContent" id="wrowblock-43574_42" >
+        
+
+    </div>
+
+    <div class="container" id="wrowblock-32914_122" >
+        
+    <div class="row" id="wrowblock-32914_123" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-9 col-lg-9" id="wrowblock-32914_124" >
+        
+    <div class="row" id="wrowblock-32914_126" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 wg-area-2c" id="wrowblock-32914_127" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-32914_128" >
+        
+
+    </div>
+
+    </div>
+
+    <div class="row" id="wrowblock-32914_129" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-32914_130" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-32914_125" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-32919_9" >
+        
+    <div class="row" id="wrowblock-32919_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-32919_11" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-32915_13" >
+        
+    <div class="row" id="wrowblock-32915_14" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-32915_15" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-32915_16" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-32915_17" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-27220_74" >
+        
+    <div class="row" id="wrowblock-27220_52" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-27220_53" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-27220_54" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-14582_73" >
+        
+    <div class="row" id="wrowblock-14582_49" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-4c" id="wrowblock-14582_50" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-31119_1" >
+        
+    <div class="row" id="wrowblock-31119_2" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 wg-area-2c" id="wrowblock-31119_3" >
+        
+
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-31119_4" >
+        
+
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-31117_83" >
+        
+    <div class="row" id="wrowblock-31117_84" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-31117_85" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-9 col-lg-9" id="wrowblock-31117_86" >
+        
+    <div class="row" id="wrowblock-31117_87" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-8 col-lg-8 wg-area-2c" id="wrowblock-31117_88" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-31117_89" >
+        
+
+
+    </div>
+
+    </div>
+
+    <div class="row" id="wrowblock-31117_90" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-31117_91" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-22718_13" >
+        
+    <div class="row" id="wrowblock-22718_14" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-22718_15" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-22718_16" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-22718_17" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-49647_76" >
+        
+    <div class="row sm-clear-third" id="wrowblock-49647_64" >
+        
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49647_65" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49647_66" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49647_67" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-49647_68" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-57587_75" >
+        
+    <div class="row" id="wrowblock-57587_57" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-57587_58" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-57587_59" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-57587_60" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+
+
+        </div>
+
+
+
+<footer role="contentinfo">
+    <div id="foot" class="foot">
+        <div class="container">
+                <div class="foot-nav collapsed" id="foot-nav">
+                    <div class="menu">
+                        <ul class="items">
+                                <li class="socials block-socials">
+                                        <span class="handler" id="socials-handler">
+                                            Моро пайгирӣ кунед 
+                                        </span>
+                                    <div class="inner">
+                                        <ul class="subitems follow">
+                                                <li>
+            <a href="https://www.google.com/preferences/source?q=https://www.ozodi.org/" title="Мо дар  Google" data-analytics-text="follow_on_google" class="btn btn--rounded js-social-btn btn-google"  target="_blank" rel="noopener">
+                <span class="ico ico-google ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="http://facebook.com/radio.ozodi" title="Мо дар  Facebook" data-analytics-text="follow_on_facebook" class="btn btn--rounded js-social-btn btn-facebook"  target="_blank" rel="noopener">
+                <span class="ico ico-facebook-alt ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="http://www.youtube.com/user/Ozodivideo" title="Мо дар  Youtube" data-analytics-text="follow_on_youtube" class="btn btn--rounded js-social-btn btn-youtube"  target="_blank" rel="noopener">
+                <span class="ico ico-youtube ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="https://www.instagram.com/radioiozodi/?hl=en" title="Мо дар  Instagram" data-analytics-text="follow_on_instagram" class="btn btn--rounded js-social-btn btn-instagram"  target="_blank" rel="noopener">
+                <span class="ico ico-instagram ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="https://t.me/radioozodi" title="Мо дар  Telegram" data-analytics-text="follow_on_telegram" class="btn btn--rounded js-social-btn btn-telegram"  target="_blank" rel="noopener">
+                <span class="ico ico-telegram ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="/rssfeeds" title="RSS" data-analytics-text="follow_on_rss" class="btn btn--rounded js-social-btn btn-rss" >
+                <span class="ico ico-rss ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="/podcasts" title="Подкаст" data-analytics-text="follow_on_podcast" class="btn btn--rounded js-social-btn btn-podcast" >
+                <span class="ico ico-podcast ico--rounded"></span>
+            </a>
+    </li>
+
+
+                                        </ul>
+                                    </div>
+                                </li>
+
+    <li class="block-primary collapsed collapsible item">
+            <span class="handler">
+                Маълумот
+                <span title="сафҳа баста шавад" class="ico ico-chevron-up"></span>
+                <span title="сафҳа боз шавад" class="ico ico-chevron-down"></span>
+                <span title="илова кунед" class="ico ico-plus"></span>
+                <span title="пок кунед" class="ico ico-minus"></span>
+            </span>
+            <div class="inner">
+                <ul class="subitems">
+                    
+    <li class="subitem">
+        <a class="handler" href="/p/4447.html" title="Дар бораи Озодӣ" >Дар бораи Озодӣ</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/p/8609.html" title="Сомонаи Радиои Озодӣ бастааст?" >Сомонаи Радиои Озодӣ бастааст?</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/p/8803.html" title="Чӣ гуна шарҳ нависем?" >Чӣ гуна шарҳ нависем?</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/p/9065.html" title="Тамос бо мо" >Тамос бо мо</a>
+    </li>
+
+                </ul>
+            </div>
+    </li>
+
+    <li class="block-primary collapsed collapsible item">
+            <span class="handler">
+                Замимаҳо
+                <span title="сафҳа баста шавад" class="ico ico-chevron-up"></span>
+                <span title="сафҳа боз шавад" class="ico ico-chevron-down"></span>
+                <span title="илова кунед" class="ico ico-plus"></span>
+                <span title="пок кунед" class="ico ico-minus"></span>
+            </span>
+            <div class="inner">
+                <ul class="subitems">
+                    
+    <li class="subitem">
+        <a class="handler" href="https://play.google.com/store/apps/details?id=org.rferl.ta&amp;hl=en" title="Замимаи Озодӣ дар Андроидҳо" target="_blank" rel="noopener">Замимаи Озодӣ дар Андроидҳо</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="https://apps.apple.com/ru/app/%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D0%B8-%D0%BE%D0%B7%D0%BE%D0%B4%D3%A3/id1448678370" title="Замимаи Озодӣ дар iOS" target="_blank" rel="noopener">Замимаи Озодӣ дар iOS</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="https://www.ozodi.org/a/28384282.html" title="Дар Смарт ТВ" target="_blank" rel="noopener">Дар Смарт ТВ</a>
+    </li>
+
+                </ul>
+            </div>
+    </li>
+                        </ul>
+                    </div>
+                </div>
+            <div class="foot__item foot__item--copyrights">
+                <p class="copyright">Радиои Аврупои Озод / Радиои Озодӣ © 2026 RFE/RL. Inc. Ҳамаи ҳуқуқ маҳфуз аст.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    </div>
+</div>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+
+<script>
+
+if (!isPreviewPage) {
+
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+
+  OneSignalDeferred.push(function(OneSignal) {
+
+    OneSignal.init({
+
+      appId: "6caa8d29-c22c-4648-9ebb-f183334605bd",
+
+    });
+
+  });
+
+}
+
+</script>        <script defer src="/Scripts/responsive/serviceWorkerInstall.js?cb=396"></script>
+    <script type="text/javascript">
+
+        // opera mini - disable ico font
+        if (navigator.userAgent.match(/Opera Mini/i)) {
+            document.getElementsByTagName("body")[0].className += " can-not-ff";
+        }
+
+        // mobile browsers test
+        if (typeof RFE !== 'undefined' && RFE.isMobile) {
+            if (RFE.isMobile.any()) {
+                document.getElementsByTagName("body")[0].className += " is-mobile";
+            }
+            else {
+                document.getElementsByTagName("body")[0].className += " is-not-mobile";
+            }
+        }
+    </script>
+    <script src="/conf.js?x=396" type="text/javascript"></script>
+        <div class="responsive-indicator">
+            <div class="visible-xs-block">XS</div>
+            <div class="visible-sm-block">SM</div>
+            <div class="visible-md-block">MD</div>
+            <div class="visible-lg-block">LG</div>
+        </div>
+        <script type="text/javascript">
+            var bar_data = {
+  "apiId": "5749",
+  "apiType": "2",
+  "isEmbedded": "0",
+  "culture": "tg-TJ",
+  "cookieName": "cmsLoggedIn",
+  "cookieDomain": "www.ozodi.org"
+};
+        </script>
+    
+    
+
+
+
+    <div id="scriptLoaderTarget" style="display:none;contain:strict;"></div>
+
+</body>
+</html>
+

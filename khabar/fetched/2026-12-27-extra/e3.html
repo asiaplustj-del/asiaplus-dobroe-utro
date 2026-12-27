@@ -1,0 +1,1840 @@
+
+<!DOCTYPE html>
+<html lang="ru" dir="ltr" class="no-js">
+<head>
+        <link rel="stylesheet" href="/Content/responsive/RFE/ru-KZ/RFE-ru-KZ.css?&amp;av=0.0.0.0&amp;cb=396">
+<script src="https://tags.azattyqasia.org/rferl-pangea/prod/utag.sync.js"></script><script type='text/javascript' src='https://www.youtube.com/iframe_api' async></script>            <link rel="manifest" href="/manifest.json">
+    <script type="text/javascript">
+        //a general 'js' detection, must be on top level in <head>, due to CSS performance
+        document.documentElement.className = "js";
+        var cacheBuster = "396";
+        var appBaseUrl = "/";
+        var imgEnhancerBreakpoints = [0, 144, 256, 408, 650, 1023, 1597];
+        var isLoggingEnabled = false;
+        var isPreviewPage = false;
+        var isLivePreviewPage = false;
+        var isForPdf = false;
+
+                var vjsLocalization = {
+                        "Play Video": "play",
+                        "Play": "play",
+                        "Pause": "pause",
+                        "Current Time": "",
+                        "Duration": "",
+                        "Remaining Time": "",
+                        "Mute": "volume",
+                        "Unmute": "volume",
+                        "LIVE": "Live",
+                        "Quality": "source switch"
+                };
+            
+        if (!isPreviewPage) {
+            window.RFE = window.RFE || {};
+            window.RFE.cacheEnabledByParam = window.location.href.indexOf('nocache=1') === -1;
+
+            const url = new URL(window.location.href);
+            const params = new URLSearchParams(url.search);
+
+            // Remove the 'nocache' parameter
+            params.delete('nocache');
+
+            // Update the URL without the 'nocache' parameter
+            url.search = params.toString();
+            window.history.replaceState(null, '', url.toString());
+        } else if (!isForPdf) {
+            window.addEventListener('load', function() {
+                const links = window.document.links;
+                for (let i = 0; i < links.length; i++) {
+                    links[i].href = '#';
+                    links[i].target = '_self';
+                }
+             })
+        }
+
+        // Iframe & Embed detection
+        var embedProperties = {};
+
+        try {
+            // Reliable way to check if we are in an iframe.
+            var isIframe = window.self !== window.top;
+            embedProperties.is_iframe = isIframe;
+
+            if (!isIframe) {
+                embedProperties.embed_context = "main";
+            } else {
+                // We are in an iframe. Let's try to access the parent.
+                // This access will only fail with strict cross-origin (without document.domain).
+                var parentLocation = window.top.location;
+
+                // The access succeeded. Now we explicitly compare the hostname.
+                if (window.location.hostname === parentLocation.hostname) {
+                    embedProperties.embed_context = "embed_self";
+                } else {
+                    // Hostname is different (e.g. different subdomain with document.domain)
+                    embedProperties.embed_context = "embed_cross";
+                }
+
+                // Since the access works, we can safely get the details.
+                embedProperties.url_parent = parentLocation.href;
+                embedProperties.title_parent = window.top.document.title;
+            }
+        } catch (err) {
+            // We are in an iframe, and an error occurred, probably due to cross-origin restrictions.
+            embedProperties.is_iframe = true;
+            embedProperties.embed_context = "embed_cross";
+
+            // We cannot access the properties of window.top.
+            // `document.referrer` can sometimes provide the URL of the parent page.
+            // It is not 100% reliable, but it is the best we can do in this situation.
+            embedProperties.url_parent = document.referrer || null;
+            embedProperties.title_parent = null; // We can't get to the title in a cross-origin scenario.
+        }
+
+var pwaEnabled = true;        var swCacheDisabled;
+    </script>
+    <meta charset="utf-8" />
+
+                <title>Азаттык Азия</title>
+            <meta name="description" content="Вебсайт Азаттык Азия, отдела Radio Free Europe/Radio Liberty (Радио Свободная Европа/Радио Свобода), освещающий события в Центральной Азии на русском языке" />
+            <meta name="keywords" content="Азаттык, Азаттық, Азаттык Азия, новости без цензуры, репортажи, аналитика, политика, статьи, видео, инфографика, мультимедиа" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<meta name="robots" content="max-image-preview:large"><meta name="yandex-verification" content="b4983b94636388c5" />
+
+        <link href="https://www.azattyqasia.org/" rel="canonical" />
+
+        <meta name="apple-mobile-web-app-title" content="Радио «Свободная Европа»/Радио «Свобода»" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+            <meta name="apple-itunes-app" content="app-id=475986784" />
+<meta content="article" property="og:type"></meta>
+<meta content="Азаттык Азия" property="og:title"></meta>
+<meta content="Вебсайт Азаттык Азия, отдела Radio Free Europe/Radio Liberty (Радио Свободная Европа/Радио Свобода), освещающий события в Центральной Азии на русском языке" property="og:description"></meta>
+<meta content="https://www.azattyqasia.org/Content/responsive/RFE/ru-KZ/img/top_logo_news.png" property="og:image"></meta>
+<meta content="1200" property="og:image:width"></meta>
+<meta content="675" property="og:image:height"></meta>
+<meta content="site logo" property="og:image:alt"></meta>
+<meta content="https://www.azattyqasia.org/" property="og:url"></meta>
+<meta content="Радио Азаттык" property="og:site_name"></meta>
+                <meta name="twitter:card" content="summary" />
+                    <meta name="twitter:site" content="@Radio_Azattyk" />
+<meta name="google-site-verification" content="6JjavcaOf9vveRt_0gyHKVkFzfVdKKyZ4kFnRU8pr00" /><script type="application/ld+json">{"isAccessibleForFree":true,"headline":"Азаттык Азия","inLanguage":"ru-KZ","keywords":"Азаттык, Азаттық, Азаттык Азия, новости без цензуры, репортажи, аналитика, политика, статьи, видео, инфографика, мультимедиа","datePublished":"2026-12-27 01:08:09Z","dateModified":"2026-12-27 01:08:09Z","publisher":{"logo":{"width":512,"height":220,"@type":"ImageObject","url":"https://www.azattyqasia.org/Content/responsive/RFE/ru-KZ/img/logo.png"},"@type":"Organization","url":"https://www.azattyqasia.org","sameAs":["https://www.youtube.com/@azattyqasia","https://www.instagram.com/currenttimeasia/","https://www.facebook.com/AzattyqAsia","http://t.me/azattyqasia","https://whatsapp.com/channel/0029VaCqWrHElagsGmKjZD1M","https://whatsapp.com/channel/0029VaCqWrHElagsGmKjZD1M"],"name":"Радио Азаттык","alternateName":""},"@context":"https://schema.org","@type":"WebSite","mainEntityOfPage":"https://www.azattyqasia.org/","url":"https://www.azattyqasia.org/","description":"Вебсайт Азаттык Азия, отдела Radio Free Europe/Radio Liberty (Радио Свободная Европа/Радио Свобода), освещающий события в Центральной Азии на русском языке","name":"Азаттык Азия","potentialAction":{"target":"https://www.azattyqasia.org/s?k={search_term_string}","query-input":"required name=search_term_string","@type":"SearchAction"}}</script>    <script src="/Scripts/responsive/infographics.bundle.min.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+        <script src="/Scripts/responsive/dollardom.min.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+        <script src="/Scripts/responsive/modules/commons.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+        <script src="/Scripts/responsive/modules/app_code.js?&amp;av=0.0.0.0&amp;cb=396"></script>
+
+        <link rel="icon" type="image/svg+xml" href="/Content/responsive/RFE/img/webApp/favicon.svg" />
+        <link rel="alternate icon" href="/Content/responsive/RFE/img/webApp/favicon.ico" />
+            <link rel="mask-icon" color="#ea6903" href="/Content/responsive/RFE/img/webApp/favicon_safari.svg" />
+        <link rel="apple-touch-icon" sizes="152x152" href="/Content/responsive/RFE/img/webApp/ico-152x152.png" />
+        <link rel="apple-touch-icon" sizes="144x144" href="/Content/responsive/RFE/img/webApp/ico-144x144.png" />
+        <link rel="apple-touch-icon" sizes="114x114" href="/Content/responsive/RFE/img/webApp/ico-114x114.png" />
+        <link rel="apple-touch-icon" sizes="72x72" href="/Content/responsive/RFE/img/webApp/ico-72x72.png" />
+        <link rel="apple-touch-icon-precomposed" href="/Content/responsive/RFE/img/webApp/ico-57x57.png" />
+        <link rel="icon" sizes="192x192" href="/Content/responsive/RFE/img/webApp/ico-192x192.png" />
+        <link rel="icon" sizes="128x128" href="/Content/responsive/RFE/img/webApp/ico-128x128.png" />
+        <meta name="msapplication-TileColor" content="#ffffff" />
+        <meta name="msapplication-TileImage" content="/Content/responsive/RFE/img/webApp/ico-144x144.png" />
+                <link rel="preload" href="/Content/responsive/fonts/Skolar-Lt_Cyrl_v2.4.woff" type="font/woff" as="font" crossorigin="anonymous" />
+    <link rel="alternate" type="application/rss+xml" title="RFE/RL - Top Stories [RSS]" href="/api/" />
+    <link rel="sitemap" type="application/rss+xml" href="/sitemap.xml" />
+    
+    
+
+
+
+        <script type="text/javascript">
+            var analyticsData = Object.assign(embedProperties, {url:"https://www.azattyqasia.org/",property_id:"418",page_title:"азаттык азия",page_type:"homepage",content_type:"index",subcontent_type:"homepage",last_modified:"2026-12-27 01:08:09Z",pub_datetime:"2018-03-27 00:00:00Z",pub_year:"2018",pub_month:"03",pub_day:"27",pub_hour:"00",pub_weekday:"tuesday",section:"азаттык азия",english_section:"azattyq-asia",domain:"www.azattyqasia.org",language:"russian",language_service:"rferl kazakh",platform:"web",copied:"no",copied_article:"not set",copied_title:"not set",runs_js:"yes",cms_release:"8.50.0.0.396",enviro_type:"prod",slug:"azattyq-asia",entity:"rfe",short_language_service:"kaz",platform_short:"w",page_name:"азаттык азия"});
+            // Push Analytics data as GTM message (without "event" attribute and before GTM initialization)
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push(analyticsData);
+        </script>
+        <script type="text/javascript" data-cookiecategory="analytics">
+
+            var gtmEventObject = {event: 'page_meta_ready'};window.dataLayer = window.dataLayer || [];window.dataLayer.push(gtmEventObject);
+            var renderGtm = "true";
+            if (renderGtm === "true") {
+                (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WXZBPZ');
+            }
+        </script>
+</head>
+<body class=" nav-no-loaded cc_theme pg-section pg-home nojs-images ">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXZBPZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>        <script type="text/javascript" data-cookiecategory="analytics">
+
+            var gtmEventObject = {event: 'page_meta_ready'};window.dataLayer = window.dataLayer || [];window.dataLayer.push(gtmEventObject);
+
+            var renderGtm = "true";
+            if (renderGtm === "true") {
+                (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WXZBPZ');
+            }
+
+        </script>
+        <!--Analytics tag js version start-->
+            <script type="text/javascript" data-cookiecategory="analytics">
+                var utag_data = Object.assign({}, analyticsData, {pub_year:"2018",pub_month:"03",pub_day:"27",pub_hour:"00",pub_weekday:"tuesday"});
+if(typeof(TealiumTagFrom)==='function' && typeof(TealiumTagSearchKeyword)==='function') {
+var utag_from=TealiumTagFrom();var utag_searchKeyword=TealiumTagSearchKeyword();
+if(utag_searchKeyword!=null && utag_searchKeyword!=='' && utag_data["search_keyword"]==null) utag_data["search_keyword"]=utag_searchKeyword;if(utag_from!=null && utag_from!=='') utag_data["from"]=TealiumTagFrom();}
+                if(window.top!== window.self&&utag_data.page_type==="snippet"){utag_data.page_type = 'iframe';}
+                try{if(window.top!==window.self&&window.self.location.hostname===window.top.location.hostname){utag_data.platform = 'self-embed';utag_data.platform_short = 'se';}}catch(e){if(window.top!==window.self&&window.self.location.search.includes("platformType=self-embed")){utag_data.platform = 'cross-promo';utag_data.platform_short = 'cp';}}
+                (function(a,b,c,d){    a="https://tags.azattyqasia.org/rferl-pangea/prod/utag.js";    b=document;c="script";d=b.createElement(c);d.src=a;d.type="text/java"+c;d.async=true;    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a);    })();
+            </script>
+            <!--Analytics tag js version end-->
+<!-- Analytics tag management NoScript -->
+<noscript>
+<img style="position: absolute; border: none;" src="https://ssc.azattyq.org/b/ss/bbgprod,bbgentityrferl/1/G.4--NS/169638756?pageName=rfe%3akaz%3aw%3ahomepage%3a%d0%90%d0%b7%d0%b0%d1%82%d1%82%d1%8b%d0%ba%20%d0%90%d0%b7%d0%b8%d1%8f&amp;c6=%d0%90%d0%b7%d0%b0%d1%82%d1%82%d1%8b%d0%ba%20%d0%90%d0%b7%d0%b8%d1%8f&amp;v36=8.50.0.0.396&amp;v6=D=c6&amp;g=https%3a%2f%2fwww.azattyqasia.org%2f&amp;c1=D=g&amp;v1=D=g&amp;events=event1&amp;c16=rferl%20kazakh&amp;v16=D=c16&amp;c5=azattyq-asia&amp;v5=D=c5&amp;ch=%d0%90%d0%b7%d0%b0%d1%82%d1%82%d1%8b%d0%ba%20%d0%90%d0%b7%d0%b8%d1%8f&amp;c15=russian&amp;v15=D=c15&amp;c4=index&amp;v4=D=c4&amp;v20=no&amp;c17=web&amp;v17=D=c17&amp;mcorgid=518abc7455e462b97f000101%40adobeorg&amp;server=www.azattyqasia.org&amp;pageType=D=c4&amp;ns=bbg&amp;v29=D=server&amp;v25=rfe&amp;v30=418&amp;v105=D=User-Agent " alt="analytics" width="1" height="1" /></noscript>
+<!-- End of Analytics tag management NoScript -->
+
+
+        <!--*** Accessibility links - For ScreenReaders only ***-->
+        <nav class="sr-only" aria-label="Доступность ссылок">
+            <ul>
+                <li><a href="#content" data-disable-smooth-scroll="1">Вернуться к основному содержанию</a></li>
+                <li><a href="#navigation" data-disable-smooth-scroll="1">Вернутся к главной навигации</a></li>
+                <li><a href="#txtHeaderSearch" data-disable-smooth-scroll="1">Вернутся к поиску</a></li>
+            </ul>
+        </nav>
+
+
+
+
+
+<div dir="ltr">
+    <div id="page">
+            <aside>
+                
+<div class="ctc-message pos-fix">
+    <div class="ctc-message__inner">Ссылка была скопирована</div>
+</div>
+            </aside>
+
+
+<div class="hdr-20 hdr-20--big">
+    <div class="hdr-20__inner">
+        <div class="hdr-20__max pos-rel">
+            <div class="hdr-20__side hdr-20__side--primary d-flex">
+                <label data-for="main-menu-ctrl" data-switcher-trigger="true" data-switch-target="main-menu-ctrl" class="burger hdr-trigger pos-rel trans-trigger" data-trans-evt="click" data-trans-id="menu">
+                    <span class="ico ico-close hdr-trigger__ico hdr-trigger__ico--close burger__ico burger__ico--close"></span>
+                    <span class="ico ico-menu hdr-trigger__ico hdr-trigger__ico--open burger__ico burger__ico--open"></span>
+                        <span class="burger__label">Быстрые ссылки</span>
+                </label>
+                <div class="menu-pnl pos-fix trans-target" data-switch-target="main-menu-ctrl" data-trans-id="menu">
+                    <div class="menu-pnl__inner">
+                        <nav class="main-nav menu-pnl__item menu-pnl__item--first">
+                            <ul class="main-nav__list accordeon" data-analytics-tales="false" data-promo-name="link" data-location-name="nav,secnav">
+                                
+
+        <li class="main-nav__item accordeon__item" data-switch-target="menu-item-598">
+            <label class="main-nav__item-name main-nav__item-name--label accordeon__control-label" data-switcher-trigger="true" data-for="menu-item-598">
+                Центральная Азия
+                <span class="ico ico-chevron-down main-nav__chev"></span>
+            </label>
+            <div class="main-nav__sub-list">
+                
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/p/6951.html" title="Казахстан" data-item-name="kazakhstan-rus" >Казахстан</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/kyrgyzstan" title="Кыргызстан" data-item-name="Kyrgyzstan-rus" >Кыргызстан</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/uzbekistan" title="Узбекистан" data-item-name="uzbekistan-rus" >Узбекистан</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="/tajikistan" title="Таджикистан" data-item-name="tajikistan-rus" >Таджикистан</a>
+
+            </div>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/360" title="Новости" data-item-name="news-azattyq" >Новости</a>
+        </li>
+
+        <li class="main-nav__item">
+            <a class="main-nav__item-name main-nav__item-name--link" href="/z/22747" title="Война в Украине" data-item-name="war-in-ukraine" >Война в Украине</a>
+        </li>
+
+        <li class="main-nav__item accordeon__item" data-switch-target="menu-item-4683">
+            <label class="main-nav__item-name main-nav__item-name--label accordeon__control-label" data-switcher-trigger="true" data-for="menu-item-4683">
+                На других языках
+                <span class="ico ico-chevron-down main-nav__chev"></span>
+            </label>
+            <div class="main-nav__sub-list">
+                
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="https://www.azattyq.org/" title="Қазақша"  target="_blank" rel="noopener">Қазақша</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="https://www.azattyk.org/" title="Кыргызча"  target="_blank" rel="noopener">Кыргызча</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="https://www.ozodlik.org/" title="Ўзбекча"  target="_blank" rel="noopener">Ўзбекча</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="https://www.ozodi.org/" title="Тоҷикӣ"  target="_blank" rel="noopener">Тоҷикӣ</a>
+
+    <a class="main-nav__item-name main-nav__item-name--link main-nav__item-name--sub" href="https://www.azathabar.com/" title="Türkmençe"  target="_blank" rel="noopener">Türkmençe</a>
+
+            </div>
+        </li>
+
+
+
+                            </ul>
+                        </nav>
+                        
+
+
+
+
+                        
+                            <div class="menu-pnl__item menu-pnl__item--social">
+                                    <p class="menu-pnl__sub-head">Подпишитесь на нас в соцсетях</p>
+
+            <a href="https://www.facebook.com/AzattyqAsia" title="Follow us on Facebook" data-analytics-text="follow_on_facebook" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-facebook"  target="_blank" rel="noopener">
+                <span class="ico ico-facebook-alt ico--rounded"></span>
+            </a>
+
+            <a href="https://www.youtube.com/@azattyqasia" title="Follow us on Youtube" data-analytics-text="follow_on_youtube" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-youtube"  target="_blank" rel="noopener">
+                <span class="ico ico-youtube ico--rounded"></span>
+            </a>
+
+            <a href="https://www.instagram.com/currenttimeasia/" title="Follow us on Instagram" data-analytics-text="follow_on_instagram" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-instagram"  target="_blank" rel="noopener">
+                <span class="ico ico-instagram ico--rounded"></span>
+            </a>
+
+            <a href="http://t.me/azattyqasia" title="Follow us on Telegram" data-analytics-text="follow_on_telegram" class="btn btn--rounded btn--social-inverted menu-pnl__btn js-social-btn btn-telegram"  target="_blank" rel="noopener">
+                <span class="ico ico-telegram ico--rounded"></span>
+            </a>
+
+                            </div>
+                            <div class="menu-pnl__item">
+                                <a href="/navigation/allsites" class="menu-pnl__item-link">
+                                    <span class="ico ico-languages "></span>
+                                    Все сайты РСЕ/РС
+                                </a>
+                            </div>
+                    </div>
+                </div>
+                <label data-for="top-search-ctrl" data-switcher-trigger="true" data-switch-target="top-search-ctrl" class="top-srch-trigger hdr-trigger">
+                    <span class="ico ico-close hdr-trigger__ico hdr-trigger__ico--close top-srch-trigger__ico top-srch-trigger__ico--close"></span>
+                    <span class="ico ico-search hdr-trigger__ico hdr-trigger__ico--open top-srch-trigger__ico top-srch-trigger__ico--open"></span>
+                </label>
+                <div class="srch-top srch-top--in-header" data-switch-target="top-search-ctrl">
+                    <div class="container">
+                        
+<form action="/s" class="srch-top__form srch-top__form--in-header" id="form-topSearchHeader" method="get" role="search">    <label for="txtHeaderSearch" class="sr-only">Искать</label>
+    <input type="text" id="txtHeaderSearch" name="k" placeholder="Поиск" accesskey="s" value="" class="srch-top__input analyticstag-event" onkeydown="if (event.keyCode === 13) { FireAnalyticsTagEventOnSearch('search', $dom.get('#txtHeaderSearch')[0].value) }" />
+    <button title="Искать" type="submit" class="btn btn--top-srch analyticstag-event" onclick="FireAnalyticsTagEventOnSearch('search', $dom.get('#txtHeaderSearch')[0].value) ">
+        <span class="ico ico-search"></span>
+    </button>
+</form>
+                    </div>
+                </div>
+                <a href="/" class="main-logo-link">
+                    <img src="/Content/responsive/RFE/ru-KZ/img/logo-compact.svg?cb=396" class="main-logo main-logo--comp" alt="site logo">
+                        <img src="/Content/responsive/RFE/ru-KZ/img/logo.svg?cb=396" class="main-logo main-logo--big" alt="site logo">
+                </a>
+            </div>
+            <div class="hdr-20__side hdr-20__side--secondary d-flex">
+                
+
+    <a href="/multimedia" title="Мультимедиа" class="hdr-20__secondary-item" data-item-name="video">
+        
+    <span class="ico ico-video hdr-20__secondary-icon"></span>
+
+    </a>
+
+    <a href="/s" title="Искать" class="hdr-20__secondary-item hdr-20__secondary-item--search" data-item-name="search">
+        
+    <span class="ico ico-search hdr-20__secondary-icon hdr-20__secondary-icon--search"></span>
+
+    </a>
+
+
+
+                
+                <div class="srch-bottom">
+                    
+<form action="/s" class="srch-bottom__form d-flex" id="form-bottomSearch" method="get" role="search">    <label for="txtSearch" class="sr-only">Искать</label>
+    <input type="search" id="txtSearch" name="k" placeholder="Поиск" accesskey="s" value="" class="srch-bottom__input analyticstag-event" onkeydown="if (event.keyCode === 13) { FireAnalyticsTagEventOnSearch('search', $dom.get('#txtSearch')[0].value) }" />
+    <button title="Искать" type="submit" class="btn btn--bottom-srch analyticstag-event" onclick="FireAnalyticsTagEventOnSearch('search', $dom.get('#txtSearch')[0].value) ">
+        <span class="ico ico-search"></span>
+    </button>
+</form>
+                </div>
+            </div>
+            <img src="/Content/responsive/RFE/ru-KZ/img/logo-print.gif?cb=396" class="logo-print" loading="lazy" alt="site logo">
+            <img src="/Content/responsive/RFE/ru-KZ/img/logo-print_color.png?cb=396" class="logo-print logo-print--color" loading="lazy" alt="site logo">
+        </div>
+    </div>
+</div>
+    <script>
+        if (document.body.className.indexOf('pg-home') > -1) {
+            var nav2In = document.querySelector('.hdr-20__inner');
+            var nav2Sec = document.querySelector('.hdr-20__side--secondary');
+            var secStyle = window.getComputedStyle(nav2Sec);
+            if (nav2In && window.pageYOffset < 150 && secStyle['position'] !== 'fixed') {
+                nav2In.classList.add('hdr-20__inner--big')
+            }
+        }
+    </script>
+
+
+
+<div class="c-hlights c-hlights--breaking c-hlights--no-item" data-hlight-display="mobile,desktop">
+    <div class="c-hlights__wrap container p-0">
+        <div class="c-hlights__nav">
+            <a role="button" href="#" title="Предыдущий">
+                <span class="ico ico-chevron-backward m-0"></span>
+                <span class="sr-only">Предыдущий</span>
+            </a>
+            <a role="button" href="#" title="Следующий">
+                <span class="ico ico-chevron-forward m-0"></span>
+                <span class="sr-only">Следующий</span>
+            </a>
+        </div>
+        <span class="c-hlights__label">
+            <span class="">Срочные новости:</span>
+            <span class="switcher-trigger">
+                <label data-for="more-less-1" data-switcher-trigger="true" class="switcher-trigger__label switcher-trigger__label--more p-b-0" title="Показать больше">
+                    <span class="ico ico-chevron-down"></span>
+                </label>
+                <label data-for="more-less-1" data-switcher-trigger="true" class="switcher-trigger__label switcher-trigger__label--less p-b-0" title="Сократить текст">
+                    <span class="ico ico-chevron-up"></span>
+                </label>
+            </span>
+        </span>
+        <ul class="c-hlights__items switcher-target" data-switch-target="more-less-1">
+            
+        </ul>
+    </div>
+</div>
+
+
+
+    <div class="sub-nav container">
+        <div class="sub-nav__inner">
+            
+<a class="sub-nav__link" href="/p/6951.html" title="Казахстан" >Казахстан</a>
+<a class="sub-nav__link" href="/kyrgyzstan" title="Кыргызстан" >Кыргызстан</a>
+<a class="sub-nav__link" href="/tajikistan" title="Таджикистан" >Таджикистан</a>
+<a class="sub-nav__link" href="/p/10702.html" title="Туркменистан" >Туркменистан</a>
+<a class="sub-nav__link" href="/uzbekistan" title="Узбекистан" >Узбекистан</a>
+        </div>
+    </div>
+
+        <div id="content">
+            
+
+
+    <div class="container" id="wrowblock-59552_75" >
+        
+    <div class="row" id="wrowblock-59552_57" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-59552_58" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-59552_59" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-59552_60" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-31485_135" >
+        
+    <div class="row" id="wrowblock-31485_136" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-31485_137" >
+        
+    <div class="media-block-wrap" id="wrowblock-31485_140" data-area-id=R2_1>
+        
+
+    <div class="row">
+        <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="media-block media-block--io media-block--t-spac">
+                <a href="/a/voditelya-iz-tadzhikistana-vzyali-pod-strazhu-v-germanii-posle-dtp-s-avtobusom-chto-izvestno/33927056.html"  class="img-wrap img-wrap--size-1" title="Водителя из Таджикистана взяли в Германии под стражу из-за ДТП с автобусом. Что известно?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/d470de45-c722-4a37-2b56-08df5c4259f0_cx4_cy3_cw93_w250_r1.png" alt="На месте аварии с участием автобуса FlixBus в Германии. После этого ДТП был задержан водитель из Таджикистана" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/d470de45-c722-4a37-2b56-08df5c4259f0_cx4_cy3_cw93_w250_r1.png" src="" alt="На месте аварии с участием автобуса FlixBus в Германии. После этого ДТП был задержан водитель из Таджикистана" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content img-overlay">
+                        <a href="/a/voditelya-iz-tadzhikistana-vzyali-pod-strazhu-v-germanii-posle-dtp-s-avtobusom-chto-izvestno/33927056.html" >
+        <h4 class="media-block__title media-block__title--size-1 media-block__title--io" title="Водителя из Таджикистана взяли в Германии под стражу из-за ДТП с автобусом. Что известно?">
+            Водителя из Таджикистана взяли в Германии под стражу из-за ДТП с автобусом. Что известно?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+        </ul>
+    </div>
+
+    </div>
+
+    <div class="media-block-wrap" id="wrowblock-31485_141" data-area-id=R2_2>
+        
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-6 col-md-6 col-lg-6 mb-grid">
+        <div class="media-block ">
+                <a href="/a/god-pod-znakom-saidy-kak-doch-mirziyoeva-ukreplyaet-vliyanie-i-kakuyu-rol-v-etom-igraet-vystroennaya-ottsom-sistema/33925979.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Год под знаком Саиды. Как дочь Мирзиёева укрепляет влияние и какую роль в этом играет выстроенная отцом система">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/e5adf0b4-6c0f-433f-2b21-08df5c4259f0_w160_r1.jpg" alt="Коллаж" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/e5adf0b4-6c0f-433f-2b21-08df5c4259f0_w100_r1.jpg" src="" alt="Коллаж" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/god-pod-znakom-saidy-kak-doch-mirziyoeva-ukreplyaet-vliyanie-i-kakuyu-rol-v-etom-igraet-vystroennaya-ottsom-sistema/33925979.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Год под знаком Саиды. Как дочь Мирзиёева укрепляет влияние и какую роль в этом играет выстроенная отцом система">
+            Год под знаком Саиды. Как дочь Мирзиёева укрепляет влияние и какую роль в этом играет выстроенная отцом система
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-6 col-lg-6 mb-grid">
+        <div class="media-block ">
+                <a href="/a/us-russia-ukraine-taylor-trump-peace-talks/33926967.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="«Нет смысла заискивать». Экс-посол США — об отношениях Трампа и Путина и стратегии Белого дома по Украине">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/01000000-c0a8-0242-5964-08dbe61a987e_w160_r1.jpg" alt="Бывший посол США в Украине Уильям Тейлор" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/01000000-c0a8-0242-5964-08dbe61a987e_w100_r1.jpg" src="" alt="Бывший посол США в Украине Уильям Тейлор" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/us-russia-ukraine-taylor-trump-peace-talks/33926967.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="«Нет смысла заискивать». Экс-посол США — об отношениях Трампа и Путина и стратегии Белого дома по Украине">
+            «Нет смысла заискивать». Экс-посол США — об отношениях Трампа и Путина и стратегии Белого дома по Украине
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+<a class="link-more" href="/z/2231">Весь архив</a>
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-31485_138" >
+        
+    <div class="media-block-wrap" id="wrowblock-31485_142" data-area-id=R2_3>
+        
+<h2 class="section-head">
+<a href="/z/360"><span class="ico ico-chevron-forward pull-right flip"></span>Новости</a></h2>
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/sud-v-tashkente-oshtrafoval-blogera-pochti-na-400-za-video-o-tom-chto-zhenschina-dolzhna-sidet-doma/33928300.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Суд в Ташкенте оштрафовал блогера почти на $400 за видео о том, что женщина «должна сидеть дома»">
+            Суд в Ташкенте оштрафовал блогера почти на $400 за видео о том, что женщина «должна сидеть дома»
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/adil-soz-prizval-peresmotret-reshenie-o-zakrytii-ofisa-obse-v-kazahstane/33928276.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="«Адил соз» призвал пересмотреть решение о закрытии офиса ОБСЕ в Казахстане">
+            «Адил соз» призвал пересмотреть решение о закрытии офиса ОБСЕ в Казахстане
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/tokaev-poruchil-razrabotat-otdelnyy-zakon-o-bespilotnyh-sistemah/33928235.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Токаев поручил разработать отдельный закон о беспилотных системах">
+            Токаев поручил разработать отдельный закон о беспилотных системах
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/uzbekistan-dogovorilsya-o-postavkah-benzina-iz-chetyreh-stran-pervye-partii-ozhidayutsya-iz-kazahstana/33928219.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Узбекистан договорился о поставках бензина из четырех стран. Первые партии ожидаются из Казахстана">
+            Узбекистан договорился о поставках бензина из четырех стран. Первые партии ожидаются из Казахстана
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/osuzhdennyy-za-terakt-v-krokuse-tadzhikistanets-dalerdzhon-mirzoev-poprosil-sud-opravdat-ego/33928197.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Пожизненно осужденный за теракт в «Крокусе» таджикистанец Далерджон Мирзоев попросил суд оправдать его">
+            Пожизненно осужденный за теракт в «Крокусе» таджикистанец Далерджон Мирзоев попросил суд оправдать его
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/glava-minenergo-kyrgyzstana-izvinilsya-pered-naseleniem-za-otklyucheniya-elektroenergii/33928183.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Глава Минэнерго Кыргызстана извинился перед населением за отключения электроэнергии">
+            Глава Минэнерго Кыргызстана извинился перед населением за отключения электроэнергии
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/sud-v-astane-otkazal-zhurnalistu-lukpanu-ahmedyarovu-v-iske-k-politsii/33928180.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Суд в Астане отказал журналисту Лукпану Ахмедьярову в иске к полиции">
+            Суд в Астане отказал журналисту Лукпану Ахмедьярову в иске к полиции
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/v-uzbekistane-dolzhnost-zamministra-energetiki-po-bezopasnosti-otdadut-sotrudniku-sluzhby-gosudarstvennoy-bezopasnosti/33927806.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="В Узбекистане должность замминистра энергетики отдадут представителю спецслужбы">
+            В Узбекистане должность замминистра энергетики отдадут представителю спецслужбы
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <div class="media-block__content">
+                        <a href="/a/nad-finlyandiey-byla-sbita-rossiyskaya-krylataya-raketa/33927789.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Над Финляндией сбили российскую крылатую ракету">
+            Над Финляндией сбили российскую крылатую ракету
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-31485_139" >
+        
+    <div class="media-block-wrap" id="wrowblock-31485_143" data-area-id=R2_4>
+        
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/artist-baleta-iz-kyrgyzstana-propal-na-voyne-v-ukraine/33927828.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Артист балета из Кыргызстана пропал на войне в Украине">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/76d2a631-9a73-4f4b-503e-08df5c40c93a_cx0_cy51_cw0_w160_r1.png" alt="Islam Aytiev, a citizen of Kyrgyzstan and a ballet dancer, who went missing in Russia’s war against Ukraine" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/76d2a631-9a73-4f4b-503e-08df5c40c93a_cx0_cy51_cw0_w100_r1.png" src="" alt="Islam Aytiev, a citizen of Kyrgyzstan and a ballet dancer, who went missing in Russia’s war against Ukraine" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content">
+                        <a href="/a/artist-baleta-iz-kyrgyzstana-propal-na-voyne-v-ukraine/33927828.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Артист балета из Кыргызстана пропал на войне в Украине">
+            Артист балета из Кыргызстана пропал на войне в Украине
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+
+    <div class="media-block-wrap" id="wrowblock-31485_145" data-area-id=R2_6>
+        
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/vozduh-v-bishkeke-opasen-dlya-zdorovya-gorod-nakrylo-smogom/33927726.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Воздух в Бишкеке опасен для здоровья: город накрыло смогом">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/fcaece63-bc2d-4468-502f-08df5c40c93a_cx0_cy65_cw0_w100_r1.png" alt="Bishkek air pollution" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/fcaece63-bc2d-4468-502f-08df5c40c93a_cx0_cy65_cw0_w33_r1.png" src="" alt="Bishkek air pollution" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/vozduh-v-bishkeke-opasen-dlya-zdorovya-gorod-nakrylo-smogom/33927726.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Воздух в Бишкеке опасен для здоровья: город накрыло смогом">
+            Воздух в Бишкеке опасен для здоровья: город накрыло смогом
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/v-karakalpakstane-muzhchina-umer-v-ocheredi-na-zapravke/33927312.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="В Каракалпакстане мужчина умер в очереди на заправке">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/3a97987f-e591-4722-f6bd-08df5c40fe43_cx0_cy87_cw0_w100_r1.png" alt="A man died while in line at a gas station in Karakalpakstan. Screenshot from a video posted on the platform X by activist Akylbek Muratbay" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/3a97987f-e591-4722-f6bd-08df5c40fe43_cx0_cy87_cw0_w33_r1.png" src="" alt="A man died while in line at a gas station in Karakalpakstan. Screenshot from a video posted on the platform X by activist Akylbek Muratbay" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/v-karakalpakstane-muzhchina-umer-v-ocheredi-na-zapravke/33927312.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="В Каракалпакстане мужчина умер в очереди на заправке">
+            В Каракалпакстане мужчина умер в очереди на заправке
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/shkolnitsu-kyrgyzstana-nagradili-za-podnyatyy-s-zemli-kazahstanskiy-flag/33926407.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Школьницу из Кыргызстана наградили за поднятый с земли казахстанский флаг">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/6a970850-fc44-4c13-d3c6-08df5c3dd137_cx0_cy95_cw0_w100_r1.png" alt="A schoolgirl from Kyrgyzstan, Adelina Orokeeva, was honored in Astana for picking up a Kazakhstani flag from the ground." />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/6a970850-fc44-4c13-d3c6-08df5c3dd137_cx0_cy95_cw0_w33_r1.png" src="" alt="A schoolgirl from Kyrgyzstan, Adelina Orokeeva, was honored in Astana for picking up a Kazakhstani flag from the ground." class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/shkolnitsu-kyrgyzstana-nagradili-za-podnyatyy-s-zemli-kazahstanskiy-flag/33926407.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Школьницу из Кыргызстана наградили за поднятый с земли казахстанский флаг">
+            Школьницу из Кыргызстана наградили за поднятый с земли казахстанский флаг
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/nad-tashkentom-visit-smog-uzbekistan-vinit-v-etom-kazahstan/33926606.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Над Ташкентом висит смог. Узбекистан винит в этом Казахстан?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/d74c98a1-c4ad-4206-f299-08df5c400b87_cx0_cy71_cw0_w100_r1.png" alt="mog over Tashkent, air pollution" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/d74c98a1-c4ad-4206-f299-08df5c400b87_cx0_cy71_cw0_w33_r1.png" src="" alt="mog over Tashkent, air pollution" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/nad-tashkentom-visit-smog-uzbekistan-vinit-v-etom-kazahstan/33926606.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Над Ташкентом висит смог. Узбекистан винит в этом Казахстан?">
+            Над Ташкентом висит смог. Узбекистан винит в этом Казахстан?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/kollaps-iz-za-snegopada-bishkek-stoit-v-probkah-zhiteli-zhaluyutsya-na-gololed/33925753.html"  class="img-wrap img-wrap--t-spac img-wrap--size-4 img-wrap--float" title="Коллапс из-за снегопада: Бишкек стоит в пробках, на улицах гололед">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/284992b1-de99-4c38-37f4-08df5c3f1f53_cx0_cy16_cw0_w100_r1.png" alt="Kyrgyzstan - Bishkek - heavy snow, uncleared streets, gridlocked cars — December 22, 2026" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/284992b1-de99-4c38-37f4-08df5c3f1f53_cx0_cy16_cw0_w33_r1.png" src="" alt="Kyrgyzstan - Bishkek - heavy snow, uncleared streets, gridlocked cars — December 22, 2026" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/kollaps-iz-za-snegopada-bishkek-stoit-v-probkah-zhiteli-zhaluyutsya-na-gololed/33925753.html" >
+        <h4 class="media-block__title media-block__title--size-4" title="Коллапс из-за снегопада: Бишкек стоит в пробках, на улицах гололед">
+            Коллапс из-за снегопада: Бишкек стоит в пробках, на улицах гололед
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+<a class="link-more" href="/p/10739.html">Все видео</a>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-26349_9" >
+        
+    <div class="row" id="wrowblock-26349_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-26349_11" >
+        
+    <div class="media-block-wrap" id="wrowblock-26349_12" data-area-id=R3_1>
+        
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-4 col-md-4 col-lg-4 mb-grid">
+        <div class="media-block ">
+                <a href="/a/bezhavshaya-ot-voyny-rossiyanka-o-zhizni-v-kazahstane-i-otezde-iz-nego/33917155.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="«Власти стали суровее преследовать активистов». Бежавшая от войны россиянка — о жизни в Казахстане и отъезде">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/11674d6c-0b05-40b8-1b87-08df407f9918_cx12_cy25_cw87_w160_r1.jpg" alt="Активистка Вера Попова в Астане, 2024 год. В Казахстане бежавшая от войны россиянка прожила с 2022 по 2026 год" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/11674d6c-0b05-40b8-1b87-08df407f9918_cx12_cy25_cw87_w100_r1.jpg" src="" alt="Активистка Вера Попова в Астане, 2024 год. В Казахстане бежавшая от войны россиянка прожила с 2022 по 2026 год" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/bezhavshaya-ot-voyny-rossiyanka-o-zhizni-v-kazahstane-i-otezde-iz-nego/33917155.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="«Власти стали суровее преследовать активистов». Бежавшая от войны россиянка — о жизни в Казахстане и отъезде">
+            «Власти стали суровее преследовать активистов». Бежавшая от войны россиянка — о жизни в Казахстане и отъезде
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-4 col-md-4 col-lg-4 mb-grid">
+        <div class="media-block ">
+                <a href="/a/kazakhstan-qandas-migration-ethnic-kazakhs-china/33926352.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Экзамен, анкета и тщательная проверка. Астана усложняет путь на родину живущим за рубежом казахам">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/01000000-0aff-0242-8554-08db7ed57900_cx0_cy17_cw69_w160_r1.jpg" alt="Прибывшая в Казахстан из Кабула женщина. Казахстан доставил этнических казахов на их историческую родину специальным рейсом из Афганистана после прихода там к власти талибов" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/01000000-0aff-0242-8554-08db7ed57900_cx0_cy17_cw69_w100_r1.jpg" src="" alt="Прибывшая в Казахстан из Кабула женщина. Казахстан доставил этнических казахов на их историческую родину специальным рейсом из Афганистана после прихода там к власти талибов" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/kazakhstan-qandas-migration-ethnic-kazakhs-china/33926352.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Экзамен, анкета и тщательная проверка. Астана усложняет путь на родину живущим за рубежом казахам">
+            Экзамен, анкета и тщательная проверка. Астана усложняет путь на родину живущим за рубежом казахам
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-4 col-md-4 col-lg-4 mb-grid">
+        <div class="media-block ">
+                <a href="/a/eu-russia-crypto-silk-road-central-asia-kyrgyzstan-shor/33923487.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="«Площадка для отмывания». ЕС хочет перекрыть криптолазейку России в Центральной Азии для обхода санкций">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/13c854a2-167c-449d-743e-08ddb85f27b4_w160_r1.jpg" alt="Международная криптовалютная биржа Grinex и её владелец — беглый молдавский олигарх Илан Шор, находящийся под санкциями ЕС. Иллюстративный коллаж" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/13c854a2-167c-449d-743e-08ddb85f27b4_w100_r1.jpg" src="" alt="Международная криптовалютная биржа Grinex и её владелец — беглый молдавский олигарх Илан Шор, находящийся под санкциями ЕС. Иллюстративный коллаж" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/eu-russia-crypto-silk-road-central-asia-kyrgyzstan-shor/33923487.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="«Площадка для отмывания». ЕС хочет перекрыть криптолазейку России в Центральной Азии для обхода санкций">
+            «Площадка для отмывания». ЕС хочет перекрыть криптолазейку России в Центральной Азии для обхода санкций
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+<a class="link-more" href="/z/2231">Весь архив</a>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-34299_73" >
+        
+    <div class="row" id="wrowblock-34299_49" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-4c" id="wrowblock-34299_50" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-30922_73" >
+        
+    <div class="row" id="wrowblock-30922_49" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-4c" id="wrowblock-30922_50" >
+        
+    <div class="media-block-wrap" id="wrowblock-30922_51" data-area-id=R5_1>
+        
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/vysokie-nalogi-i-drakonovskie-shtrafy-pochemu-v-tadzhikistane-rastet-finansovaya-nagruzka-na-naselenie/33919343.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Высокие налоги и драконовские штрафы. Почему в Таджикистане растет финансовая нагрузка на население? ">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/5b6b607e-bf4f-4955-e8a5-08de3c642a37_w160_r1.jpg" alt="Продуктовый магазин в Душанбе" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/5b6b607e-bf4f-4955-e8a5-08de3c642a37_w100_r1.jpg" src="" alt="Продуктовый магазин в Душанбе" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/vysokie-nalogi-i-drakonovskie-shtrafy-pochemu-v-tadzhikistane-rastet-finansovaya-nagruzka-na-naselenie/33919343.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Высокие налоги и драконовские штрафы. Почему в Таджикистане растет финансовая нагрузка на население? ">
+            Высокие налоги и драконовские штрафы. Почему в Таджикистане растет финансовая нагрузка на население? 
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33926227.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="Утерянное золото Румынии: Москва не хочет возвращать захваченные большевиками ценности">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/d1642ed8-4061-466c-2ab7-08df5c4259f0_w160_r1.jpg" alt="Золотые слитки в хранилище. Архивное фото" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/d1642ed8-4061-466c-2ab7-08df5c4259f0_w100_r1.jpg" src="" alt="Золотые слитки в хранилище. Архивное фото" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/russia-romania-brussels-gold-jewels-treasure-bolshevik-tensions-eu/33926227.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="Утерянное золото Румынии: Москва не хочет возвращать захваченные большевиками ценности">
+            Утерянное золото Румынии: Москва не хочет возвращать захваченные большевиками ценности
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/v-chem-ssha-obvinyayut-timura-turlova-i-freedom/33925001.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="В чем США обвиняют Тимура Турлова и Freedom, и как это разбирательство может сказаться на Казахстане? ">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/600d3864-2729-42cd-3260-08df407f9921_cx0_cy8_cw0_w160_r1.jpg" alt="Тимур Турлов, владелец Freedom Holding" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/600d3864-2729-42cd-3260-08df407f9921_cx0_cy8_cw0_w100_r1.jpg" src="" alt="Тимур Турлов, владелец Freedom Holding" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/v-chem-ssha-obvinyayut-timura-turlova-i-freedom/33925001.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="В чем США обвиняют Тимура Турлова и Freedom, и как это разбирательство может сказаться на Казахстане? ">
+            В чем США обвиняют Тимура Турлова и Freedom, и как это разбирательство может сказаться на Казахстане? 
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-6 col-md-3 col-lg-3 mb-grid">
+        <div class="media-block ">
+                <a href="/a/obeschali-rabotu-no-otpravlyayut-na-vernuyu-smert-kyrgyzstanets-prosit-vytaschit-ego-s-fronta-v-ukraine/33925148.html"  class="img-wrap img-wrap--t-spac img-wrap--size-2" title="«Обещали работу, но отправляют на верную смерть». Кыргызстанец просит вытащить его с фронта в Украине">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/58ae2b9a-a4fb-49c8-9e53-08df3eea91fd_w160_r1.png" alt="Коллаж. Рустамбек Саидов, гражданин Кыргызстана, завербованный в России в армию, и его сестра Гульмира" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/58ae2b9a-a4fb-49c8-9e53-08df3eea91fd_w100_r1.png" src="" alt="Коллаж. Рустамбек Саидов, гражданин Кыргызстана, завербованный в России в армию, и его сестра Гульмира" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content">
+                        <a href="/a/obeschali-rabotu-no-otpravlyayut-na-vernuyu-smert-kyrgyzstanets-prosit-vytaschit-ego-s-fronta-v-ukraine/33925148.html" >
+        <h4 class="media-block__title media-block__title--size-2" title="«Обещали работу, но отправляют на верную смерть». Кыргызстанец просит вытащить его с фронта в Украине">
+            «Обещали работу, но отправляют на верную смерть». Кыргызстанец просит вытащить его с фронта в Украине
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="fredContent" id="wrowblock-26350_42" >
+        
+    <div class="fredContent__bg" id="wrowblock-26350_44" data-area-id=R6_1>
+        <div class="container">
+
+<h2 class="section-head section-head--fred-dark">
+<a href="/z/24350"><span class="ico ico-chevron-forward pull-right flip"></span>Новости Центральной Азии</a></h2>
+
+<div class="fredContent__controls">
+    <div class="fredContent__controls-inner">
+        <div class="fredContent__control fredContent__control--prev" title="Previous slide">
+            <span class="sr-only access-help-text">Previous slide</span>
+            <span class="ico ico-chevron-left"></span>
+        </div>
+        <div class="fredContent__control fredContent__control--next" title="Next slide">
+            <span class="sr-only access-help-text">Next slide</span>
+            <span class="ico ico-chevron-right"></span>
+        </div>
+    </div>
+</div>
+<div class="fredContent__slider pos-rel">
+    <div class="swipe-slide swipe-slide--stepper swipe-slide--overflow">
+        <ul class="swipe-slide__inner swipe-slide__inner--fred">
+
+    <li class="fredContent__slider-item">
+        <div class="media-block ">
+                <a href="/a/bishkek-zadyhaetsya-ot-smoga-uzbekistan-zamerzaet/33927662.html"  class="img-wrap img-wrap--size-3" title="Бишкек задыхается от смога, Узбекистан замерзает">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/f40ae537-9bf1-4a96-38a0-08df5c3f1f53_tv_w160_r1.jpg" alt="Бишкек задыхается от смога, Узбекистан замерзает" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/f40ae537-9bf1-4a96-38a0-08df5c3f1f53_tv_w66_r1.jpg" src="" alt="Бишкек задыхается от смога, Узбекистан замерзает" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content">
+                        <a href="/a/bishkek-zadyhaetsya-ot-smoga-uzbekistan-zamerzaet/33927662.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Бишкек задыхается от смога, Узбекистан замерзает">
+            Бишкек задыхается от смога, Узбекистан замерзает
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block ">
+                <a href="/a/rahmon-zayavil-o-pervoy-zime-bez-limitov-na-svet/33927016.html"  class="img-wrap img-wrap--size-3" title="Рахмон заявил о первой зиме без лимитов на свет">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/ea44c04d-2d10-4a33-4fe0-08df5c40c93a_tv_w160_r1.jpg" alt="Рахмон заявил о первой зиме без лимитов на свет" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/ea44c04d-2d10-4a33-4fe0-08df5c40c93a_tv_w66_r1.jpg" src="" alt="Рахмон заявил о первой зиме без лимитов на свет" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content">
+                        <a href="/a/rahmon-zayavil-o-pervoy-zime-bez-limitov-na-svet/33927016.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Рахмон заявил о первой зиме без лимитов на свет">
+            Рахмон заявил о первой зиме без лимитов на свет
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block ">
+                <a href="/a/bishkekchane-ostalis-v-morozy-bez-sveta-i-zapustili-petitsiyu-za-otstavku-mera/33926299.html"  class="img-wrap img-wrap--size-3" title="Бишкекчане остались в морозы без света и запустили петицию за отставку мэра">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/d3abeba5-fb79-4585-2b08-08df5c4259f0_tv_w160_r1.jpg" alt="Бишкекчане остались в морозы без света и запустили петицию за отставку мэра" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/d3abeba5-fb79-4585-2b08-08df5c4259f0_tv_w66_r1.jpg" src="" alt="Бишкекчане остались в морозы без света и запустили петицию за отставку мэра" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content">
+                        <a href="/a/bishkekchane-ostalis-v-morozy-bez-sveta-i-zapustili-petitsiyu-za-otstavku-mera/33926299.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Бишкекчане остались в морозы без света и запустили петицию за отставку мэра">
+            Бишкекчане остались в морозы без света и запустили петицию за отставку мэра
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block ">
+                <a href="/a/zima-v-bishkeke-karantin-dlya-shkolnikov-i-blokposty-na-vezdah/33925591.html"  class="img-wrap img-wrap--size-3" title="Зима в Бишкеке: карантин для школьников и блокпосты на въездах">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/8437bf52-9c5f-4079-37e2-08df5c3f1f53_tv_w160_r1.jpg" alt="Зима в Бишкеке: карантин для школьников и блокпосты на въездах" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/8437bf52-9c5f-4079-37e2-08df5c3f1f53_tv_w66_r1.jpg" src="" alt="Зима в Бишкеке: карантин для школьников и блокпосты на въездах" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content">
+                        <a href="/a/zima-v-bishkeke-karantin-dlya-shkolnikov-i-blokposty-na-vezdah/33925591.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Зима в Бишкеке: карантин для школьников и блокпосты на въездах">
+            Зима в Бишкеке: карантин для школьников и блокпосты на въездах
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block ">
+                <a href="/a/energeticheskiy-krizis-v-uzbekistane/33924866.html"  class="img-wrap img-wrap--size-3" title="Энергетический кризис в Узбекистане: очереди на АЗС, бензин исчезает из продажи">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/519d2f24-4bed-491d-d32b-08df5c3dd137_tv_w160_r1.jpg" alt="Энергетический кризис в Узбекистане: очереди на АЗС, бензин исчезает из продажи" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/519d2f24-4bed-491d-d32b-08df5c3dd137_tv_w66_r1.jpg" src="" alt="Энергетический кризис в Узбекистане: очереди на АЗС, бензин исчезает из продажи" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content">
+                        <a href="/a/energeticheskiy-krizis-v-uzbekistane/33924866.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Энергетический кризис в Узбекистане: очереди на АЗС, бензин исчезает из продажи">
+            Энергетический кризис в Узбекистане: очереди на АЗС, бензин исчезает из продажи
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="fredContent__slider-item">
+        <div class="media-block ">
+                <a href="/a/uzbekistan-i-kyrgyzstan-okazalis-ne-gotovy-k-zime/33923306.html"  class="img-wrap img-wrap--size-3" title="Узбекистан и Кыргызстан оказались не готовы к зиме">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/5de20340-10e6-45eb-f14e-08df5c400b87_tv_w160_r1.jpg" alt="Узбекистан и Кыргызстан оказались не готовы к зиме" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/5de20340-10e6-45eb-f14e-08df5c400b87_tv_w66_r1.jpg" src="" alt="Узбекистан и Кыргызстан оказались не готовы к зиме" class="" />
+                    </div>
+
+<span class="ico ico-video ico--media-type"></span>                </a>
+                <div class="media-block__content">
+                        <a href="/a/uzbekistan-i-kyrgyzstan-okazalis-ne-gotovy-k-zime/33923306.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Узбекистан и Кыргызстан оказались не готовы к зиме">
+            Узбекистан и Кыргызстан оказались не готовы к зиме
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+        </ul>
+    </div>
+</div>
+<a class="link-more" href="/z/24350">Весь архив</a></div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-31072_9" >
+        
+    <div class="row" id="wrowblock-31072_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-31072_11" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="fredContent" id="wrowblock-26364_42" >
+        
+
+    </div>
+
+    <div class="container" id="wrowblock-43409_9" >
+        
+    <div class="row" id="wrowblock-43409_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-43409_11" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-39103_9" >
+        
+    <div class="row" id="wrowblock-39103_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-39103_11" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-59740_75" >
+        
+    <div class="row" id="wrowblock-59740_57" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-59740_58" >
+        
+    <div class="media-block-wrap" id="wrowblock-59740_61" data-area-id=R11_1>
+        
+<h2 class="section-head">
+Рекомендуем</h2>
+
+<div class="row">
+    <ul>
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/zheny-kazahskih-dekabristov-kak-lyubov-stala-spaseniem-dlya-otpravlennyh-v-tyurmy-uchastnikov-zheltoksana/33919430.html"  class="img-wrap img-wrap--t-spac img-wrap--size-3 img-wrap--float" title="Жены казахских декабристов. Как любовь стала спасением для отправленных в тюрьмы участников Желтоксана">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/83f688d4-a908-4ba5-2f1f-08df3ee80755_w100_r1.png" alt="Роза Арипова и Расылхан Кудайбергенов, участники Декабрьских событий 1986 года " />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/83f688d4-a908-4ba5-2f1f-08df3ee80755_w66_r1.png" src="" alt="Роза Арипова и Расылхан Кудайбергенов, участники Декабрьских событий 1986 года " class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/zheny-kazahskih-dekabristov-kak-lyubov-stala-spaseniem-dlya-otpravlennyh-v-tyurmy-uchastnikov-zheltoksana/33919430.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Жены казахских декабристов. Как любовь стала спасением для отправленных в тюрьмы участников Желтоксана">
+            Жены казахских декабристов. Как любовь стала спасением для отправленных в тюрьмы участников Желтоксана
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/kak-v-tsentralnoy-azii-ischezaet-neugodnyy-rossii-kontent/33915576.html"  class="img-wrap img-wrap--t-spac img-wrap--size-3 img-wrap--float" title="Цензурные ножницы Кремля? Как в Центральной Азии ограничивается и исчезает неугодный России контент">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/0ad8a1c6-ae3e-4c37-1b3a-08df407f9918_w100_r1.jpg" alt="Коллаж" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/0ad8a1c6-ae3e-4c37-1b3a-08df407f9918_w66_r1.jpg" src="" alt="Коллаж" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/kak-v-tsentralnoy-azii-ischezaet-neugodnyy-rossii-kontent/33915576.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Цензурные ножницы Кремля? Как в Центральной Азии ограничивается и исчезает неугодный России контент">
+            Цензурные ножницы Кремля? Как в Центральной Азии ограничивается и исчезает неугодный России контент
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/russkie-nazvaniya-kazahstanskih-gorodov-pochemu-na-severe-strany-prodolzhayut-sporit-o-toponimah/33909121.html"  class="img-wrap img-wrap--t-spac img-wrap--size-3 img-wrap--float" title="Русские названия казахстанских городов: почему на севере страны продолжают спорить о топонимах">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/b8b15025-08f1-43f1-88a8-08df3ee82709_cx0_cy10_cw0_w100_r1.jpg" alt="Вид на гостиницу «Павлодар» в одноименном городе&#xA;" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/b8b15025-08f1-43f1-88a8-08df3ee82709_cx0_cy10_cw0_w66_r1.jpg" src="" alt="Вид на гостиницу «Павлодар» в одноименном городе&#xA;" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/russkie-nazvaniya-kazahstanskih-gorodov-pochemu-na-severe-strany-prodolzhayut-sporit-o-toponimah/33909121.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Русские названия казахстанских городов: почему на севере страны продолжают спорить о топонимах">
+            Русские названия казахстанских городов: почему на севере страны продолжают спорить о топонимах
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/syn-rahmona-vsyo-chasche-poyavlyaetsya-ryadom-s-ottsom-svidetelstvuet-li-eto-o-priblizhenii-dinasticheskogo-tranzita/33904321.html"  class="img-wrap img-wrap--t-spac img-wrap--size-3 img-wrap--float" title="Сын Рахмона всё чаще появляется рядом с отцом. Свидетельствует ли это о приближении династического транзита? ">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/4b3c0ebc-0776-4dc0-2f60-08df407f9921_w100_r1.jpg" alt="" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/4b3c0ebc-0776-4dc0-2f60-08df407f9921_w66_r1.jpg" src="" alt="" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/syn-rahmona-vsyo-chasche-poyavlyaetsya-ryadom-s-ottsom-svidetelstvuet-li-eto-o-priblizhenii-dinasticheskogo-tranzita/33904321.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="Сын Рахмона всё чаще появляется рядом с отцом. Свидетельствует ли это о приближении династического транзита? ">
+            Сын Рахмона всё чаще появляется рядом с отцом. Свидетельствует ли это о приближении династического транзита? 
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+
+    <li class="col-xs-12 col-sm-12 col-md-12 col-lg-12 mb-grid">
+        <div class="media-block ">
+                <a href="/a/my-ustali-ot-starshih-bratev-chto-stoit-za-sblizheniem-tsentralnoy-azii-i-azerbaydzhana/33896951.html"  class="img-wrap img-wrap--t-spac img-wrap--size-3 img-wrap--float" title="«Мы устали от старших братьев». Что стоит за сближением Центральной Азии и Азербайджана?">
+                    <div class="thumb thumb16_9">
+                                <noscript class="nojs-img">
+                                    <img src="https://gdb.rferl.org/4da7cb6e-1d09-4698-2dd5-08df407f9921_w100_r1.jpg" alt="" />
+                                </noscript>
+                            <img data-src="https://gdb.rferl.org/4da7cb6e-1d09-4698-2dd5-08df407f9921_w66_r1.jpg" src="" alt="" class="" />
+                    </div>
+                </a>
+                <div class="media-block__content media-block__content--h">
+                        <a href="/a/my-ustali-ot-starshih-bratev-chto-stoit-za-sblizheniem-tsentralnoy-azii-i-azerbaydzhana/33896951.html" >
+        <h4 class="media-block__title media-block__title--size-3" title="«Мы устали от старших братьев». Что стоит за сближением Центральной Азии и Азербайджана?">
+            «Мы устали от старших братьев». Что стоит за сближением Центральной Азии и Азербайджана?
+        </h4>
+                        </a>
+                </div>
+        </div>
+    </li>
+
+    </ul>
+</div>
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-59740_59" >
+        
+    <div class="media-block-wrap" id="wrowblock-59740_62" data-area-id=R11_2>
+        
+<h2 class="section-head">
+Читают</h2>
+
+    <div class="row trends-wg">
+        
+<a href="/a/zelenskiy-smenil-poslov-v-kyrgyzstane-i-tadzhikistane/33926226.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">1</span>
+        <h4 class="trends-wg__item-txt">
+            Зеленский назначил послов в Кыргызстане и Таджикистане
+        </h4>
+    </span>
+</a>
+<a href="/a/v-kyrgyzstane-deputat-predlagaet-obsudit-pokupku-optimy-natsbankom-u-kazahstanskogo-milliardera/33925789.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">2</span>
+        <h4 class="trends-wg__item-txt">
+            В Кыргызстане депутат предлагает обсудить покупку «Оптимы» Нацбанком у казахстанского миллиардера
+        </h4>
+    </span>
+</a>
+<a href="/a/strany-tsentralnoy-azii-i-kitay-vystupili-za-rasshirenie-transkaspiyskogo-marshruta/33925840.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">3</span>
+        <h4 class="trends-wg__item-txt">
+            Страны Центральной Азии и Китай выступили за расширение Транскаспийского маршрута
+        </h4>
+    </span>
+</a>
+<a href="/a/ministerstvo-vodnyh-resursov-kazahstana-problem-vo-vzaimootnosheniyah-s-bishkekom-v-vodnoy-sfere-net/33927700.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">4</span>
+        <h4 class="trends-wg__item-txt">
+            Министерство водных ресурсов Казахстана: проблем во взаимоотношениях с Бишкеком нет
+        </h4>
+    </span>
+</a>
+<a href="/a/obeschali-rabotu-no-otpravlyayut-na-vernuyu-smert-kyrgyzstanets-prosit-vytaschit-ego-s-fronta-v-ukraine/33925148.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">5</span>
+        <h4 class="trends-wg__item-txt">
+            «Обещали работу, но отправляют на верную смерть». Кыргызстанец просит вытащить его с фронта в Украине
+        </h4>
+    </span>
+</a>
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-59740_60" >
+        
+    <div class="media-block-wrap" id="wrowblock-59740_63" data-area-id=R11_3>
+        
+<h2 class="section-head">
+Смотрят</h2>
+
+    <div class="row trends-wg">
+        
+<a href="/a/v-uzbekistane-usugublyaetsya-energokrizis/33925518.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">1</span>
+        <h4 class="trends-wg__item-txt">
+
+<span class="ico ico-video trends-wg__ico m-r-xs"></span>            В Узбекистане усугубляется энергокризис
+        </h4>
+    </span>
+</a>
+<a href="/a/nad-tashkentom-visit-smog-uzbekistan-vinit-v-etom-kazahstan/33926606.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">2</span>
+        <h4 class="trends-wg__item-txt">
+
+<span class="ico ico-video trends-wg__ico m-r-xs"></span>            Над Ташкентом висит смог. Узбекистан винит в этом Казахстан?
+        </h4>
+    </span>
+</a>
+<a href="/a/mirziyoev-i-tokaev-na-sammite-g20-v-mayami/33919464.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">3</span>
+        <h4 class="trends-wg__item-txt">
+
+<span class="ico ico-video trends-wg__ico m-r-xs"></span>            Мирзиёев и Токаев — на саммите «Двадцатки» в США
+        </h4>
+    </span>
+</a>
+<a href="/a/uzbekistanets-zhavohir-sindarov-chempion-mira-po-shahmatam/33917599.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">4</span>
+        <h4 class="trends-wg__item-txt">
+
+<span class="ico ico-video trends-wg__ico m-r-xs"></span>            Узбекистанец Жавохир Синдаров — чемпион мира по шахматам
+        </h4>
+    </span>
+</a>
+<a href="/a/v-uzbekistane-obyavili-ob-iskorenenii-bednosti/33917038.html" class="col-xs-12 col-sm-12 col-md-12 col-lg-12 trends-wg__item mb-grid">
+    <span class="trends-wg__item-inner">
+        <span class="trends-wg__item-number">5</span>
+        <h4 class="trends-wg__item-txt">
+
+<span class="ico ico-video trends-wg__ico m-r-xs"></span>            В Узбекистане объявили об искоренении бедности
+        </h4>
+    </span>
+</a>
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-26356_76" >
+        
+    <div class="row sm-clear-third" id="wrowblock-26356_64" >
+        
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-26356_65" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-26356_66" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-26356_67" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-26356_68" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-26358_74" >
+        
+    <div class="row" id="wrowblock-26358_52" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-26358_53" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-26358_54" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-28126_13" >
+        
+    <div class="row" id="wrowblock-28126_14" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-28126_15" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-28126_16" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-28126_17" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-26360_75" >
+        
+    <div class="row" id="wrowblock-26360_57" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 wg-area-2c" id="wrowblock-26360_58" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-26360_59" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3 wg-area-1c" id="wrowblock-26360_60" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-26361_9" >
+        
+    <div class="row" id="wrowblock-26361_10" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 wg-area-3c" id="wrowblock-26361_11" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <div class="container" id="wrowblock-26362_13" >
+        
+    <div class="row" id="wrowblock-26362_14" >
+        
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-26362_15" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-26362_16" >
+        
+
+    </div>
+
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 wg-area-1c" id="wrowblock-26362_17" >
+        
+
+    </div>
+
+    </div>
+
+    </div>
+
+
+
+        </div>
+
+
+
+<footer role="contentinfo">
+    <div id="foot" class="foot">
+        <div class="container">
+                <div class="foot-nav collapsed" id="foot-nav">
+                    <div class="menu">
+                        <ul class="items">
+                                <li class="socials block-socials">
+                                        <span class="handler" id="socials-handler">
+                                            Подпишитесь на нас в соцсетях
+                                        </span>
+                                    <div class="inner">
+                                        <ul class="subitems follow">
+                                                <li>
+            <a href="https://www.youtube.com/@azattyqasia" title="Follow us on Youtube" data-analytics-text="follow_on_youtube" class="btn btn--rounded js-social-btn btn-youtube"  target="_blank" rel="noopener">
+                <span class="ico ico-youtube ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="https://www.instagram.com/currenttimeasia/" title="Follow us on Instagram" data-analytics-text="follow_on_instagram" class="btn btn--rounded js-social-btn btn-instagram"  target="_blank" rel="noopener">
+                <span class="ico ico-instagram ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="https://www.facebook.com/AzattyqAsia" title="Follow us on Facebook" data-analytics-text="follow_on_facebook" class="btn btn--rounded js-social-btn btn-facebook"  target="_blank" rel="noopener">
+                <span class="ico ico-facebook-alt ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="http://t.me/azattyqasia" title="Follow us on Telegram" data-analytics-text="follow_on_telegram" class="btn btn--rounded js-social-btn btn-telegram"  target="_blank" rel="noopener">
+                <span class="ico ico-telegram ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="https://whatsapp.com/channel/0029VaCqWrHElagsGmKjZD1M" title="Follow us on WhatsApp" data-analytics-text="follow_on_whatsapp" class="btn btn--rounded js-social-btn btn-whatsapp visible-xs-inline-block visible-sm-inline-block"  target="_blank" rel="noopener">
+                <span class="ico ico-whatsapp ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="https://whatsapp.com/channel/0029VaCqWrHElagsGmKjZD1M" title="Follow us on WhatsApp" data-analytics-text="follow_on_whatsapp_desktop" class="btn btn--rounded js-social-btn btn-whatsapp visible-md-inline-block visible-lg-inline-block"  target="_blank" rel="noopener">
+                <span class="ico ico-whatsapp ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="https://news.google.com/search?q=%D0%90%D0%B7%D0%B0%D1%82%D1%82%D1%8B%D0%BA%20%D0%90%D0%B7%D0%B8%D1%8F" title="Follow us on Google News" data-analytics-text="follow_on_google_news" class="btn btn--rounded js-social-btn btn-g-news"  target="_blank" rel="noopener">
+                <span class="ico ico-google-news ico--rounded"></span>
+            </a>
+    </li>
+
+    <li>
+            <a href="/rssfeeds" title="RSS" data-analytics-text="follow_on_rss" class="btn btn--rounded js-social-btn btn-rss" >
+                <span class="ico ico-rss ico--rounded"></span>
+            </a>
+    </li>
+
+
+                                        </ul>
+                                    </div>
+                                </li>
+
+    <li class="block-primary collapsed collapsible item">
+            <span class="handler">
+                Выходные данные
+                <span title="close tab" class="ico ico-chevron-up"></span>
+                <span title="open tab" class="ico ico-chevron-down"></span>
+                <span title="add" class="ico ico-plus"></span>
+                <span title="remove" class="ico ico-minus"></span>
+            </span>
+            <div class="inner">
+                <ul class="subitems">
+                    
+    <li class="subitem">
+        <a class="handler" href="/about-us" title="О нас" >О нас</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/contact-us" title="Контакты" >Контакты</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/p/8614.html" title="Как обойти блокировку?" >Как обойти блокировку?</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/p/4470.html" title="Правила пользования" >Правила пользования</a>
+    </li>
+
+                </ul>
+            </div>
+    </li>
+
+    <li class="block-primary collapsed collapsible item">
+            <span class="handler">
+                Основные рубрики
+                <span title="close tab" class="ico ico-chevron-up"></span>
+                <span title="open tab" class="ico ico-chevron-down"></span>
+                <span title="add" class="ico ico-plus"></span>
+                <span title="remove" class="ico ico-minus"></span>
+            </span>
+            <div class="inner">
+                <ul class="subitems">
+                    
+    <li class="subitem">
+        <a class="handler" href="/z/360" title="Новости" >Новости</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/p/6585.html" title="Центральная Азия" >Центральная Азия</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/z/364" title="Политика" >Политика</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/z/367" title="Социум" >Социум</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/z/7649" title="Права человека" >Права человека</a>
+    </li>
+
+                </ul>
+            </div>
+    </li>
+
+    <li class="block-secondary collapsed collapsible item">
+            <span class="handler">
+                Страны региона
+                <span title="close tab" class="ico ico-chevron-up"></span>
+                <span title="open tab" class="ico ico-chevron-down"></span>
+                <span title="add" class="ico ico-plus"></span>
+                <span title="remove" class="ico ico-minus"></span>
+            </span>
+            <div class="inner">
+                <ul class="subitems">
+                    
+    <li class="subitem">
+        <a class="handler" href="/z/370" title="Казахстан" >Казахстан</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/z/23725" title="Кыргызстан" >Кыргызстан</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/z/23726" title="Таджикистан" >Таджикистан</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/z/23728" title="Туркменистан" >Туркменистан</a>
+    </li>
+
+    <li class="subitem">
+        <a class="handler" href="/z/23727" title="Узбекистан" >Узбекистан</a>
+    </li>
+
+                </ul>
+            </div>
+    </li>
+                        </ul>
+                    </div>
+                </div>
+            <div class="foot__item foot__item--copyrights">
+                <p class="copyright">Азаттык Азия © 2026 RFE/RL, Inc. | Все права защищены.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    </div>
+</div>
+        <script defer src="/Scripts/responsive/serviceWorkerInstall.js?cb=396"></script>
+    <script type="text/javascript">
+
+        // opera mini - disable ico font
+        if (navigator.userAgent.match(/Opera Mini/i)) {
+            document.getElementsByTagName("body")[0].className += " can-not-ff";
+        }
+
+        // mobile browsers test
+        if (typeof RFE !== 'undefined' && RFE.isMobile) {
+            if (RFE.isMobile.any()) {
+                document.getElementsByTagName("body")[0].className += " is-mobile";
+            }
+            else {
+                document.getElementsByTagName("body")[0].className += " is-not-mobile";
+            }
+        }
+    </script>
+    <script src="/conf.js?x=396" type="text/javascript"></script>
+        <div class="responsive-indicator">
+            <div class="visible-xs-block">XS</div>
+            <div class="visible-sm-block">SM</div>
+            <div class="visible-md-block">MD</div>
+            <div class="visible-lg-block">LG</div>
+        </div>
+        <script type="text/javascript">
+            var bar_data = {
+  "apiId": "6585",
+  "apiType": "2",
+  "isEmbedded": "0",
+  "culture": "ru-KZ",
+  "cookieName": "cmsLoggedIn",
+  "cookieDomain": "www.azattyqasia.org"
+};
+        </script>
+    
+    
+
+
+
+    <div id="scriptLoaderTarget" style="display:none;contain:strict;"></div>
+
+</body>
+</html>
+
