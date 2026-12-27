@@ -1,0 +1,9 @@
+img n1 https://cdn4.telesco.pe/file/UY8QZH2loDFwefAyJlKlT9gJ1PWlC-2JSn267zYjW4nsZJ2tW1XQD8pBReilI11CcD6I3RjC78lnFM3URQt8SeVN2GoLUh2zhe3UtLTRXvIInt_Eopwtj6ZLzGOYRscMgy8MIiKMFrJo0XskHz6cNkLU0Cr30ULZGoprNzUPy3Tr_Uh7uSl5ksNHzczQAvff2-d6EmXWHmfbZm5qdoVjFOpAAvu9razFBZ-5UbX-PI5qZzP_8pc768vxijwG_fcc6OMvwhiiwQQJKhHyhpHe09fV6aqwpj5dRnfYrmFk0Dy-a34x_uiFZxFjDiCwExIu99tbH_ED-jZ0ttfZQHwpzA.jpg
+img n2 https://asiaplus.news/wp-content/uploads/2026/12/parviz-karimov-i-akmal-ubajdov.jpg
+img n3 https://24kgr2.bemint.pro/assets/1781256417658-1c5c4e6d-3d49-482b-a865-2ffb83f0957c-naruchniki-reshetkajpg-optimized.webp
+img n3b https://gdb.rferl.org/06186348-304A-45A5-9203-84CF33556FB9.jpg
+og n4 https://rus.ozodi.org/a/glava-minenergo-kyrgyzstana-izvinilsya-pered-naseleniem-za-otklyucheniya-elektroenergii/33928183.html
+page a4 https://rus.ozodi.org/a/glava-minenergo-kyrgyzstana-izvinilsya-pered-naseleniem-za-otklyucheniya-elektroenergii/33928183.html
+img n5 https://www.interfax.ru/aspimg/1139142.jpg
+img n6 https://www.interfax.ru/aspimg/1139130.jpg
+img n6b https://www.interfax.ru/aspimg/1139139.jpg
