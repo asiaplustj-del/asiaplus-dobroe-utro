@@ -1,0 +1,23 @@
+[
+ {
+  "name": "n6f",
+  "ok": true,
+  "file": "n6f.jpg",
+  "src": "https://cdnn21.imgria.ru/images/07e8/04/0e/1939969573_0:0:1819:1364_1280x0_80_0_0_1a194476fbe4bd779cd0c5263d51f8dd.jpg",
+  "bytes": 71448
+ },
+ {
+  "name": "n6g",
+  "ok": true,
+  "file": "n6g.jpg",
+  "src": "https://www.interfax.ru/ftproot/textphotos/2026/12/27/iz1200.jpg",
+  "bytes": 258118
+ },
+ {
+  "name": "n5b",
+  "ok": true,
+  "file": "n5b.jpg",
+  "src": "https://www.interfax.ru/ftproot/textphotos/2026/12/27/snow1200.jpg",
+  "bytes": 315133
+ }
+]
