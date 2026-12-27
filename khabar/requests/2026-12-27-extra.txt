@@ -1,0 +1,15 @@
+page e1 https://avesta.tj/news/
+page e2 https://www.ozodi.org/
+page e3 https://rus.ozodi.org/
+page e4 https://news.tj/ru/news
+page e5 https://tj.sputniknews.ru/lenta/
+page e6 https://asiaplus.news/
+page e7 https://asiaplus.news/tg/
+page e8 https://24.kg/
+page e9 https://ria.ru/world/
+page e10 https://www.interfax.ru/world/
+page e11 https://khovar.tj/rus/
+page e12 https://kun.uz/ru/news/list
+page e13 https://www.ozodi.org/api/zrqiteuuir
+page e14 https://t.me/s/khovar_tj
+page e15 https://t.me/s/ozodi_rus
