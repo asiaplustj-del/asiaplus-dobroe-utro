@@ -1,0 +1,16 @@
+page x-interfax https://www.interfax.ru/rss.asp
+page x-ria https://ria.ru/export/rss2/archive/index.xml
+page x-tass https://tass.ru/rss/v2.xml
+page x-24kg https://24.kg/rss/
+page x-ozodi-rus https://rus.ozodi.org/api/
+page x-asiaplus-home https://asiaplus.news/
+page x-avesta-news https://avesta.tj/news/
+page x-khovar-home https://khovar.tj/
+page x-gazetauz https://www.gazeta.uz/ru/rss/
+page x-centralasia https://centralasia.media/
+page a1 https://t.me/s/asiaplustj/57037
+page a2 https://sputnik.tj/20261227/obi-oftobi-istehsol-barq-tojikist-betaghyir-1083684942.html
+page a3 https://tj.sputniknews.ru/20261227/tajikistan-proizvodstvo-lekarstv-travy-1083684484.html
+page a4 https://t.me/s/asiaplus/110424
+og n2 https://sputnik.tj/20261227/obi-oftobi-istehsol-barq-tojikist-betaghyir-1083684942.html
+og n3 https://tj.sputniknews.ru/20261227/tajikistan-proizvodstvo-lekarstv-travy-1083684484.html
