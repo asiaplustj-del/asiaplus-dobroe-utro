@@ -1,0 +1,100 @@
+[
+ {
+  "name": "x-interfax",
+  "ok": true,
+  "file": "x-interfax.html",
+  "bytes": 21233
+ },
+ {
+  "name": "x-ria",
+  "ok": true,
+  "file": "x-ria.html",
+  "bytes": 64418
+ },
+ {
+  "name": "x-tass",
+  "ok": true,
+  "file": "x-tass.html",
+  "bytes": 63302
+ },
+ {
+  "name": "x-24kg",
+  "ok": true,
+  "file": "x-24kg.html",
+  "bytes": 44329
+ },
+ {
+  "name": "x-ozodi-rus",
+  "ok": true,
+  "file": "x-ozodi-rus.html",
+  "bytes": 35339
+ },
+ {
+  "name": "x-asiaplus-home",
+  "ok": true,
+  "file": "x-asiaplus-home.html",
+  "bytes": 236859
+ },
+ {
+  "name": "x-avesta-news",
+  "ok": true,
+  "file": "x-avesta-news.html",
+  "bytes": 301670
+ },
+ {
+  "name": "x-khovar-home",
+  "ok": true,
+  "file": "x-khovar-home.html",
+  "bytes": 199779
+ },
+ {
+  "name": "x-gazetauz",
+  "ok": true,
+  "file": "x-gazetauz.html",
+  "bytes": 24090
+ },
+ {
+  "name": "x-centralasia",
+  "ok": true,
+  "file": "x-centralasia.html",
+  "bytes": 58207
+ },
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 105367
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 93163
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 96238
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 91114
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e5/04/0c/1035472586_0:80:1531:941_2072x0_60_0_0_357c72f771906a52c6f405b1aab2041a.jpg",
+  "bytes": 321512
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/102876/38/1028763803_0:253:3077:1984_2072x0_60_0_0_558a2e6bf03f25ef514d54463a2504fc.jpg",
+  "bytes": 123937
+ }
+]
