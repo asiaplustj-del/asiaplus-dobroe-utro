@@ -1,0 +1,26 @@
+[
+ {
+  "name": "k1",
+  "ok": false,
+  "url": "https://kz.kursiv.media/?p=6652083",
+  "error": "og:image not found"
+ },
+ {
+  "name": "k2",
+  "ok": false,
+  "url": "https://kz.kursiv.media/?p=6553934",
+  "error": "og:image not found"
+ },
+ {
+  "name": "k3",
+  "ok": false,
+  "url": "https://kz.kursiv.media/2025-08-20/zhdk-tadjicistan-banki-activi/amp/",
+  "error": "og:image not found"
+ },
+ {
+  "name": "k4",
+  "ok": false,
+  "url": "https://www.adb.org/ru/results/tajikistan-farmers-get-affordable-financing-boost-food-supply",
+  "error": "HTTP Error 403: Forbidden"
+ }
+]
