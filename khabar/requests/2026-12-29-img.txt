@@ -1,0 +1,17 @@
+# фото и тексты 2026-12-29
+og n1 https://asiaplus.news/2026/12/28/zhiteli-dushanbe-zhaluyutsya-na-otklyucheniya-elektrichestva-vlasti-prizyvayut-naselenie-k-terpeniyu/
+og n1b https://asiaplus.news/tg/2026/12/28/shikoyati-sokinoni-dushanbe-az-qati-barq-maqomot-aholiro-ba-sabru-tahammul-davat-mekunand/
+img n2 https://cdn4.telesco.pe/file/AvTg5Z6uY6_ZPdSkdNsZtTVrt7ReAawHLH9o4lmBOSB_wVvYYyDXjEh0hbC0IEr68kjMMpG7y02FtIcBG-2PIvKsDOgNKGqa0IDn4DE-qXeVuI7l4S2YjTn_HY4JMl_9doYKu-R_IffOkqUJVQ4iRU0C1CwJdTTsd12h8vIv4HGhW7xcM3Tx87T5r_31Yb1UIraTDRoBtaM_aCQI1Auw1oKhw1faKLKG3GBKmRtY-BFpzRZgqkKgf307m8afVflHbaNGKo3OL2e6KY2GO5kvxM7Jdkj7JROKNocHzgN0FuW_kBTEeJpSdqc-QNdAiA0qGBVTJVKBpl5WS6ZnEmHJ2A.jpg
+og n2b https://asiaplus.news/2026/12/28/perevody-ne-prohodyat-banki-molchat-pochemu-klienty-v-tadzhikistane-ostalis-bez-obyasnenij/
+img n3 https://cdn4.telesco.pe/file/MHGAfl8MJK4ypqV0OcUtJEho23QerF92lbzyDiIOLg3KLCYnrUX7DVUpVa2F4XjaEvFl_ynCWyMMHfn6tAsyYScWC1rDwsFoxGzQXfkPsoq0I2e9rrTxWpMLc3dAqkpA8HqJ_DH8ew8p2NY8a9-Lz9LeKdJhKHGa9mcmWsZs830qYbi2ey7LXzmovSxziOTayzNDzYqzBY1nsMYk37ngirUOIUozJkOfPNxzG5tbNOrgJia6hrNxTR9DyR3Y-HuCYY8LSYMKs-rqyPdoGMbleVdrtcHQiWikd3Iz4caUFPr5dk-zWzSfItS2QfmpiSYckSU5s2oCCQ_5VdMzdVTmYQ.jpg
+og n4 https://khovar.tj/2026/12/tu-fa-oi-prezidenti-um-urii-to-ikiston-ba-k-dakoni-yatimi-sha-ri-k-lob-rasonida-shudand/
+og n4b https://khovar.tj/2026/12/ba-341-tarbiyatgirandai-maktab-internati-no-iyai-vahsh-tu-fa-oi-prezidenti-to-ikiston-suporida-shudand/
+og n4c https://khovar.tj/2026/12/ba-tarbiyatgirandagoni-maktab-internati-um-uriyavii-k-dakoni-nobinoi-sha-ri-isor-tu-fa-oi-prezidenti-um-urii-to-ikiston-ta-dim-gardidand/
+img n5 https://cdnn1.img.sputnik.tj/img/07ea/0c/1c/1083737172_0:24:3200:1825_600x0_80_0_0_885c7d91e4cdd3aa3133fa87090312be.jpg
+og n5b https://sputnik.tj/20261228/ushakov-sabab-takhir-aftodan-muzokirot-ukraina-1083725876.html
+og n6 https://smarturl.click/oq8yLB
+og n6b https://asiaplus.news/2026/12/28/tramp-zayavil-ob-udare-ssha-po-kube-atakovany-voennyj-obekt-i-verf-v-gavane/
+page a5 https://tj.sputniknews.ru/20261228/peregovory-ukraine-tormoz-popytki-usa-eu-1083736626.html
+page a5t https://sputnik.tj/20261228/ushakov-sabab-takhir-aftodan-muzokirot-ukraina-1083725876.html
+page a6 https://smarturl.click/oq8yLB
+page a4 https://khovar.tj/2026/12/tu-fa-oi-prezidenti-um-urii-to-ikiston-ba-k-dakoni-yatimi-sha-ri-k-lob-rasonida-shudand/
