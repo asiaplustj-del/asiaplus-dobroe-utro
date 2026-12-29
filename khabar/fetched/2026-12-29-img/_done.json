@@ -1,0 +1,110 @@
+[
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/barq-asosy.jpg",
+  "bytes": 342799
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/barq-asosy.jpg",
+  "bytes": 342799
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://cdn4.telesco.pe/file/AvTg5Z6uY6_ZPdSkdNsZtTVrt7ReAawHLH9o4lmBOSB_wVvYYyDXjEh0hbC0IEr68kjMMpG7y02FtIcBG-2PIvKsDOgNKGqa0IDn4DE-qXeVuI7l4S2YjTn_HY4JMl_9doYKu-R_IffOkqUJVQ4iRU0C1CwJdTTsd12h8vIv4HGhW7xcM3Tx87T5r_31Yb1UIraTDRoBtaM_aCQI1Auw1oKhw1faKLKG3GBKmRtY-BFpzRZgqkKgf307m8afVflHbaNGKo3OL2e6KY2GO5kvxM7Jdkj7JROKNocHzgN0FuW_kBTEeJpSdqc-QNdAiA0qGBVTJVKBpl5WS6ZnEmHJ2A.jpg",
+  "bytes": 93989
+ },
+ {
+  "name": "n2b",
+  "ok": true,
+  "file": "n2b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/photo_2026-12-28_14-52-52.jpg",
+  "bytes": 115243
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdn4.telesco.pe/file/MHGAfl8MJK4ypqV0OcUtJEho23QerF92lbzyDiIOLg3KLCYnrUX7DVUpVa2F4XjaEvFl_ynCWyMMHfn6tAsyYScWC1rDwsFoxGzQXfkPsoq0I2e9rrTxWpMLc3dAqkpA8HqJ_DH8ew8p2NY8a9-Lz9LeKdJhKHGa9mcmWsZs830qYbi2ey7LXzmovSxziOTayzNDzYqzBY1nsMYk37ngirUOIUozJkOfPNxzG5tbNOrgJia6hrNxTR9DyR3Y-HuCYY8LSYMKs-rqyPdoGMbleVdrtcHQiWikd3Iz4caUFPr5dk-zWzSfItS2QfmpiSYckSU5s2oCCQ_5VdMzdVTmYQ.jpg",
+  "bytes": 85074
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/photo_2026-12-21_11-30-15.jpg",
+  "bytes": 184445
+ },
+ {
+  "name": "n4b",
+  "ok": true,
+  "file": "n4b.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/photo_2026-12-22_18-48-29.jpg",
+  "bytes": 71779
+ },
+ {
+  "name": "n4c",
+  "ok": true,
+  "file": "n4c.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2026/12/50.jpg",
+  "bytes": 80917
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/1c/1083737172_0:24:3200:1825_600x0_80_0_0_885c7d91e4cdd3aa3133fa87090312be.jpg",
+  "bytes": 22129
+ },
+ {
+  "name": "n5b",
+  "ok": true,
+  "file": "n5b.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0b/0a/1081998649_0:65:3414:1985_2072x0_60_0_0_7724331b70aa8827d48cd68e35e1f412.jpg",
+  "bytes": 150948
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://gdb.rferl.org/2F506D00-E8C3-470E-9C01-D19C3B87A1D7.jpg",
+  "bytes": 187386
+ },
+ {
+  "name": "n6b",
+  "ok": true,
+  "file": "n6b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/249346-1_large.jpg",
+  "bytes": 60030
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 109117
+ },
+ {
+  "name": "a5t",
+  "ok": true,
+  "file": "a5t.html",
+  "bytes": 100425
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 90792
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 108183
+ }
+]
