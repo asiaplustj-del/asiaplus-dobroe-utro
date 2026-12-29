@@ -1,0 +1,23 @@
+[
+ {
+  "name": "k1",
+  "ok": true,
+  "file": "k1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/102978/73/1029787377_224:0:3865:2048_2072x0_60_0_0_7aa405a41a40a6da4dd05a3ca3ec767d.jpg",
+  "bytes": 164291
+ },
+ {
+  "name": "k2",
+  "ok": true,
+  "file": "k2.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/101332/52/1013325256_0:229:4025:2493_2072x0_60_0_0_a91c056e88cff96b5579b3ae6ff67870.jpg",
+  "bytes": 214175
+ },
+ {
+  "name": "k3",
+  "ok": true,
+  "file": "k3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/102470/18/1024701804_0:270:5184:3186_2072x0_60_0_0_cbf0e3c58468a4889a17dc2828172d2c.jpg",
+  "bytes": 128374
+ }
+]
