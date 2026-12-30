@@ -1,0 +1,73 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 97361
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 91175
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 85339
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 100124
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 101024
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 99526
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/16/1083510133_0:160:3072:1888_2072x0_60_0_0_7ff385120e482e94edc7133150feec8e.jpg",
+  "bytes": 425583
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://gdb.rferl.org/5D436A72-0E74-4A2E-846A-FC02A7EBEE6C.jpg",
+  "bytes": 98776
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://gdb.rferl.org/513CFE72-2983-45C9-8035-D771A894C496.jpg",
+  "bytes": 184378
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/1d/1083761780_69:136:1269:811_2072x0_60_0_0_d2839692aa4a84c5d4fb60bb830fff64.jpg",
+  "bytes": 321312
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/1d/1083767699_0:41:3072:1769_2072x0_60_0_0_61cf6cfbbaee48fcad250941f65d2fd6.jpg",
+  "bytes": 429115
+ }
+]
