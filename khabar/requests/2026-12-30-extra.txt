@@ -1,0 +1,11 @@
+page a1 https://sputnik.tj/20261229/bonk-milli-tojikiston-juziyoti-hamla-kiberi-oshkor-1083772124.html
+page a2 https://www.ozodi.org/a/akhta-jazo-baroi-tajovuz-yo-ozori-jinsii-kudakon-dar-tojikiston/33930275.html
+page a3 https://www.ozodi.org/a/tojikiston-qarib-1500-muhojiri-afghonistoniro-ikhroj-kardaast/33930136.html
+page a4 https://tj.sputniknews.ru/20261229/slukhi-peredache-posolstva-afganistan-dushanbe-taliby-1083764612.html
+page a5 https://sputnik.tj/20261229/italiya-intiqol-siloh-nav-ukraina-1083766523.html
+page a6 https://t.me/s/asiaplus/110541
+og n1 https://sputnik.tj/20261229/bonk-milli-tojikiston-juziyoti-hamla-kiberi-oshkor-1083772124.html
+og n2 https://www.ozodi.org/a/akhta-jazo-baroi-tajovuz-yo-ozori-jinsii-kudakon-dar-tojikiston/33930275.html
+og n3 https://www.ozodi.org/a/tojikiston-qarib-1500-muhojiri-afghonistoniro-ikhroj-kardaast/33930136.html
+og n4 https://tj.sputniknews.ru/20261229/slukhi-peredache-posolstva-afganistan-dushanbe-taliby-1083764612.html
+og n5 https://sputnik.tj/20261229/italiya-intiqol-siloh-nav-ukraina-1083766523.html
