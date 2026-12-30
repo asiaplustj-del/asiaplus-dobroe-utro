@@ -1,0 +1,8 @@
+page b1 https://avesta.tj/2026/12/29/v-harkovskoj-oblasti-pogibli-chetyre-cheloveka-zelenskij-predupredil-o-novom-udare-rossii/
+page b2 https://avesta.tj/2026/12/29/valovoj-regionalnyj-produkt-dushanbe-v-2026-godu-dostig-42-mlrd-somoni/
+page b3 https://avesta.tj/2026/12/29/minenergo-otklyucheniya-elektroenergii-v-dushanbe-svyazany-s-rekordnoj-nagruzkoj-na-seti/
+page b4 https://avesta.tj/2026/12/29/v-tadzhikistane-v-2026-godu-postroili-286-sportivnyh-obektov/
+page b5 https://avesta.tj/
+og m1 https://avesta.tj/2026/12/29/v-harkovskoj-oblasti-pogibli-chetyre-cheloveka-zelenskij-predupredil-o-novom-udare-rossii/
+og m3 https://avesta.tj/2026/12/29/minenergo-otklyucheniya-elektroenergii-v-dushanbe-svyazany-s-rekordnoj-nagruzkoj-na-seti/
+og m2 https://avesta.tj/2026/12/29/valovoj-regionalnyj-produkt-dushanbe-v-2026-godu-dostig-42-mlrd-somoni/
