@@ -1,0 +1,36 @@
+[
+ {
+  "name": "p2a",
+  "ok": true,
+  "file": "p2a.jpg",
+  "src": "https://gdb.rferl.org/576303B6-CC28-4E29-A05B-917E0D4A49E6_w800_h450.jpg",
+  "bytes": 42918
+ },
+ {
+  "name": "p2b",
+  "ok": true,
+  "file": "p2b.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/1d/1083758351_113:517:2835:2048_2072x0_60_0_0_d8385276cc53cd1289b3b50bb9cc8ce9.jpg",
+  "bytes": 84542
+ },
+ {
+  "name": "p3a",
+  "ok": true,
+  "file": "p3a.jpg",
+  "src": "https://gdb.rferl.org/17ea361e-d28e-40ed-82de-fa4c7effe7e3_cx0_cy10_cw0_w800_h450.jpg",
+  "bytes": 137138
+ },
+ {
+  "name": "p6a",
+  "ok": true,
+  "file": "p6a.jpg",
+  "src": "https://cdn4.telesco.pe/file/ALOByidhXWjHvD0cp7YLSOpYFBneq5nfvIkFHW7kKtYhk_Pf_882c7BrPJ1sVZI4M2NECgH9_dtQgoRvmeflz6dGU0ZuHp-mR4TP70VDI3-UfCtpoQrsnRKGe674ICsKmnNQjiVoW5drfw10zlBvho1WDTAl9HzeBahgaIKUUqkWjPKdGOwfbnFY0ZzZzdjpQl8_wI9Mm-lz5e4DGIyqACWO5nVAvGcFcOKc0E1xCg_Vf5yKZto8GltZiUM0Dy8aqvX24jn8e7mn4DQeUJqAcE771H5XONjpeLVfFtetJMpo5bjTR9vtEBBq1u6-a3X1Dh7evitGHBB9jLHXyf_Eiw",
+  "bytes": 15586
+ },
+ {
+  "name": "s3",
+  "ok": true,
+  "file": "s3.html",
+  "bytes": 85339
+ }
+]
