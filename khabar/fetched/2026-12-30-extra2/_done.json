@@ -1,0 +1,53 @@
+[
+ {
+  "name": "b1",
+  "ok": true,
+  "file": "b1.html",
+  "bytes": 309266
+ },
+ {
+  "name": "b2",
+  "ok": true,
+  "file": "b2.html",
+  "bytes": 322704
+ },
+ {
+  "name": "b3",
+  "ok": true,
+  "file": "b3.html",
+  "bytes": 302086
+ },
+ {
+  "name": "b4",
+  "ok": true,
+  "file": "b4.html",
+  "bytes": 291242
+ },
+ {
+  "name": "b5",
+  "ok": true,
+  "file": "b5.html",
+  "bytes": 359024
+ },
+ {
+  "name": "m1",
+  "ok": true,
+  "file": "m1.webp",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/80309602_1004.webp",
+  "bytes": 26034
+ },
+ {
+  "name": "m3",
+  "ok": true,
+  "file": "m3.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/a3cc5432-8f2b-46c6-b160-a296ed87429f.jpg",
+  "bytes": 541057
+ },
+ {
+  "name": "m2",
+  "ok": true,
+  "file": "m2.jpg",
+  "src": "https://avesta.tj/wp-content/uploads/2026/12/photo_2026-12-29_12-28-22.jpg",
+  "bytes": 268927
+ }
+]
