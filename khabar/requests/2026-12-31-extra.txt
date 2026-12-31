@@ -1,0 +1,14 @@
+page a1 https://www.ozodi.org/a/hamlai-rakhnagaron-ba-bonkhoi-tojikiston/33930768.html
+og n1 https://www.ozodi.org/a/hamlai-rakhnagaron-ba-bonkhoi-tojikiston/33930768.html
+og n1b https://asiaplus.news/2026/12/30/naczbank-tadzhikistana-podtverdil-kiberataku-na-bankovskuyu-sistemu-strany/
+page a1b https://asiaplus.news/2026/12/30/naczbank-tadzhikistana-podtverdil-kiberataku-na-bankovskuyu-sistemu-strany/
+page a2 https://asiaplus.news/2026/12/30/v-tadzhikistane-vvedut-kastracziyu-za-nasilie-nad-detmi-kak-eto-budet-rabotat/
+og n2 https://asiaplus.news/2026/12/30/v-tadzhikistane-vvedut-kastracziyu-za-nasilie-nad-detmi-kak-eto-budet-rabotat/
+page a3 https://sputnik.tj/20261230/rusiya-kumak-tojikiston-amniyat-idoma-1083811397.html
+og n3 https://sputnik.tj/20261230/rusiya-kumak-tojikiston-amniyat-idoma-1083811397.html
+page a4 https://asiaplus.news/2026/12/30/krasnoknizhnyh-belyh-aistov-v-tadzhikistane-kalechat-i-lishayut-gnezd-kto-dolzhen-ih-zashhishhat/
+og n4 https://asiaplus.news/2026/12/30/krasnoknizhnyh-belyh-aistov-v-tadzhikistane-kalechat-i-lishayut-gnezd-kto-dolzhen-ih-zashhishhat/
+page a5 https://sputnik.tj/20261230/vkkh-tojikiston-mekhohad-akkreditatsiyai-khabarnigoroni-khorijiro-behtar-kunad-1083800975.html
+og n5 https://sputnik.tj/20261230/vkkh-tojikiston-mekhohad-akkreditatsiyai-khabarnigoroni-khorijiro-behtar-kunad-1083800975.html
+page a6 https://tj.sputniknews.ru/20261230/zelenskii-prepyatstvie-priznaniya-itog-konflikt-1083807852.html
+og n6 https://tj.sputniknews.ru/20261230/zelenskii-prepyatstvie-priznaniya-itog-konflikt-1083807852.html
