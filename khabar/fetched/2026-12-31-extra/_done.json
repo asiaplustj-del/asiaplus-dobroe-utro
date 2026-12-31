@@ -1,0 +1,93 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 85778
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://gdb.rferl.org/E2A04A95-BA3B-41B4-9436-402A9689D7F7.jpg",
+  "bytes": 166573
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/kiberataka.jpg",
+  "bytes": 161406
+ },
+ {
+  "name": "a1b",
+  "ok": true,
+  "file": "a1b.html",
+  "bytes": 268746
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 237638
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.png",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/a.png",
+  "bytes": 398815
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 91285
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/103021/74/1030217431_0:0:3073:1728_2072x0_60_0_0_17db61c096a209bb0117ce442e844ae3.jpg",
+  "bytes": 146507
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 259868
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://asiaplus.news/wp-content/uploads/2026/12/glavnoe_aisti.jpg",
+  "bytes": 230685
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 91494
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0b/0b/1082028751_0:12:1422:812_2072x0_60_0_0_db489e65d813c5c8c604092d161ba192.jpg",
+  "bytes": 327885
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 95213
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/1d/1083748886_0:253:3071:1980_2072x0_60_0_0_2e979efe2e381579e5f8345f5b441a56.jpg",
+  "bytes": 142306
+ }
+]
