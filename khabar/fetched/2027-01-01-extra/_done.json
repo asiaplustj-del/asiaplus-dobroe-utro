@@ -1,0 +1,119 @@
+[
+ {
+  "name": "a1",
+  "ok": true,
+  "file": "a1.html",
+  "bytes": 89892
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 236416
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 273689
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 57025
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 75005
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 238590
+ },
+ {
+  "name": "a7",
+  "ok": true,
+  "file": "a7.html",
+  "bytes": 91532
+ },
+ {
+  "name": "a8",
+  "ok": true,
+  "file": "a8.html",
+  "bytes": 384955
+ },
+ {
+  "name": "a9",
+  "ok": true,
+  "file": "a9.html",
+  "bytes": 38578
+ },
+ {
+  "name": "n1",
+  "ok": true,
+  "file": "n1.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07e9/0a/18/1072408908_0:240:1280:960_2072x0_60_0_0_6e38eb6be78146180edee5a7bfaf2d35.jpg",
+  "bytes": 225322
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.png",
+  "src": "https://img-renderer.rambler.ru/api/generate/media/?clusterId=57701437&projectId=1&format=png",
+  "bytes": 326350
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.png",
+  "src": "https://img-renderer.rambler.ru/api/generate/media/?clusterId=57701574&projectId=7&format=png",
+  "bytes": 362011
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://newsroom24.ru/upload/iblock/274/2x2vyxc3nhby7ze5kv1lvr9f5or5oekk.jpg",
+  "bytes": 143990
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07eb/01/01/1083847687_0:67:1280:787_2072x0_60_0_0_aa4936f180db74f4afa36905ec0b83d1.jpg",
+  "bytes": 85166
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T171032Z_1677979885_RC24JPANHCDW_RTRMADP_3_NEW-YEAR-THAILAND-1798737945.jpg?resize=1920%2C1440",
+  "bytes": 501839
+ },
+ {
+  "name": "n7",
+  "ok": true,
+  "file": "n7.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0b/14/1082410720_0:112:3245:1937_2072x0_60_0_0_a393f86ba33b8ec8e9bd4ee6ca7dec28.jpg",
+  "bytes": 251231
+ },
+ {
+  "name": "f1",
+  "ok": true,
+  "file": "f1.jpg",
+  "src": "https://cdn4.telesco.pe/file/dkjmNFEOYhRMELekfIiB5XXOdJo5-G6ZfpKd9uzNoTUX3F4sZAF5JueUwaZbVjzwLQMgHcgFLXex8T679u4EPlry7KTERrbr7p1dDqRFJm9sAZX018S9esxyBsGiihES7KLTSct0-TtI1hb5y8E6-fQ5rubhAuqa4d_vErcJ3g3ETpRL2IWsVbw8zQVKbL7K2I8vcW8sxObUzxBIcpsKUeWHsdW4Kd44q0Z_MWevICIGMRaanX5Fz_hf6IHFu1TEsb3Ph7tTmZ_R7o-4kuVeC9xrHDgcZne8LSCHQbUuubflPNLjZqa2htWo2pUoFuKiiOxKcCpum8e5gD5YbJghgg.jpg",
+  "bytes": 99947
+ },
+ {
+  "name": "f2",
+  "ok": true,
+  "file": "f2.jpg",
+  "src": "https://cdn4.telesco.pe/file/mC8rwz_z7szol-8oDyfymgNaC-Oofqc-Tpe5hQ3CmcJcjb_iIxfiy33xv-utmPOaG0JLB12jlnaSVwr5-APcxMTxlNcxZ94ukHzg3VHjLaJ0n7c-dON1O6K8iVMtpSrj7XNgaoF6k85l_ZBOkzKE-h0lZfIPlr9PEdhpsttdk5Cg615xgy6Ueaf7SGRz69VQEw_h5tUW1shy3sUTvwc74e90Gezoq3-l3c4HrtewBggneMBv-HUDilmCB9crVLWvY9N8d9iwrd0RTR3IIrXE3iO4A-9X_cISIvK1JTkP4gGijHYURW-cTI3UZ23eSRCgpu-4Vwhdz2fOL6SUlxW9CQ.jpg",
+  "bytes": 65168
+ }
+]
