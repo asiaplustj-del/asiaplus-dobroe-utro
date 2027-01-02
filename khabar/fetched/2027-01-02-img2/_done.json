@@ -1,0 +1,42 @@
+[
+ {
+  "name": "k3a",
+  "ok": true,
+  "file": "k3a.jpg",
+  "src": "https://24.kz/media/k2/items/cache/cdb638e5809b6ba7c105812323387fcc_XL.jpg?t=20261224_080620",
+  "bytes": 629228
+ },
+ {
+  "name": "b3a",
+  "ok": true,
+  "file": "b3a.html",
+  "bytes": 159736
+ },
+ {
+  "name": "k3b",
+  "ok": true,
+  "file": "k3b.jpg",
+  "src": "https://cdn.anhor.uz/gallery/2d8fc900-6965-4442-b0d0-25ad73ea9b8c/v0/social.jpg",
+  "bytes": 45800
+ },
+ {
+  "name": "k4a",
+  "ok": true,
+  "file": "k4a.png",
+  "src": "https://i.kod.ru/unsafe/rs:fill:1200:630:1/q:85/plain/https%3A%2F%2Fapi.kod.ru%2Fcontent%2Fimages%2F2026%2F12%2Fcover-377.png",
+  "bytes": 660849
+ },
+ {
+  "name": "b4a",
+  "ok": true,
+  "file": "b4a.html",
+  "bytes": 350288
+ },
+ {
+  "name": "k4b",
+  "ok": true,
+  "file": "k4b.jpg",
+  "src": "https://telegram.org//file/811140267/1/7t0LW5DXeiA.144209/46ef0adeb2153dc210",
+  "bytes": 144209
+ }
+]
