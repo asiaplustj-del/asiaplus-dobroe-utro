@@ -1,0 +1,106 @@
+[
+ {
+  "name": "n1a",
+  "ok": true,
+  "file": "n1a.png",
+  "src": "https://asiaplus.news/wp-content/uploads/2027/01/eron.png",
+  "bytes": 1555097
+ },
+ {
+  "name": "a1a",
+  "ok": true,
+  "file": "a1a.html",
+  "bytes": 201600
+ },
+ {
+  "name": "n1b",
+  "ok": true,
+  "file": "n1b.jpg",
+  "src": "https://gdb.rferl.org/FEDA1558-B068-4986-9230-2393278323CE.jpg",
+  "bytes": 126774
+ },
+ {
+  "name": "a1b",
+  "ok": true,
+  "file": "a1b.html",
+  "bytes": 90376
+ },
+ {
+  "name": "n1c",
+  "ok": true,
+  "file": "n1c.jpg",
+  "src": "https://cdn4.telesco.pe/file/AebxrgL39eWuziJGCwJxv_O_6Z6YvwSCVZvnSZM19tq9-Yh-eD4UyXBtH4hargMi0sC0yWJRi1IJ89zQap3mgN1dUDdFRg_KixXdaYhPnM6AVqYB3d6VkWGuwbRPHQsATr_K4Rkm6kJahDUeMTcJBVtp4ENCUivdjzbAdPs5zBYruWc71MzAjo7nRtvjbFTnfAzJMeFLoK0KHfIPv7onNhVrIWB1ANSvH2Qqw2iOifdZV5itQ-nF_NcKeIgUJmfINlLMFLSAxhtYmewIMnAdne90dLRfpLa7Jb6vAWlcMSXfneXYxRx585p5LfOpqfl4rDULcqDxN88iOQKYOl_zNg.jpg",
+  "bytes": 88535
+ },
+ {
+  "name": "a1c",
+  "ok": true,
+  "file": "a1c.html",
+  "bytes": 17595
+ },
+ {
+  "name": "n2",
+  "ok": true,
+  "file": "n2.jpg",
+  "src": "https://khovar.tj/wp-content/uploads/2027/01/IMG_9252.jpeg",
+  "bytes": 117351
+ },
+ {
+  "name": "a2",
+  "ok": true,
+  "file": "a2.html",
+  "bytes": 105130
+ },
+ {
+  "name": "n3",
+  "ok": true,
+  "file": "n3.jpg",
+  "src": "https://cdn4.telesco.pe/file/RsSGSndxZm8qhHo7_-2-7wUckV3HPNqUgdwFiZOvicDEvu9u8IsZWikWm3IytW1LU_jaN7Am1pyKi0BhJzlZPw13AiSOadVB17DX0gkpel4dIwWzyJrhWv5wnwInLdv04Kz-1GOT6tKQ_30ya91Na24mUdAGBCfD0XWMLwc3_Z8iyd5eESiZSmWLMQsPC94vQJa6BehJSkk8oqk4L70flEmx7rdAcOdC4uT-VIy4tApgoesFL1PPjxJe7KCPggsU25hq2QfUBcWWbVvC0jxISVG9GHVx47OXlrHag8XheYAmZ_KUgQoi4Y1xli8U7pFhmTasnb1bvtv11M4rSk4VFA.jpg",
+  "bytes": 91247
+ },
+ {
+  "name": "a3",
+  "ok": true,
+  "file": "a3.html",
+  "bytes": 19045
+ },
+ {
+  "name": "n4",
+  "ok": true,
+  "file": "n4.jpg",
+  "src": "https://cdn4.telesco.pe/file/nJa19qmfHNfNwrUrLYRLRKSvvGjpqcwPGQJMnP9WkMsmcQMp2YryHaEPQzi81hzdgo9QuTkLgKeuPNqFtslMgVOnoUniwOQ6MYMbv8m9-HtIv-DMG6c1x_K1C2CPvONbss-iaa1i6E2Nbs8BIufPjW1VuX_LWl8UK8ny_aAjQrzcUUzk343d0uPjXUr1djn7sV9hdramwAtg6AOVdbB3gCoCCYH1jhY2fb29D3xiMFPrc1nDgUcD9uju0Vjga7khy8xFyJi8sC-tvo2L5CcQW3NAeR7buySQMOwld6z9ndJkqQOZwocxoB873tVxlroW8n2c4WVb6c4wALrdOQrBMA.jpg",
+  "bytes": 73176
+ },
+ {
+  "name": "a4",
+  "ok": true,
+  "file": "a4.html",
+  "bytes": 18426
+ },
+ {
+  "name": "n5",
+  "ok": true,
+  "file": "n5.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/102263/94/1022639431_0:105:2500:1511_2072x0_60_0_0_8202d56bad5417a8d6667b164e8ca11a.jpg",
+  "bytes": 309308
+ },
+ {
+  "name": "a5",
+  "ok": true,
+  "file": "a5.html",
+  "bytes": 91045
+ },
+ {
+  "name": "n6",
+  "ok": true,
+  "file": "n6.jpg",
+  "src": "https://cdnn1.img.sputnik.tj/img/07ea/0c/17/1083547910_0:0:2984:1679_2072x0_60_0_0_dbc6108a5b46a6fb70d8b7a21389e089.jpg",
+  "bytes": 140842
+ },
+ {
+  "name": "a6",
+  "ok": true,
+  "file": "a6.html",
+  "bytes": 102270
+ }
+]
